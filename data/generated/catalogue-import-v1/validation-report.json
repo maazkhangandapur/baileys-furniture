@@ -1,0 +1,2630 @@
+{
+  "version": "catalogue-import-v1",
+  "mode": "local-dry-run",
+  "result": "passed_with_warnings",
+  "safety": {
+    "requiresSupabaseCredentials": false,
+    "importsSupabasePackages": false,
+    "performsNetworkCalls": false,
+    "performsDatabaseWrites": false,
+    "modifiesSourceCsvFiles": false
+  },
+  "sourceFileHashes": {
+    "data/import/v1/00_import_manifest.csv": "9e4cd22c7d7a7cda916a73ceb3c6460334f85ac4625c6360b2fb40f209f85d78",
+    "data/import/v1/01_categories.csv": "8af75d3845011486115bc33b6832ac437b5713de908d487205e42a949804ab41",
+    "data/import/v1/02_products.csv": "898c0d2675d82ee2f704a98db616e234a953e525f4a5c907dc8fdf4be18f2b95",
+    "data/import/v1/03_product_category_map.csv": "6334bbd7bcdf44792d37e9a52015b302d184caaedcaaf291f83569c363fbb0ae",
+    "data/import/v1/04_product_options.csv": "f314c1f26fc35a6570847fc1a089c535a0fa7acf7420f27741ba517fdb2d009b",
+    "data/import/v1/05_product_prices.csv": "8506eda299386ba43225ac86a50c2c07f7df31d955264235bd84e1f47ec24895",
+    "data/import/v1/06_bed_addons.csv": "62947ad1f085ad0c34f94db0655a7abd59226da79026eb65be485fe07269a194",
+    "data/import/v1/07_material_adjustments.csv": "779d2b949f9170be5d514b5365abdcee0dc05f6a68e506957231ab28e23e7911",
+    "data/import/v1/08_wardrobe_addons.csv": "670f0612b639c59f838a8e2e479b56442b1e436d2b46253b1d58ff44ef0f0256",
+    "data/import/v1/09_fixed_components.csv": "dd29dbb359784c7e6b7903e723dde152512bb910c19654c7eeb4d726fd333c07",
+    "data/config/product-business-rules.csv": "db629558e87d8986283e0e46b3d3d6ef295cd292a6b50ebe73088bf901974c74",
+    "data/import/v1/README.txt": "f75a065e4b7b053ac44810e0fddc1559e06c9fa6fbad5b04494f0ccab77f7a74",
+    "supabase/migrations/202610110001_catalogue_foundation.sql": "ed75ba8826d5caf4cf5a3f01cb3b0185beed6656a6897f69c5372303bc296f84",
+    "supabase/migrations/202610110002_allow_none_option_display_order_zero.sql": "e296231e71f1cfffc1a6e4fde7f2ed2124b26b62e43913f5628f7076eb88d4ac",
+    "docs/catalogue-database-schema.md": "2bb33dea92af591c357bf583c3d631e7a15850c12e00b437fe390fc7fe19c423"
+  },
+  "sourceRowCounts": {
+    "categories": 56,
+    "products": 199,
+    "productCategories": 580,
+    "productOptions": 361,
+    "productPrices": 401,
+    "bedAddons": 183,
+    "materialAdjustments": 284,
+    "wardrobeAddons": 52,
+    "fixedComponents": 38,
+    "businessRules": 199
+  },
+  "preparedRowCounts": {
+    "categories": 56,
+    "products": 199,
+    "product_categories": 580,
+    "product_options": 361,
+    "product_option_values": 1269,
+    "product_prices": 401,
+    "bed_addons": 183,
+    "material_price_adjustments": 284,
+    "wardrobe_addons": 52,
+    "fixed_components": 38
+  },
+  "optionNormalization": {
+    "normalizedValueCount": 1269,
+    "normalizedGroupCount": 274,
+    "noneGroupCount": 61,
+    "normalizedGroupSources": [
+      {
+        "productId": "BF-P001",
+        "optionGroupId": "BF-OG0001",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P002",
+        "optionGroupId": "BF-OG0002",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P003",
+        "optionGroupId": "BF-OG0003",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P004",
+        "optionGroupId": "BF-OG0004",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P005",
+        "optionGroupId": "BF-OG0005",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P006",
+        "optionGroupId": "BF-OG0006",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P007",
+        "optionGroupId": "BF-OG0007",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P008",
+        "optionGroupId": "BF-OG0008",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P009",
+        "optionGroupId": "BF-OG0009",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P010",
+        "optionGroupId": "BF-OG0010",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P011",
+        "optionGroupId": "BF-OG0011",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P012",
+        "optionGroupId": "BF-OG0012",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P013",
+        "optionGroupId": "BF-OG0013",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P014",
+        "optionGroupId": "BF-OG0014",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P015",
+        "optionGroupId": "BF-OG0015",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P016",
+        "optionGroupId": "BF-OG0016",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P017",
+        "optionGroupId": "BF-OG0017",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P018",
+        "optionGroupId": "BF-OG0018",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P019",
+        "optionGroupId": "BF-OG0019",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P020",
+        "optionGroupId": "BF-OG0020",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P020",
+        "optionGroupId": "BF-OG0021",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P020",
+        "optionGroupId": "BF-OG0022",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P020",
+        "optionGroupId": "BF-OG0023",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P021",
+        "optionGroupId": "BF-OG0024",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P021",
+        "optionGroupId": "BF-OG0025",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P021",
+        "optionGroupId": "BF-OG0026",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P021",
+        "optionGroupId": "BF-OG0027",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P021",
+        "optionGroupId": "BF-OG0028",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P022",
+        "optionGroupId": "BF-OG0029",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P022",
+        "optionGroupId": "BF-OG0030",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 10
+      },
+      {
+        "productId": "BF-P022",
+        "optionGroupId": "BF-OG0031",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P022",
+        "optionGroupId": "BF-OG0032",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P022",
+        "optionGroupId": "BF-OG0033",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P023",
+        "optionGroupId": "BF-OG0034",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P023",
+        "optionGroupId": "BF-OG0035",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 8
+      },
+      {
+        "productId": "BF-P023",
+        "optionGroupId": "BF-OG0036",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P023",
+        "optionGroupId": "BF-OG0037",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P023",
+        "optionGroupId": "BF-OG0038",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P024",
+        "optionGroupId": "BF-OG0039",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P024",
+        "optionGroupId": "BF-OG0040",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P024",
+        "optionGroupId": "BF-OG0041",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P024",
+        "optionGroupId": "BF-OG0042",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P024",
+        "optionGroupId": "BF-OG0043",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P025",
+        "optionGroupId": "BF-OG0044",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P025",
+        "optionGroupId": "BF-OG0045",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P025",
+        "optionGroupId": "BF-OG0046",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P025",
+        "optionGroupId": "BF-OG0047",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P025",
+        "optionGroupId": "BF-OG0048",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P026",
+        "optionGroupId": "BF-OG0049",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P026",
+        "optionGroupId": "BF-OG0050",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P026",
+        "optionGroupId": "BF-OG0051",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P026",
+        "optionGroupId": "BF-OG0052",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P026",
+        "optionGroupId": "BF-OG0053",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P027",
+        "optionGroupId": "BF-OG0054",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P027",
+        "optionGroupId": "BF-OG0055",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P027",
+        "optionGroupId": "BF-OG0056",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P027",
+        "optionGroupId": "BF-OG0057",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P027",
+        "optionGroupId": "BF-OG0058",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P028",
+        "optionGroupId": "BF-OG0059",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P028",
+        "optionGroupId": "BF-OG0060",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P028",
+        "optionGroupId": "BF-OG0062",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P028",
+        "optionGroupId": "BF-OG0063",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P029",
+        "optionGroupId": "BF-OG0064",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P029",
+        "optionGroupId": "BF-OG0065",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P029",
+        "optionGroupId": "BF-OG0067",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P029",
+        "optionGroupId": "BF-OG0068",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P030",
+        "optionGroupId": "BF-OG0069",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P030",
+        "optionGroupId": "BF-OG0070",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P030",
+        "optionGroupId": "BF-OG0072",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P030",
+        "optionGroupId": "BF-OG0073",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P031",
+        "optionGroupId": "BF-OG0074",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P031",
+        "optionGroupId": "BF-OG0075",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P031",
+        "optionGroupId": "BF-OG0077",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P031",
+        "optionGroupId": "BF-OG0078",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P032",
+        "optionGroupId": "BF-OG0079",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P032",
+        "optionGroupId": "BF-OG0080",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P032",
+        "optionGroupId": "BF-OG0082",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P032",
+        "optionGroupId": "BF-OG0083",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P033",
+        "optionGroupId": "BF-OG0084",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P033",
+        "optionGroupId": "BF-OG0085",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P033",
+        "optionGroupId": "BF-OG0087",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P033",
+        "optionGroupId": "BF-OG0088",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P034",
+        "optionGroupId": "BF-OG0089",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P034",
+        "optionGroupId": "BF-OG0090",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P034",
+        "optionGroupId": "BF-OG0092",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P034",
+        "optionGroupId": "BF-OG0093",
+        "groupName": "Divan Storage",
+        "source": "04_product_options.csv:structured size/storage clauses",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P035",
+        "optionGroupId": "BF-OG0094",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P035",
+        "optionGroupId": "BF-OG0095",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P035",
+        "optionGroupId": "BF-OG0097",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P035",
+        "optionGroupId": "BF-OG0098",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P036",
+        "optionGroupId": "BF-OG0099",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P036",
+        "optionGroupId": "BF-OG0100",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P036",
+        "optionGroupId": "BF-OG0102",
+        "groupName": "Headboard",
+        "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
+        "valueCount": 17
+      },
+      {
+        "productId": "BF-P036",
+        "optionGroupId": "BF-OG0103",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P037",
+        "optionGroupId": "BF-OG0104",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P037",
+        "optionGroupId": "BF-OG0105",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P037",
+        "optionGroupId": "BF-OG0106",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P038",
+        "optionGroupId": "BF-OG0107",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P038",
+        "optionGroupId": "BF-OG0108",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P038",
+        "optionGroupId": "BF-OG0109",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P039",
+        "optionGroupId": "BF-OG0110",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P039",
+        "optionGroupId": "BF-OG0111",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P040",
+        "optionGroupId": "BF-OG0112",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P040",
+        "optionGroupId": "BF-OG0113",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P041",
+        "optionGroupId": "BF-OG0114",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P041",
+        "optionGroupId": "BF-OG0115",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P041",
+        "optionGroupId": "BF-OG0116",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P042",
+        "optionGroupId": "BF-OG0117",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P042",
+        "optionGroupId": "BF-OG0118",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P043",
+        "optionGroupId": "BF-OG0119",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P043",
+        "optionGroupId": "BF-OG0120",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P044",
+        "optionGroupId": "BF-OG0121",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P044",
+        "optionGroupId": "BF-OG0122",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P045",
+        "optionGroupId": "BF-OG0123",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P045",
+        "optionGroupId": "BF-OG0124",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P045",
+        "optionGroupId": "BF-OG0125",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P046",
+        "optionGroupId": "BF-OG0126",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P046",
+        "optionGroupId": "BF-OG0127",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P047",
+        "optionGroupId": "BF-OG0128",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P047",
+        "optionGroupId": "BF-OG0129",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P048",
+        "optionGroupId": "BF-OG0130",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P048",
+        "optionGroupId": "BF-OG0131",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P049",
+        "optionGroupId": "BF-OG0132",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P049",
+        "optionGroupId": "BF-OG0133",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P049",
+        "optionGroupId": "BF-OG0134",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P050",
+        "optionGroupId": "BF-OG0135",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P050",
+        "optionGroupId": "BF-OG0136",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 1
+      },
+      {
+        "productId": "BF-P050",
+        "optionGroupId": "BF-OG0137",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P051",
+        "optionGroupId": "BF-OG0138",
+        "groupName": "Bunk Mattress Package",
+        "source": "06_bed_addons.csv:Bunk Mattress Package target rows",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P052",
+        "optionGroupId": "BF-OG0139",
+        "groupName": "Bunk Mattress Package",
+        "source": "06_bed_addons.csv:Bunk Mattress Package target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P053",
+        "optionGroupId": "BF-OG0140",
+        "groupName": "Bunk Mattress Package",
+        "source": "06_bed_addons.csv:Bunk Mattress Package target rows",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P054",
+        "optionGroupId": "BF-OG0141",
+        "groupName": "Bunk Mattress Package",
+        "source": "06_bed_addons.csv:Bunk Mattress Package target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P055",
+        "optionGroupId": "BF-OG0142",
+        "groupName": "Bunk Mattress Package",
+        "source": "06_bed_addons.csv:Bunk Mattress Package target rows",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P056",
+        "optionGroupId": "BF-OG0143",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P056",
+        "optionGroupId": "BF-OG0144",
+        "groupName": "Bunk Mattress Package",
+        "source": "06_bed_addons.csv:Bunk Mattress Package target rows",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P057",
+        "optionGroupId": "BF-OG0145",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P057",
+        "optionGroupId": "BF-OG0146",
+        "groupName": "Bunk Mattress Package",
+        "source": "06_bed_addons.csv:Bunk Mattress Package target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P058",
+        "optionGroupId": "BF-OG0147",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P058",
+        "optionGroupId": "BF-OG0148",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P058",
+        "optionGroupId": "BF-OG0150",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P058",
+        "optionGroupId": "BF-OG0151",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P059",
+        "optionGroupId": "BF-OG0152",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P059",
+        "optionGroupId": "BF-OG0153",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P059",
+        "optionGroupId": "BF-OG0155",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P059",
+        "optionGroupId": "BF-OG0156",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P060",
+        "optionGroupId": "BF-OG0157",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P060",
+        "optionGroupId": "BF-OG0158",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P060",
+        "optionGroupId": "BF-OG0160",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P060",
+        "optionGroupId": "BF-OG0161",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P061",
+        "optionGroupId": "BF-OG0162",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P061",
+        "optionGroupId": "BF-OG0163",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P061",
+        "optionGroupId": "BF-OG0165",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P061",
+        "optionGroupId": "BF-OG0166",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P062",
+        "optionGroupId": "BF-OG0167",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P062",
+        "optionGroupId": "BF-OG0168",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P062",
+        "optionGroupId": "BF-OG0170",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P062",
+        "optionGroupId": "BF-OG0171",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P063",
+        "optionGroupId": "BF-OG0172",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P063",
+        "optionGroupId": "BF-OG0173",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P063",
+        "optionGroupId": "BF-OG0175",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P063",
+        "optionGroupId": "BF-OG0176",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P064",
+        "optionGroupId": "BF-OG0177",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P064",
+        "optionGroupId": "BF-OG0178",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P064",
+        "optionGroupId": "BF-OG0180",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P064",
+        "optionGroupId": "BF-OG0181",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P065",
+        "optionGroupId": "BF-OG0182",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P065",
+        "optionGroupId": "BF-OG0183",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P065",
+        "optionGroupId": "BF-OG0185",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P065",
+        "optionGroupId": "BF-OG0186",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P066",
+        "optionGroupId": "BF-OG0187",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P066",
+        "optionGroupId": "BF-OG0188",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P066",
+        "optionGroupId": "BF-OG0190",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P066",
+        "optionGroupId": "BF-OG0191",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P067",
+        "optionGroupId": "BF-OG0192",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P067",
+        "optionGroupId": "BF-OG0193",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P067",
+        "optionGroupId": "BF-OG0195",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P067",
+        "optionGroupId": "BF-OG0196",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P068",
+        "optionGroupId": "BF-OG0197",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P068",
+        "optionGroupId": "BF-OG0198",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P068",
+        "optionGroupId": "BF-OG0200",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P068",
+        "optionGroupId": "BF-OG0201",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P069",
+        "optionGroupId": "BF-OG0202",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P069",
+        "optionGroupId": "BF-OG0203",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P069",
+        "optionGroupId": "BF-OG0205",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P069",
+        "optionGroupId": "BF-OG0206",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P070",
+        "optionGroupId": "BF-OG0207",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P070",
+        "optionGroupId": "BF-OG0208",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P070",
+        "optionGroupId": "BF-OG0210",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P070",
+        "optionGroupId": "BF-OG0211",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P071",
+        "optionGroupId": "BF-OG0212",
+        "groupName": "Size",
+        "source": "05_product_prices.csv",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P071",
+        "optionGroupId": "BF-OG0213",
+        "groupName": "Material",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P071",
+        "optionGroupId": "BF-OG0215",
+        "groupName": "Storage",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P071",
+        "optionGroupId": "BF-OG0216",
+        "groupName": "Mattress",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 7
+      },
+      {
+        "productId": "BF-P078",
+        "optionGroupId": "BF-OG0223",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P079",
+        "optionGroupId": "BF-OG0224",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P086",
+        "optionGroupId": "BF-OG0231",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P087",
+        "optionGroupId": "BF-OG0232",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P094",
+        "optionGroupId": "BF-OG0239",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P095",
+        "optionGroupId": "BF-OG0240",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P102",
+        "optionGroupId": "BF-OG0247",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P103",
+        "optionGroupId": "BF-OG0248",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P110",
+        "optionGroupId": "BF-OG0255",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P111",
+        "optionGroupId": "BF-OG0256",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P118",
+        "optionGroupId": "BF-OG0263",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P119",
+        "optionGroupId": "BF-OG0264",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P124",
+        "optionGroupId": "BF-OG0269",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P125",
+        "optionGroupId": "BF-OG0270",
+        "groupName": "Matching Bedroom Furniture",
+        "source": "08_wardrobe_addons.csv:complete-set target rows",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P126",
+        "optionGroupId": "BF-OG0271",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P127",
+        "optionGroupId": "BF-OG0272",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P128",
+        "optionGroupId": "BF-OG0273",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P129",
+        "optionGroupId": "BF-OG0274",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P130",
+        "optionGroupId": "BF-OG0276",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P131",
+        "optionGroupId": "BF-OG0278",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 5
+      },
+      {
+        "productId": "BF-P132",
+        "optionGroupId": "BF-OG0280",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P133",
+        "optionGroupId": "BF-OG0281",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P134",
+        "optionGroupId": "BF-OG0282",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P135",
+        "optionGroupId": "BF-OG0283",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P136",
+        "optionGroupId": "BF-OG0284",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P137",
+        "optionGroupId": "BF-OG0285",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P138",
+        "optionGroupId": "BF-OG0286",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P139",
+        "optionGroupId": "BF-OG0287",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P140",
+        "optionGroupId": "BF-OG0288",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P141",
+        "optionGroupId": "BF-OG0289",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P142",
+        "optionGroupId": "BF-OG0290",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P143",
+        "optionGroupId": "BF-OG0291",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P144",
+        "optionGroupId": "BF-OG0292",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P145",
+        "optionGroupId": "BF-OG0293",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P146",
+        "optionGroupId": "BF-OG0294",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P146",
+        "optionGroupId": "BF-OG0295",
+        "groupName": "Corner Side",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P147",
+        "optionGroupId": "BF-OG0296",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P148",
+        "optionGroupId": "BF-OG0297",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P149",
+        "optionGroupId": "BF-OG0298",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P150",
+        "optionGroupId": "BF-OG0299",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P151",
+        "optionGroupId": "BF-OG0300",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P152",
+        "optionGroupId": "BF-OG0301",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P152",
+        "optionGroupId": "BF-OG0302",
+        "groupName": "Corner Side",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P153",
+        "optionGroupId": "BF-OG0303",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P154",
+        "optionGroupId": "BF-OG0304",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P155",
+        "optionGroupId": "BF-OG0305",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P156",
+        "optionGroupId": "BF-OG0306",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P157",
+        "optionGroupId": "BF-OG0307",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P158",
+        "optionGroupId": "BF-OG0308",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P159",
+        "optionGroupId": "BF-OG0309",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P160",
+        "optionGroupId": "BF-OG0310",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P161",
+        "optionGroupId": "BF-OG0311",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P162",
+        "optionGroupId": "BF-OG0312",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P163",
+        "optionGroupId": "BF-OG0313",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P164",
+        "optionGroupId": "BF-OG0314",
+        "groupName": "Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P165",
+        "optionGroupId": "BF-OG0315",
+        "groupName": "Corner Side",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P166",
+        "optionGroupId": "BF-OG0316",
+        "groupName": "Corner Side",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P176",
+        "optionGroupId": "BF-OG0326",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P176",
+        "optionGroupId": "BF-OG0327",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 1
+      },
+      {
+        "productId": "BF-P177",
+        "optionGroupId": "BF-OG0328",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P177",
+        "optionGroupId": "BF-OG0329",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P178",
+        "optionGroupId": "BF-OG0330",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P178",
+        "optionGroupId": "BF-OG0331",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P179",
+        "optionGroupId": "BF-OG0332",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P179",
+        "optionGroupId": "BF-OG0333",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P180",
+        "optionGroupId": "BF-OG0334",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P180",
+        "optionGroupId": "BF-OG0335",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 1
+      },
+      {
+        "productId": "BF-P181",
+        "optionGroupId": "BF-OG0336",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P181",
+        "optionGroupId": "BF-OG0337",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P182",
+        "optionGroupId": "BF-OG0338",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P182",
+        "optionGroupId": "BF-OG0339",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P183",
+        "optionGroupId": "BF-OG0340",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P183",
+        "optionGroupId": "BF-OG0341",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P184",
+        "optionGroupId": "BF-OG0342",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P184",
+        "optionGroupId": "BF-OG0343",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 1
+      },
+      {
+        "productId": "BF-P185",
+        "optionGroupId": "BF-OG0344",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P185",
+        "optionGroupId": "BF-OG0345",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 3
+      },
+      {
+        "productId": "BF-P186",
+        "optionGroupId": "BF-OG0346",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P186",
+        "optionGroupId": "BF-OG0347",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 4
+      },
+      {
+        "productId": "BF-P187",
+        "optionGroupId": "BF-OG0348",
+        "groupName": "Chair Count",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      },
+      {
+        "productId": "BF-P187",
+        "optionGroupId": "BF-OG0349",
+        "groupName": "Chair Colour",
+        "source": "04_product_options.csv:Raw Configuration Source",
+        "valueCount": 2
+      }
+    ],
+    "unresolvedGroups": [
+      {
+        "productId": "BF-P028",
+        "optionGroupId": "BF-OG0061",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P029",
+        "optionGroupId": "BF-OG0066",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P030",
+        "optionGroupId": "BF-OG0071",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P031",
+        "optionGroupId": "BF-OG0076",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P032",
+        "optionGroupId": "BF-OG0081",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P033",
+        "optionGroupId": "BF-OG0086",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P034",
+        "optionGroupId": "BF-OG0091",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P035",
+        "optionGroupId": "BF-OG0096",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P036",
+        "optionGroupId": "BF-OG0101",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P058",
+        "optionGroupId": "BF-OG0149",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P059",
+        "optionGroupId": "BF-OG0154",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P060",
+        "optionGroupId": "BF-OG0159",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P061",
+        "optionGroupId": "BF-OG0164",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P062",
+        "optionGroupId": "BF-OG0169",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P063",
+        "optionGroupId": "BF-OG0174",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P064",
+        "optionGroupId": "BF-OG0179",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P065",
+        "optionGroupId": "BF-OG0184",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P066",
+        "optionGroupId": "BF-OG0189",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P067",
+        "optionGroupId": "BF-OG0194",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P068",
+        "optionGroupId": "BF-OG0199",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P069",
+        "optionGroupId": "BF-OG0204",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P070",
+        "optionGroupId": "BF-OG0209",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P071",
+        "optionGroupId": "BF-OG0214",
+        "groupName": "Material-linked Colour",
+        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
+      },
+      {
+        "productId": "BF-P129",
+        "optionGroupId": "BF-OG0275",
+        "groupName": "Matching Bedroom Furniture",
+        "reason": "No wardrobe add-on rows target this product and Raw Configuration Source contains no add-on values."
+      },
+      {
+        "productId": "BF-P130",
+        "optionGroupId": "BF-OG0277",
+        "groupName": "Matching Bedroom Furniture",
+        "reason": "No wardrobe add-on rows target this product and Raw Configuration Source contains no add-on values."
+      },
+      {
+        "productId": "BF-P131",
+        "optionGroupId": "BF-OG0279",
+        "groupName": "Matching Bedroom Furniture",
+        "reason": "No wardrobe add-on rows target this product and Raw Configuration Source contains no add-on values."
+      }
+    ]
+  },
+  "validations": [
+    {
+      "id": "source-count-categories",
+      "description": "categories source row count",
+      "expected": 56,
+      "actual": 56,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-products",
+      "description": "products source row count",
+      "expected": 199,
+      "actual": 199,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-productCategories",
+      "description": "productCategories source row count",
+      "expected": 580,
+      "actual": 580,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-productOptions",
+      "description": "productOptions source row count",
+      "expected": 361,
+      "actual": 361,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-productPrices",
+      "description": "productPrices source row count",
+      "expected": 401,
+      "actual": 401,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-bedAddons",
+      "description": "bedAddons source row count",
+      "expected": 183,
+      "actual": 183,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-materialAdjustments",
+      "description": "materialAdjustments source row count",
+      "expected": 284,
+      "actual": 284,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-wardrobeAddons",
+      "description": "wardrobeAddons source row count",
+      "expected": 52,
+      "actual": 52,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-fixedComponents",
+      "description": "fixedComponents source row count",
+      "expected": 38,
+      "actual": 38,
+      "status": "passed"
+    },
+    {
+      "id": "source-count-businessRules",
+      "description": "businessRules source row count",
+      "expected": 199,
+      "actual": 199,
+      "status": "passed"
+    },
+    {
+      "id": "manifest-counts",
+      "description": "manifest file names and declared counts match the package contract",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "migration-structure",
+      "description": "effective migration contract contains all required tables, core columns, and the conditional option display-order rule",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "unique-product-ids",
+      "description": "unique product IDs",
+      "expected": 199,
+      "actual": 199,
+      "status": "passed"
+    },
+    {
+      "id": "unique-category-ids",
+      "description": "unique category IDs",
+      "expected": 56,
+      "actual": 56,
+      "status": "passed"
+    },
+    {
+      "id": "business-rule-product-coverage",
+      "description": "business rules resolve every product exactly once with no extras",
+      "expected": 199,
+      "actual": 199,
+      "status": "passed"
+    },
+    {
+      "id": "business-rule-identities",
+      "description": "business-rule identity snapshots match products",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "category-hierarchy",
+      "description": "category parent references resolve with no cycles",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "product-primary-categories",
+      "description": "product primary category references and URL snapshots resolve",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-product-slugs",
+      "description": "duplicate product slugs",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-canonical-paths",
+      "description": "duplicate canonical product paths",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-category-paths",
+      "description": "duplicate category paths",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-category-slugs",
+      "description": "duplicate category slugs",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "product-availability-coverage",
+      "description": "products with non-null valid availability",
+      "expected": 199,
+      "actual": 199,
+      "status": "passed"
+    },
+    {
+      "id": "product-cod-coverage",
+      "description": "products with non-null COD eligibility",
+      "expected": 199,
+      "actual": 199,
+      "status": "passed"
+    },
+    {
+      "id": "cod-eligible-count",
+      "description": "COD eligible product count",
+      "expected": 136,
+      "actual": 136,
+      "status": "passed"
+    },
+    {
+      "id": "advance-payment-count",
+      "description": "Advance Payment Only product count",
+      "expected": 63,
+      "actual": 63,
+      "status": "passed"
+    },
+    {
+      "id": "public-launch-categories",
+      "description": "public launch category count",
+      "expected": 52,
+      "actual": 52,
+      "status": "passed"
+    },
+    {
+      "id": "future-categories",
+      "description": "FUTURE category count",
+      "expected": 4,
+      "actual": 4,
+      "status": "passed"
+    },
+    {
+      "id": "public-launch-relationships",
+      "description": "public launch product/category relationship count",
+      "expected": 572,
+      "actual": 572,
+      "status": "passed"
+    },
+    {
+      "id": "inactive-relationships",
+      "description": "launch-inactive product/category relationship count",
+      "expected": 8,
+      "actual": 8,
+      "status": "passed"
+    },
+    {
+      "id": "none-option-display-order-zero",
+      "description": "NONE option groups accepted with display_order 0",
+      "expected": 61,
+      "actual": 61,
+      "status": "passed"
+    },
+    {
+      "id": "normalized-product-prices",
+      "description": "normalized prices match every populated wide product price and from price",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "headboard-structured-values",
+      "description": "each structured headboard design/type combination has all four size prices",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "option-group-accounting",
+      "description": "every option group is normalized, intentionally NONE, or explicitly unresolved",
+      "expected": 361,
+      "actual": 361,
+      "status": "passed"
+    },
+    {
+      "id": "unique-option-value-keys",
+      "description": "duplicate option value keys within a group",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-option-value-order",
+      "description": "duplicate option value display orders within a group",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "whole-integer-pence",
+      "description": "all monetary values convert to whole integer pence",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "non-negative-money",
+      "description": "negative monetary values",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-product-category-roles",
+      "description": "duplicate product/category/role relationships",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-product-option-groups",
+      "description": "duplicate named option groups within a product",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-product-price-keys",
+      "description": "duplicate normalized price keys within a product",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-material-adjustments",
+      "description": "duplicate product/material/size adjustments",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-wardrobe-addon-products",
+      "description": "duplicate complete-set/add-on product pairs",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "unique-fixed-components",
+      "description": "duplicate fixed components within a product",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "migration-check-constraints",
+      "description": "prepared rows satisfy migration CHECK constraints",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "prepared-count-categories",
+      "description": "categories prepared row count matches source",
+      "expected": 56,
+      "actual": 56,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-products",
+      "description": "products prepared row count matches source",
+      "expected": 199,
+      "actual": 199,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-productCategories",
+      "description": "productCategories prepared row count matches source",
+      "expected": 580,
+      "actual": 580,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-productOptions",
+      "description": "productOptions prepared row count matches source",
+      "expected": 361,
+      "actual": 361,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-productPrices",
+      "description": "productPrices prepared row count matches source",
+      "expected": 401,
+      "actual": 401,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-bedAddons",
+      "description": "bedAddons prepared row count matches source",
+      "expected": 183,
+      "actual": 183,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-materialPriceAdjustments",
+      "description": "materialPriceAdjustments prepared row count matches source",
+      "expected": 284,
+      "actual": 284,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-wardrobeAddons",
+      "description": "wardrobeAddons prepared row count matches source",
+      "expected": 52,
+      "actual": 52,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-count-fixedComponents",
+      "description": "fixedComponents prepared row count matches source",
+      "expected": 38,
+      "actual": 38,
+      "status": "passed"
+    },
+    {
+      "id": "category-parent-foreign-keys",
+      "description": "orphaned prepared category parent references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "product-category-foreign-keys",
+      "description": "orphaned prepared product primary-category references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "relationship-product-foreign-keys",
+      "description": "orphaned prepared relationship product references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "relationship-category-foreign-keys",
+      "description": "orphaned prepared relationship category references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "option-product-foreign-keys",
+      "description": "orphaned prepared option product references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "option-value-group-foreign-keys",
+      "description": "orphaned prepared option-value group references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "price-product-foreign-keys",
+      "description": "orphaned prepared price product references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "bed-addon-product-foreign-keys",
+      "description": "orphaned prepared bed-add-on product references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "material-product-foreign-keys",
+      "description": "orphaned prepared material-adjustment product references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "wardrobe-product-foreign-keys",
+      "description": "orphaned prepared wardrobe-add-on product references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "fixed-component-product-foreign-keys",
+      "description": "orphaned prepared fixed-component product references",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed"
+    },
+    {
+      "id": "generic-bed-addons-preserved",
+      "description": "shared generic bed add-on rows remain untargeted",
+      "expected": 75,
+      "actual": 75,
+      "status": "passed"
+    },
+    {
+      "id": "prepared-primary-keys",
+      "description": "prepared rows have unique deterministic UUID primary keys",
+      "expected": 3423,
+      "actual": 3423,
+      "status": "passed"
+    }
+  ],
+  "validationSummary": {
+    "passed": 67,
+    "failed": 0
+  },
+  "sourceInconsistencies": [
+    "BF-OG0114 / BF-P041 Size lists Single, Small Double, Double in Raw Configuration Source but normalized prices list Single, Small Double, Double, King Size; values follow authoritative 05_product_prices.csv.",
+    "Twenty-three Material-linked Colour option groups provide no colour values; they remain unresolved and receive no product_option_values rows.",
+    "Three Alina Matching Bedroom Furniture groups (BF-OG0275, BF-OG0277, BF-OG0279) have no structured wardrobe add-on rows and their raw configuration contains only colours; they remain unresolved.",
+    "The raw headboard configuration lists two types and nine designs without an explicit compatibility matrix. The authoritative bed-add-on rows provide 17 priced combinations: Lopez Wing exists only as Free Standing. Normalization follows those structured combinations and does not fabricate Wooden Strut + Lopez Wing."
+  ],
+  "structuralMismatches": [],
+  "warnings": [
+    "BF-OG0114 / BF-P041 Size lists Single, Small Double, Double in Raw Configuration Source but normalized prices list Single, Small Double, Double, King Size; values follow authoritative 05_product_prices.csv.",
+    "Twenty-three Material-linked Colour option groups provide no colour values; they remain unresolved and receive no product_option_values rows.",
+    "Three Alina Matching Bedroom Furniture groups (BF-OG0275, BF-OG0277, BF-OG0279) have no structured wardrobe add-on rows and their raw configuration contains only colours; they remain unresolved.",
+    "The raw headboard configuration lists two types and nine designs without an explicit compatibility matrix. The authoritative bed-add-on rows provide 17 priced combinations: Lopez Wing exists only as Free Standing. Normalization follows those structured combinations and does not fabricate Wooden Strut + Lopez Wing."
+  ],
+  "errors": []
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "95ff76e4-d7d8-5d77-9331-1139f61a7521",
+    "fixed_component_code": "BF-FC0001",
+    "product_id": "517f6eb4-fe47-57a7-8329-fd9daa5e28b9",
+    "component": "Plain headboard included"
+  },
+  {
+    "id": "2559361c-dc6b-53fd-afd1-d177a6d3e02a",
+    "fixed_component_code": "BF-FC0002",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "component": "Mattress included/fixed"
+  },
+  {
+    "id": "67fdc920-d703-5bf0-83a8-7cd0aa69a6e5",
+    "fixed_component_code": "BF-FC0003",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "component": "Mattress included/fixed"
+  },
+  {
+    "id": "b3a75418-0588-50c0-9b53-4e20d973a6c8",
+    "fixed_component_code": "BF-FC0004",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "component": "Mattress included/fixed"
+  },
+  {
+    "id": "f024dce6-d54c-5ec8-84c2-72ecbb27bb1c",
+    "fixed_component_code": "BF-FC0005",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "component": "Mattress included/fixed"
+  },
+  {
+    "id": "eb69fb33-2dee-579f-9c44-ee1d786cbf6b",
+    "fixed_component_code": "BF-FC0006",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "component": "Mattress included/fixed"
+  },
+  {
+    "id": "b5574654-fec9-5c3c-83a4-8d946d88d069",
+    "fixed_component_code": "BF-FC0007",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "component": "Mattress included/fixed"
+  },
+  {
+    "id": "b1293a42-05e5-5db4-a03d-850a1252c674",
+    "fixed_component_code": "BF-FC0008",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "component": "Mattress included/fixed"
+  },
+  {
+    "id": "8188b3d3-ae45-546c-808d-bee89efe0a6c",
+    "fixed_component_code": "BF-FC0009",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "component": "Ottoman storage built into product"
+  },
+  {
+    "id": "1b782099-cbaf-5661-b458-40189437ff40",
+    "fixed_component_code": "BF-FC0010",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "component": "Ottoman storage built into product"
+  },
+  {
+    "id": "ea366f0a-0fd9-593c-9ff4-90319a6f2492",
+    "fixed_component_code": "BF-FC0011",
+    "product_id": "f8ec155c-28f5-5d25-a206-5cd225c7cf81",
+    "component": "Ottoman storage built into product"
+  },
+  {
+    "id": "33562b6e-02ec-5633-a034-147308eb5573",
+    "fixed_component_code": "BF-FC0012",
+    "product_id": "165db591-4e36-5002-85af-e3506ac400ac",
+    "component": "2000 Pocket Sprung Mattress included/fixed"
+  },
+  {
+    "id": "304f3536-5f8b-54b7-b74b-d03936d21644",
+    "fixed_component_code": "BF-FC0013",
+    "product_id": "f70a1be0-5bd6-5d50-b5c7-e38d806f053d",
+    "component": "Full Memory Foam Mattress included/fixed"
+  },
+  {
+    "id": "09db8347-7dea-51a8-a0f4-f94bb98d18cc",
+    "fixed_component_code": "BF-FC0014",
+    "product_id": "df8947a4-7ed5-5e2e-8f84-6a4de0f2245f",
+    "component": "Universal Corner; no side variant"
+  },
+  {
+    "id": "76ee6d70-270a-5441-a32a-aede94648002",
+    "fixed_component_code": "BF-FC0015",
+    "product_id": "b9b6891b-03bc-51b7-af7d-4bad23ff4364",
+    "component": "Universal Corner; no side variant"
+  },
+  {
+    "id": "497de0ca-1b04-5a45-aebb-8c66435e21da",
+    "fixed_component_code": "BF-FC0016",
+    "product_id": "c09593c7-e9cf-5803-857e-19f476a70f78",
+    "component": "Colour: Charcoal Grey"
+  },
+  {
+    "id": "322ff149-c9be-5cb6-9bb0-a5082acdf57f",
+    "fixed_component_code": "BF-FC0017",
+    "product_id": "9c617c5e-553b-59b6-ba5d-5f221fab7f8e",
+    "component": "Colour: Charcoal Grey"
+  },
+  {
+    "id": "5928b8ed-c818-5878-adbc-b75158f4f0f4",
+    "fixed_component_code": "BF-FC0018",
+    "product_id": "ef527981-6832-5e4e-be26-85a92ab8a2b9",
+    "component": "Colour: Black"
+  },
+  {
+    "id": "2407928f-1135-5af3-a6a2-d5baba64dab3",
+    "fixed_component_code": "BF-FC0019",
+    "product_id": "922d3d5c-9a35-56fe-9b2f-ec9e4ecbe09e",
+    "component": "Colour: Black"
+  },
+  {
+    "id": "de606471-e387-50dd-952d-fd7c4179b7b3",
+    "fixed_component_code": "BF-FC0020",
+    "product_id": "18311492-2804-5141-960f-06339a08b74d",
+    "component": "Colour: Black"
+  },
+  {
+    "id": "7eea2c8c-0754-582a-8056-e6d9da19a3c2",
+    "fixed_component_code": "BF-FC0021",
+    "product_id": "1b7b1d66-cde6-58be-b0c0-ac70ef97020c",
+    "component": "Colour: Grey"
+  },
+  {
+    "id": "866d3c8c-5990-5c64-a93b-abc88e8e427b",
+    "fixed_component_code": "BF-FC0022",
+    "product_id": "d099330a-1af5-507f-bf68-09254f0e5e2b",
+    "component": "Colour: Grey"
+  },
+  {
+    "id": "b73140d0-631f-574d-b457-9a9f730532a7",
+    "fixed_component_code": "BF-FC0023",
+    "product_id": "fb449c69-b18f-52df-ab7c-ab36bb97ad93",
+    "component": "Colour: Grey"
+  },
+  {
+    "id": "9aab6665-0024-5479-ba53-b6a5dbd13302",
+    "fixed_component_code": "BF-FC0024",
+    "product_id": "7191951f-6bc7-58a7-9e33-1e6de2fa4848",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "77b26729-4b0b-573f-b354-a710a6f20b08",
+    "fixed_component_code": "BF-FC0025",
+    "product_id": "113488b9-13ac-5310-a2b1-f6cc0ce34969",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "0bf4b8d2-7daa-5ae7-983c-b0cd3cd24d18",
+    "fixed_component_code": "BF-FC0026",
+    "product_id": "3822a534-e844-59ce-aa29-db28d98414c0",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "43ee1af5-b90d-53b6-994c-f5a51de67984",
+    "fixed_component_code": "BF-FC0027",
+    "product_id": "ff028668-e66e-5c42-a413-d9c836947cf3",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "552f1410-952c-58ff-9d42-8914fdb2d36c",
+    "fixed_component_code": "BF-FC0028",
+    "product_id": "cd360f3d-5f15-5a2d-b8b1-279228f3462d",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "b7300a6d-d3e4-5695-8c52-1e2d33ba6c4b",
+    "fixed_component_code": "BF-FC0029",
+    "product_id": "63266218-3824-5057-aafd-ebe0d0e1b85d",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "30d08a89-40d9-57e5-8f98-ff51f5d03a6f",
+    "fixed_component_code": "BF-FC0030",
+    "product_id": "8bace920-5b11-5fea-b60b-e15a423ce5ba",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "f46d095f-8e9d-5172-8c16-f8c5a50511e2",
+    "fixed_component_code": "BF-FC0031",
+    "product_id": "cb421337-3a7b-585e-abe0-e02e0e303b77",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "726c5864-d384-537f-bd9e-2f462a03759b",
+    "fixed_component_code": "BF-FC0032",
+    "product_id": "ec6c8c53-cc7d-5d33-9cff-c4bc347d8fa3",
+    "component": "Chair count fixed by product"
+  },
+  {
+    "id": "512a7122-a05a-563c-91e4-9d7f492195fb",
+    "fixed_component_code": "BF-FC0033",
+    "product_id": "208e1323-c76f-57a2-86a5-ef5076009713",
+    "component": "No variants currently defined"
+  },
+  {
+    "id": "0b39f8b6-e21d-5e6e-b547-4464ac7dc4ad",
+    "fixed_component_code": "BF-FC0034",
+    "product_id": "b481c674-17c6-57f9-82c6-1950aca78cde",
+    "component": "No variants currently defined"
+  },
+  {
+    "id": "a6790861-f85d-5e45-979e-393da9630f49",
+    "fixed_component_code": "BF-FC0035",
+    "product_id": "a0628c52-7536-52aa-965a-defac2b9474a",
+    "component": "No variants currently defined"
+  },
+  {
+    "id": "767c5597-3412-519c-ad13-6ae459e49d9f",
+    "fixed_component_code": "BF-FC0036",
+    "product_id": "7dcafc96-5c86-58ba-b36a-2b956dead62b",
+    "component": "No variants currently defined"
+  },
+  {
+    "id": "88ccb755-9bf6-5358-ac9d-82a44f024a0d",
+    "fixed_component_code": "BF-FC0037",
+    "product_id": "7c0a8b78-b40a-57f5-8792-bf9c349a2d9f",
+    "component": "No variants currently defined"
+  },
+  {
+    "id": "7244f37f-9c9f-569a-aa3f-22e779f41909",
+    "fixed_component_code": "BF-FC0038",
+    "product_id": "778d481c-9b24-5069-8961-333deac34ffd",
+    "component": "No variants currently defined"
+  }
+]

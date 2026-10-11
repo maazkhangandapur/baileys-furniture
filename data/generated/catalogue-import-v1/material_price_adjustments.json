@@ -1,0 +1,2842 @@
+[
+  {
+    "id": "abf71b08-53cb-5627-8a76-cc6110f07dce",
+    "adjustment_code": "BF-MA0001",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "735075c9-01f6-5415-8362-fa9bad2ca4ac",
+    "adjustment_code": "BF-MA0002",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "59ff3431-3851-5934-a66c-39fe9ba2b5b9",
+    "adjustment_code": "BF-MA0003",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5ec7bef2-df0a-5b48-b1b1-82ac58bf97c5",
+    "adjustment_code": "BF-MA0004",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "dda01f56-654e-5f99-93cd-e99b0204a4f6",
+    "adjustment_code": "BF-MA0005",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "adc644c7-a836-5e1d-982a-b33237651a0c",
+    "adjustment_code": "BF-MA0006",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4c6de8b4-b8a4-501d-b24e-e75401062466",
+    "adjustment_code": "BF-MA0007",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "163aad1c-afc2-5d15-a4d5-a1fb68f077d5",
+    "adjustment_code": "BF-MA0008",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "8479704f-657b-5485-bcfd-65ef22cc62ac",
+    "adjustment_code": "BF-MA0009",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "62d81fb9-21ff-56b3-9529-d691df9a0221",
+    "adjustment_code": "BF-MA0010",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "44aa0103-d975-5c84-8c35-9f36d2251bc8",
+    "adjustment_code": "BF-MA0011",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1ad02848-1843-595e-9d74-439c40f4f679",
+    "adjustment_code": "BF-MA0012",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "aa5b13c4-9fdb-5879-99b0-317874a56797",
+    "adjustment_code": "BF-MA0013",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "bc92395b-629b-5b3a-abd9-3b7292a1e21f",
+    "adjustment_code": "BF-MA0014",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d1325c7e-fbca-5109-a0bb-528ae234a136",
+    "adjustment_code": "BF-MA0015",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "775ed186-75d5-5010-b3a3-91a66b87816d",
+    "adjustment_code": "BF-MA0016",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4dbe64d9-23bf-5001-a4df-e810ee3ab299",
+    "adjustment_code": "BF-MA0017",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a9152088-a052-5833-bd42-413b9e32354f",
+    "adjustment_code": "BF-MA0018",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "8985d267-dac3-5de0-b7c8-8959efb0e98d",
+    "adjustment_code": "BF-MA0019",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "150810fa-f229-5add-8572-9bfe332e0dd2",
+    "adjustment_code": "BF-MA0020",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7b57675c-3012-5477-a12f-3beec2bfcd77",
+    "adjustment_code": "BF-MA0021",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a57ed584-3bd5-5e49-bd58-f8502fb87d46",
+    "adjustment_code": "BF-MA0022",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "44cb36a3-341d-5bf1-8450-7af2e71bbec5",
+    "adjustment_code": "BF-MA0023",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "24008fab-79c2-583f-ab41-5ef69ac6e644",
+    "adjustment_code": "BF-MA0024",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "fef4e05c-8dec-5442-8069-a1b26225f73e",
+    "adjustment_code": "BF-MA0025",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1ae8c7f9-faa9-5587-b55a-04e1dece4038",
+    "adjustment_code": "BF-MA0026",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2ee3758b-8faa-5af4-9f6f-eb48288a44e9",
+    "adjustment_code": "BF-MA0027",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "32af4839-9b8a-5329-be31-7c9c88cbbacd",
+    "adjustment_code": "BF-MA0028",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9c5275ac-8c11-53ce-b3e9-d7e406ce9557",
+    "adjustment_code": "BF-MA0029",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b423145c-8fc1-577c-8d2b-e403215a7ac5",
+    "adjustment_code": "BF-MA0030",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "92b54922-9d1c-546c-90d8-2d0dc170eb76",
+    "adjustment_code": "BF-MA0031",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b8fbfa36-b12c-5f6a-8058-936b27effd38",
+    "adjustment_code": "BF-MA0032",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ef89e019-f4ad-5220-9510-f118830a879b",
+    "adjustment_code": "BF-MA0033",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "42e09fa0-d7a1-5304-a9ba-1d25b9323be2",
+    "adjustment_code": "BF-MA0034",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "04176ca0-e920-5ee5-af13-611b434ea957",
+    "adjustment_code": "BF-MA0035",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "6e135886-4c2f-5f82-b0a9-1dba0d7a131f",
+    "adjustment_code": "BF-MA0036",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "8e3cae67-a0f5-521d-a2ef-0dcf02016374",
+    "adjustment_code": "BF-MA0037",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e29d974f-ce39-55be-9da2-d346fa0efe3b",
+    "adjustment_code": "BF-MA0038",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2f3adf55-60b7-5ecf-a440-02b79c872127",
+    "adjustment_code": "BF-MA0039",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "3ac4eff3-da06-5446-995c-7266e567ef80",
+    "adjustment_code": "BF-MA0040",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "31e444db-a694-560f-a5f8-2bf4da29d4e4",
+    "adjustment_code": "BF-MA0041",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "bf212b13-dfe7-5e10-b6de-270d500caff0",
+    "adjustment_code": "BF-MA0042",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "77794487-5f7c-5ada-83e5-7a1a018c7831",
+    "adjustment_code": "BF-MA0043",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e528a7a8-9ed2-535f-91be-f4805ce25298",
+    "adjustment_code": "BF-MA0044",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c5257e9d-5a48-51a6-a0fc-4dc720ed5514",
+    "adjustment_code": "BF-MA0045",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "70608000-935b-576e-b280-18a5feaa0821",
+    "adjustment_code": "BF-MA0046",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "930d20ad-9d11-599e-a38c-24cf07e0e043",
+    "adjustment_code": "BF-MA0047",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "326613f8-bcd8-57a2-93a5-c24974a4b300",
+    "adjustment_code": "BF-MA0048",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "fa9cadd5-d7de-5cad-81fd-bfaf7d2c5ebe",
+    "adjustment_code": "BF-MA0049",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "98cdafa5-0204-5f81-b31f-750378cff42d",
+    "adjustment_code": "BF-MA0050",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "6691e1c9-5955-5cf7-9bfc-244b2d8d6e0c",
+    "adjustment_code": "BF-MA0051",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a9547846-604c-5ff1-b334-82687054a7f7",
+    "adjustment_code": "BF-MA0052",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d28e91c3-8746-5413-a93a-d640980c09bb",
+    "adjustment_code": "BF-MA0053",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "3eee65ec-3d0c-5f04-9120-45d89bc1a109",
+    "adjustment_code": "BF-MA0054",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7d2292fe-ac06-5c61-b3b0-594f7eeaaec7",
+    "adjustment_code": "BF-MA0055",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7ad9567b-c306-5d1e-a241-6f5f3a28e2f9",
+    "adjustment_code": "BF-MA0056",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "538ba7ca-e902-5253-a9fb-adba8bc0e5f6",
+    "adjustment_code": "BF-MA0057",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a382885d-4db6-5b94-8a00-95224b395360",
+    "adjustment_code": "BF-MA0058",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f3f5d684-b3fb-56df-b24d-32bfed4e958c",
+    "adjustment_code": "BF-MA0059",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "116b46ac-588a-5d5a-a459-ed7a3d1f5b92",
+    "adjustment_code": "BF-MA0060",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "560569ea-a006-57f9-8e74-0e8818c898a0",
+    "adjustment_code": "BF-MA0061",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "dc68f84e-ab13-574a-b299-55ca0f067f39",
+    "adjustment_code": "BF-MA0062",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e17338b4-21fd-5b83-a776-ef084e8ad3c9",
+    "adjustment_code": "BF-MA0063",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "73d7c92a-07b0-50f7-a3d3-1552072340e1",
+    "adjustment_code": "BF-MA0064",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e7880bb8-486a-5edd-990b-2bbe360696a0",
+    "adjustment_code": "BF-MA0065",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "fe348f4c-466d-54db-ac60-18a7181b45d8",
+    "adjustment_code": "BF-MA0066",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "3a369996-a6fa-5b95-992e-12fd7b2fda69",
+    "adjustment_code": "BF-MA0067",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "72536286-97d6-591e-bcbd-a0362dc01205",
+    "adjustment_code": "BF-MA0068",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e7a60c3b-54fb-580b-9abb-c2800a13ca7a",
+    "adjustment_code": "BF-MA0069",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1358d4ac-ca22-505f-b2ab-1610409f88c9",
+    "adjustment_code": "BF-MA0070",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c2095621-4e67-5906-8581-4c5ad1758590",
+    "adjustment_code": "BF-MA0071",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e3f2838b-77ad-5797-b7d3-5047e7c4b8a1",
+    "adjustment_code": "BF-MA0072",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "bf895f13-0c90-5a3b-9245-4e761dce8cf1",
+    "adjustment_code": "BF-MA0073",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "99eabbe9-6ae4-5c9c-bd7a-5eb598ca9c49",
+    "adjustment_code": "BF-MA0074",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e619b266-1394-5ae1-a063-1322b07c58a1",
+    "adjustment_code": "BF-MA0075",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "8d3afaef-75ff-53a5-804d-99c276ce6ff0",
+    "adjustment_code": "BF-MA0076",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4053a04b-46cf-5748-bcd3-cd523caab624",
+    "adjustment_code": "BF-MA0077",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c1bd6714-e0de-550e-a548-8242014fa90e",
+    "adjustment_code": "BF-MA0078",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "08a7a89f-3e32-5247-befe-24f3286df6b0",
+    "adjustment_code": "BF-MA0079",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b45ab8b7-ffd9-5c81-b318-f41eb88b8975",
+    "adjustment_code": "BF-MA0080",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1adcc284-425e-53b8-8cf1-106d8257fdca",
+    "adjustment_code": "BF-MA0081",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2d4c330e-3c01-53c6-b4bc-9305b6c0bf27",
+    "adjustment_code": "BF-MA0082",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c33f1ea9-e751-5c38-bd82-029ae0208157",
+    "adjustment_code": "BF-MA0083",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1ad8210c-147d-5fe9-bdf1-5d4aa08ff9a4",
+    "adjustment_code": "BF-MA0084",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1053b28b-b4eb-52d3-a5e5-28149df7825e",
+    "adjustment_code": "BF-MA0085",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e53204a4-5d25-5011-8523-b98adbb084bd",
+    "adjustment_code": "BF-MA0086",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "180b09ca-e43b-50e6-81d8-1a37d0fa29d2",
+    "adjustment_code": "BF-MA0087",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a9c94984-e000-5487-a6d1-c7eac82acac7",
+    "adjustment_code": "BF-MA0088",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e4f1b9a8-39cb-50bd-9e25-b305a2a76721",
+    "adjustment_code": "BF-MA0089",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9312ca8e-3d66-5e19-ac6f-9c8402129c4c",
+    "adjustment_code": "BF-MA0090",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "cf6bde6d-e500-5159-a01d-2e92b6b95326",
+    "adjustment_code": "BF-MA0091",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "72f85600-3a2e-526e-aa8f-f111444d3e0f",
+    "adjustment_code": "BF-MA0092",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "042bd180-c33d-53ed-b08b-9a5808baf875",
+    "adjustment_code": "BF-MA0093",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "26440e43-0da4-5f45-8c1b-8cc516955444",
+    "adjustment_code": "BF-MA0094",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "775e3d23-3e4e-5f04-92b9-14029a55a564",
+    "adjustment_code": "BF-MA0095",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1815bc51-50f1-5d59-b807-a6aa99c8248f",
+    "adjustment_code": "BF-MA0096",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d0e47707-cf89-524c-beee-5ff92f57403f",
+    "adjustment_code": "BF-MA0097",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Suede",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7516b074-1285-5db7-b7c2-47d5bc086705",
+    "adjustment_code": "BF-MA0098",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Suede",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "6cf7b6a6-99dc-5b09-a217-e2b0c7bc7a76",
+    "adjustment_code": "BF-MA0099",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Suede",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ff927a76-b7b8-57ec-9db5-fa6bdc2db0d0",
+    "adjustment_code": "BF-MA0100",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "material": "Suede",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "34668d8b-ed9a-59d4-bcaa-d179e186df4f",
+    "adjustment_code": "BF-MA0101",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "06b0e4ba-4da3-5022-ad54-c12decac97aa",
+    "adjustment_code": "BF-MA0102",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4ca3e9d3-9200-5161-84a7-b0bb4bc1aab5",
+    "adjustment_code": "BF-MA0103",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ca31ad65-2007-50a2-83b4-418e9a2fcb3a",
+    "adjustment_code": "BF-MA0104",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a5158b65-5987-53bf-8f48-198f1bab41d4",
+    "adjustment_code": "BF-MA0105",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b6c635d3-1381-568e-854e-44c1897b3946",
+    "adjustment_code": "BF-MA0106",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "20412bb6-39a2-5e43-a9d8-d4483e7af9dc",
+    "adjustment_code": "BF-MA0107",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4213565f-669e-519c-9ed7-549026a99ac2",
+    "adjustment_code": "BF-MA0108",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "201e0ec8-36e3-5577-a8ea-217556ac8280",
+    "adjustment_code": "BF-MA0109",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Linen",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d99c0711-e352-52e8-976a-35e091bd71c4",
+    "adjustment_code": "BF-MA0110",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Linen",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "75c29a61-f44c-51a8-99cb-b9d3ed755fd4",
+    "adjustment_code": "BF-MA0111",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Linen",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "05af82a9-5280-5f01-928e-487f7445a404",
+    "adjustment_code": "BF-MA0112",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Linen",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "0068c7fe-8ba0-524d-9d3d-62da8d0d0817",
+    "adjustment_code": "BF-MA0113",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Suede",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f7ebeca0-5806-51fd-8046-7a35e23135d6",
+    "adjustment_code": "BF-MA0114",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Suede",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "dbfe3215-e059-5dc3-a20c-cf84d10bc840",
+    "adjustment_code": "BF-MA0115",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Suede",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2fc13d84-e458-5997-8f7f-c47777062ca8",
+    "adjustment_code": "BF-MA0116",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "material": "Suede",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ba224120-8eaa-5c31-b6b2-c6f7050dd816",
+    "adjustment_code": "BF-MA0117",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "56becd6c-adcb-5724-ab41-d4af82462366",
+    "adjustment_code": "BF-MA0118",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "07399f39-f5f7-5505-aa96-663a3b94a28d",
+    "adjustment_code": "BF-MA0119",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5d30379c-2cc0-5207-a885-c5f567f25df5",
+    "adjustment_code": "BF-MA0120",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "0ec6614e-00cd-5151-9a36-c38b1c30648e",
+    "adjustment_code": "BF-MA0121",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "054edbe6-5f51-57c9-bd97-369a202b45e3",
+    "adjustment_code": "BF-MA0122",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2c12ffeb-4059-522c-bc0d-75cf265e3f53",
+    "adjustment_code": "BF-MA0123",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "0a7535c9-a66a-5797-8087-725ce3fcea8d",
+    "adjustment_code": "BF-MA0124",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9ddf0caf-253e-5da6-9b71-b94fd25243c2",
+    "adjustment_code": "BF-MA0125",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "fad0d676-df56-57e4-9475-8e92fb81340b",
+    "adjustment_code": "BF-MA0126",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4ab91b15-d3df-5cc5-a503-d32ba1e024ba",
+    "adjustment_code": "BF-MA0127",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "baeccab2-53da-570a-af44-e3eb46dae576",
+    "adjustment_code": "BF-MA0128",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "53803aef-b437-5acc-a488-f95054407869",
+    "adjustment_code": "BF-MA0129",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b4e1bd6e-7908-53f7-8f35-1c1d1d266f3e",
+    "adjustment_code": "BF-MA0130",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "754e5f18-fe90-5866-9f27-3f5e52d17f4f",
+    "adjustment_code": "BF-MA0131",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "31582375-8b3e-50bf-851b-f3c6f7eadfe6",
+    "adjustment_code": "BF-MA0132",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b1577941-0651-51b2-84e6-3e52248478d4",
+    "adjustment_code": "BF-MA0133",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9b364238-3fb5-5c2b-a9ae-0100674f47f8",
+    "adjustment_code": "BF-MA0134",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e8962ae4-fa55-5daa-a19e-1c43855c8905",
+    "adjustment_code": "BF-MA0135",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7a37c40a-a8c7-5c39-925b-529af7451ee8",
+    "adjustment_code": "BF-MA0136",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b73e0041-8b18-5caa-b8aa-f7143dc54db9",
+    "adjustment_code": "BF-MA0137",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "590a6008-5ca7-5f19-b28f-3264fbeeb90c",
+    "adjustment_code": "BF-MA0138",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e6d35b58-03b7-5b9a-b8e3-4cb3366460e8",
+    "adjustment_code": "BF-MA0139",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d7f167ee-0cbf-599b-8c40-ca3d4dc69c73",
+    "adjustment_code": "BF-MA0140",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4af60e33-3cef-5ae4-9bd3-62a9cbdf4dd6",
+    "adjustment_code": "BF-MA0141",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "358f0568-7a05-57d4-b201-593e34bb28aa",
+    "adjustment_code": "BF-MA0142",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f7e6feef-dbf1-57f5-b007-eb4c4a21338c",
+    "adjustment_code": "BF-MA0143",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5dc7dd3b-1086-56fc-9047-b244b0f5e006",
+    "adjustment_code": "BF-MA0144",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e2558635-192f-5bc3-ac0a-d58104813d9b",
+    "adjustment_code": "BF-MA0145",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1bdd6b97-af79-5239-8cbd-303e6fc4f57f",
+    "adjustment_code": "BF-MA0146",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "cf4857f2-9dd2-590f-ab7f-55673cc9be5c",
+    "adjustment_code": "BF-MA0147",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "daafeac3-3a6d-508b-ab45-4f63d1cc154f",
+    "adjustment_code": "BF-MA0148",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "842b5d6c-e14d-5f3d-93bf-7327c3f1f45e",
+    "adjustment_code": "BF-MA0149",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "899d7b0f-7670-5faa-8847-2d9c2a9424fa",
+    "adjustment_code": "BF-MA0150",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f390a538-2b02-5144-98a0-18b4a8741a1b",
+    "adjustment_code": "BF-MA0151",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "969baa9c-c96c-531a-8572-1343e827599d",
+    "adjustment_code": "BF-MA0152",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "da7b7fbe-3cf5-54ca-ae71-134ef288162e",
+    "adjustment_code": "BF-MA0153",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "bc618dbd-fbc4-59b8-8901-141a585460c5",
+    "adjustment_code": "BF-MA0154",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "20ebe8d3-5f92-5a2a-82d2-fe616257d84d",
+    "adjustment_code": "BF-MA0155",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b49bbc4e-db93-5599-badd-033c902868ae",
+    "adjustment_code": "BF-MA0156",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9e271e2d-33ab-502c-ba4f-4971803965cb",
+    "adjustment_code": "BF-MA0157",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "18310eaa-987a-55cf-9b3a-48dee17f2cd4",
+    "adjustment_code": "BF-MA0158",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "233a3e31-4a08-54b7-8007-1ffcc5f7b92d",
+    "adjustment_code": "BF-MA0159",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d845f754-fe45-5f9c-a18d-63ffef609ad2",
+    "adjustment_code": "BF-MA0160",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7db7fe81-0751-5179-8f5f-2883cadd167c",
+    "adjustment_code": "BF-MA0161",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "44016542-67c4-5aba-b7e5-b050fe2f1f91",
+    "adjustment_code": "BF-MA0162",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7126c9fd-450a-5cdd-93bb-2d12a5f1008c",
+    "adjustment_code": "BF-MA0163",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "fa72d497-6e60-56c8-bcf0-93d4b9c6b5f4",
+    "adjustment_code": "BF-MA0164",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "67dacac8-2199-5e0f-a7d0-59ee54dce6b9",
+    "adjustment_code": "BF-MA0165",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d0b1c34f-b0c9-5564-841a-dc9d263a2b73",
+    "adjustment_code": "BF-MA0166",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1996f465-4ff8-5bb3-a84d-584f3624e177",
+    "adjustment_code": "BF-MA0167",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7b26244d-f9b3-5a43-8360-c634c8926e17",
+    "adjustment_code": "BF-MA0168",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "72b32272-be54-551b-afec-6890437bb3cb",
+    "adjustment_code": "BF-MA0169",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b01b5c5c-0d40-5778-a27e-c6521d8c5506",
+    "adjustment_code": "BF-MA0170",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c9ff2bb6-b172-5b2a-bbdb-caf32694e5f0",
+    "adjustment_code": "BF-MA0171",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1e019b86-2806-5a6c-96f8-f650d8d01bea",
+    "adjustment_code": "BF-MA0172",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1a3bf021-e42d-560f-8ec1-2908e6394eb0",
+    "adjustment_code": "BF-MA0173",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4e42ec85-0da8-5cfd-8f19-e848662e2334",
+    "adjustment_code": "BF-MA0174",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "69735206-c595-5f2d-b4e7-a8a49a1b017b",
+    "adjustment_code": "BF-MA0175",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1bb1c3c7-b0cd-5081-b264-b01f6e3e7d31",
+    "adjustment_code": "BF-MA0176",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "8b0e5e56-00f2-5e10-964f-7e7970358f31",
+    "adjustment_code": "BF-MA0177",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "139fd317-6eaa-51ae-9f2f-af63255b57c4",
+    "adjustment_code": "BF-MA0178",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "7cfc2794-f69d-545a-8f67-319bb2d92dee",
+    "adjustment_code": "BF-MA0179",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "246844ae-8c3f-5f75-bd4a-270e6ae45f3a",
+    "adjustment_code": "BF-MA0180",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "634edee0-3911-524c-b68a-1d81a69faf3d",
+    "adjustment_code": "BF-MA0181",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "46adb7a5-7300-53ff-9f44-56b9afabcdad",
+    "adjustment_code": "BF-MA0182",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1dfe3a81-9fba-512d-8d7f-905d066e5215",
+    "adjustment_code": "BF-MA0183",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "381ec48c-1cbf-5d08-b193-66645b860ae7",
+    "adjustment_code": "BF-MA0184",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2c0d21f6-9f73-50c1-910d-748a48d30534",
+    "adjustment_code": "BF-MA0185",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "6ac8c890-567e-5bbd-b7f6-e44dffd5016e",
+    "adjustment_code": "BF-MA0186",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "df18eb63-c3a5-500f-a7e6-8ae1fe4aea26",
+    "adjustment_code": "BF-MA0187",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "fd7660b2-e30e-59b7-ad4c-24c277436834",
+    "adjustment_code": "BF-MA0188",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "70edfb5e-a787-5bb6-8d5b-fd564f8c13e4",
+    "adjustment_code": "BF-MA0189",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a70ee024-f688-558f-a236-ad46be4f2139",
+    "adjustment_code": "BF-MA0190",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f2bd0666-a886-574b-9ce9-898f52f42ed5",
+    "adjustment_code": "BF-MA0191",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ad171967-b72a-54c4-983e-b2592a361800",
+    "adjustment_code": "BF-MA0192",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9d28ffd2-606c-5261-ad64-aa0e5611bc5b",
+    "adjustment_code": "BF-MA0193",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "808b4b0f-868c-5cf1-bdac-7ce4af9c828a",
+    "adjustment_code": "BF-MA0194",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "fa16e012-383f-5c38-a130-1d5f4d1f40d2",
+    "adjustment_code": "BF-MA0195",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "8defe520-d12c-528d-a4b1-cbdd9bb40182",
+    "adjustment_code": "BF-MA0196",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5e066478-7c7f-5541-b799-52a02a887f90",
+    "adjustment_code": "BF-MA0197",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "93c8347f-5350-5b75-a444-73d5baa94d5d",
+    "adjustment_code": "BF-MA0198",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9e2c7fcc-cb71-5918-89be-7af0c0845aa6",
+    "adjustment_code": "BF-MA0199",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ca9d96d7-8278-551f-9a80-60c68f0ba430",
+    "adjustment_code": "BF-MA0200",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f2a9ff8d-a8b9-58a9-913e-afff1e7f8ea9",
+    "adjustment_code": "BF-MA0201",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "bce86015-0232-5290-a92a-bcd04650b729",
+    "adjustment_code": "BF-MA0202",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "10dee2e6-0685-5dfa-a18a-9115fe627c04",
+    "adjustment_code": "BF-MA0203",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "357dddcf-ba18-5f68-9a7a-6e36eb257b88",
+    "adjustment_code": "BF-MA0204",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "228be367-5b1a-5a82-b4a6-c8739fa96d01",
+    "adjustment_code": "BF-MA0205",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "19efea29-bfe0-5202-a71d-aaa96576f5d0",
+    "adjustment_code": "BF-MA0206",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9bdf6831-4193-5355-aedc-fd93babb909e",
+    "adjustment_code": "BF-MA0207",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "57bdf3bf-6aff-5593-82c8-13b5f0d709cc",
+    "adjustment_code": "BF-MA0208",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5ab4fc4b-fc87-5b3f-98d7-31ac644ca5f4",
+    "adjustment_code": "BF-MA0209",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a3121e1b-7ba3-502c-906c-e3ba0c635ae4",
+    "adjustment_code": "BF-MA0210",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d3418f49-9170-57b2-aadd-d05e2fabe53e",
+    "adjustment_code": "BF-MA0211",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c044a60d-881b-5302-a902-ad2b056de484",
+    "adjustment_code": "BF-MA0212",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "64bd1cd4-b95b-5b8d-a60c-1d4ab92c0398",
+    "adjustment_code": "BF-MA0213",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e8b59f62-1117-515c-ae25-5e4a64a3a887",
+    "adjustment_code": "BF-MA0214",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "125746e2-6ad1-53a3-b258-7fdf7f2eaa2d",
+    "adjustment_code": "BF-MA0215",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1e853694-0474-5f8a-b2b2-9e53465daa03",
+    "adjustment_code": "BF-MA0216",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "44b187e6-63d6-5260-aab2-a7a160ed8af1",
+    "adjustment_code": "BF-MA0217",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "41574aec-9ca9-591f-8008-58f17da6b4d9",
+    "adjustment_code": "BF-MA0218",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c40acb84-c81d-5efb-8a3c-d1d7994986c4",
+    "adjustment_code": "BF-MA0219",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2497434c-b352-5002-b679-46906683fdd2",
+    "adjustment_code": "BF-MA0220",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "17ae7fb5-a5a8-5682-a85b-7c42f9c9b423",
+    "adjustment_code": "BF-MA0221",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2cc987e0-2328-557c-9d98-a376d7a450f6",
+    "adjustment_code": "BF-MA0222",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "0d820a23-08ae-5820-8f42-3f003ba3c03d",
+    "adjustment_code": "BF-MA0223",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "77d4a1f7-5fc6-5acd-8daf-4e6e6f0e4c4a",
+    "adjustment_code": "BF-MA0224",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c7933278-550f-59a5-b27a-1a2bd2444cad",
+    "adjustment_code": "BF-MA0225",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ac3d9efc-2568-519b-9c4e-7f1e6d95d8db",
+    "adjustment_code": "BF-MA0226",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "13452644-175d-53e6-ae4f-886ae200eee6",
+    "adjustment_code": "BF-MA0227",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "2aa8a7b7-ec6d-5dea-abac-b1dcd9989a87",
+    "adjustment_code": "BF-MA0228",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a20a69d4-74cc-509f-b6eb-9208ea46c5a0",
+    "adjustment_code": "BF-MA0229",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "22009589-0432-5922-91d1-e80b25bdd493",
+    "adjustment_code": "BF-MA0230",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "74cbfe3c-c2dc-55ef-891c-8a6599137f77",
+    "adjustment_code": "BF-MA0231",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ad1070c6-ae30-54e7-aa7d-2c2ddeeaa3f7",
+    "adjustment_code": "BF-MA0232",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1c62e575-1e5f-5703-b4e2-e47529ed7477",
+    "adjustment_code": "BF-MA0233",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "59bafd4f-9017-52da-bf44-1714722359a5",
+    "adjustment_code": "BF-MA0234",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "9ce1b7c5-b125-5e3c-b17c-7fc8ab819e2c",
+    "adjustment_code": "BF-MA0235",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "06e4e914-f6c5-57cd-9f7d-b7e24c1e15fc",
+    "adjustment_code": "BF-MA0236",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "96e2f166-8ae2-55ba-950a-391ee9690196",
+    "adjustment_code": "BF-MA0237",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "abe74a2b-bdc4-5b01-a9c1-978f4f05133f",
+    "adjustment_code": "BF-MA0238",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a6d0a616-08f9-5123-8aa9-1d9f9d488a5e",
+    "adjustment_code": "BF-MA0239",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d3d28877-2dcf-543b-87cd-241a8aa08213",
+    "adjustment_code": "BF-MA0240",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "099a7aeb-c5b2-58cb-99a0-4b3579cc095b",
+    "adjustment_code": "BF-MA0241",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "52ca2ac0-2c0b-5148-b040-bbf87c584cb0",
+    "adjustment_code": "BF-MA0242",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4702d8c0-894f-585a-875f-5bf4d1b5106b",
+    "adjustment_code": "BF-MA0243",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "67e1ae57-7162-5dd3-9504-3a3acd0c4063",
+    "adjustment_code": "BF-MA0244",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "3ca1cfbe-0123-5fab-8263-4ab9dfe66c52",
+    "adjustment_code": "BF-MA0245",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "6f1f3b43-a8c4-5e3d-80c9-c4f915887140",
+    "adjustment_code": "BF-MA0246",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "b84b48da-7adf-59d4-ba9f-bb8192dd4041",
+    "adjustment_code": "BF-MA0247",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f7a6c0c3-e178-58f2-bc73-703ece3e3c3a",
+    "adjustment_code": "BF-MA0248",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "18a3054b-3dd9-5be1-bac2-d59db45a776c",
+    "adjustment_code": "BF-MA0249",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d8895619-714d-57d9-a7f7-99fe3f54667c",
+    "adjustment_code": "BF-MA0250",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "225fdf4e-0413-5482-8cfb-cb0ebb00b81f",
+    "adjustment_code": "BF-MA0251",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "0a06bc2d-acca-552f-8d22-446ad33c7637",
+    "adjustment_code": "BF-MA0252",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c1a8c650-6dba-53b3-b0af-ce498505ba1d",
+    "adjustment_code": "BF-MA0253",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5d53646f-b561-5032-8084-aedbef634eab",
+    "adjustment_code": "BF-MA0254",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "dbf65833-7c0a-51f6-8262-f0c0764a9da6",
+    "adjustment_code": "BF-MA0255",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "f217c542-cac3-52bc-b7fd-b299f154c63e",
+    "adjustment_code": "BF-MA0256",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "3c51419a-0b73-5f59-a16c-57f7ce7e0a8c",
+    "adjustment_code": "BF-MA0257",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "328678f0-2b5d-5ddb-8ea2-a2eef781106a",
+    "adjustment_code": "BF-MA0258",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "40143a44-cdb7-5867-b064-079d64e1aff7",
+    "adjustment_code": "BF-MA0259",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "74074bce-9167-581a-a231-2eb4acf24d26",
+    "adjustment_code": "BF-MA0260",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a6ddeed4-a1fc-5ccf-b1a7-ba31d72440d4",
+    "adjustment_code": "BF-MA0261",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1206760f-89fe-5f56-834a-1389626f7299",
+    "adjustment_code": "BF-MA0262",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "bc838ff1-6015-58cc-985c-8ce75cc6ce1a",
+    "adjustment_code": "BF-MA0263",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ac48a9d5-2fc9-5828-b841-3075500f6b5f",
+    "adjustment_code": "BF-MA0264",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5ee318dc-ed6e-5ca2-85f3-bdb7f55a4f9a",
+    "adjustment_code": "BF-MA0265",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "1c13d0f4-537c-5750-9b71-86458c9026ef",
+    "adjustment_code": "BF-MA0266",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a739d476-80fb-5240-a262-93a0936d0ed2",
+    "adjustment_code": "BF-MA0267",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "140af1b8-c49e-58d7-8e42-1adf5f31fb7a",
+    "adjustment_code": "BF-MA0268",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "0bd7f3a8-b879-527d-924d-675e2f1a4da1",
+    "adjustment_code": "BF-MA0269",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "317ce57c-66c9-5165-8ad0-c0725353920f",
+    "adjustment_code": "BF-MA0270",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "8c0bf19f-051c-5cef-a41f-f85dc568e56d",
+    "adjustment_code": "BF-MA0271",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "a7ec9678-2e97-575f-9309-8b3a9a75e9ab",
+    "adjustment_code": "BF-MA0272",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "befdef6e-90f9-5092-8740-256ec8f74735",
+    "adjustment_code": "BF-MA0273",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Crush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "72ab1bed-c480-52a0-a9f1-89c2aee02904",
+    "adjustment_code": "BF-MA0274",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Crush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "ce10af46-5705-5650-9136-5db3378e162c",
+    "adjustment_code": "BF-MA0275",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Crush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "d96c4d44-638e-5234-bd6f-955c7d680435",
+    "adjustment_code": "BF-MA0276",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Crush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "4bce1ffd-7d73-55c4-9ee0-a8403914ab75",
+    "adjustment_code": "BF-MA0277",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Plush Velvet",
+    "size": "Single",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "295563b4-bc34-593e-889b-a6d37f059d97",
+    "adjustment_code": "BF-MA0278",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Plush Velvet",
+    "size": "Small Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "10248b85-519c-5fb9-9444-d7fe98d4da1b",
+    "adjustment_code": "BF-MA0279",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Plush Velvet",
+    "size": "Double",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "024f5abb-518b-551f-a395-289afd9c9493",
+    "adjustment_code": "BF-MA0280",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Plush Velvet",
+    "size": "King Size",
+    "adjustment_pence": 2000,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "c49714ea-ecd8-591f-af87-be70830be3ae",
+    "adjustment_code": "BF-MA0281",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Linen Fabric",
+    "size": "Single",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "5ddcd71b-6f5e-5a81-a365-580f95b1cced",
+    "adjustment_code": "BF-MA0282",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Linen Fabric",
+    "size": "Small Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "e791b834-40e9-5b04-895e-c83e5e2347fb",
+    "adjustment_code": "BF-MA0283",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Linen Fabric",
+    "size": "Double",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  },
+  {
+    "id": "bbde4d59-63bc-53a2-bdd1-56419c6f61bb",
+    "adjustment_code": "BF-MA0284",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "material": "Linen Fabric",
+    "size": "King Size",
+    "adjustment_pence": 0,
+    "currency_code": "GBP",
+    "notes": "Additional charge versus base/default material"
+  }
+]

@@ -1,7 +1,9 @@
 # Catalogue database schema
 
-This document describes the first catalogue-only Supabase migration:
-`supabase/migrations/202610110001_catalogue_foundation.sql`.
+This document describes the catalogue schema defined by:
+
+- `supabase/migrations/202610110001_catalogue_foundation.sql`
+- `supabase/migrations/202610110002_allow_none_option_display_order_zero.sql`
 
 The migration defines structure and access controls only. It does not insert CSV
 rows, create application queries, or configure customer, cart, checkout, order,
@@ -116,6 +118,10 @@ Stores the product option-group rows from `04_product_options.csv`.
 - `product_id` references the one canonical `products` row.
 - `product_model`, `option_kind`, `group_name`, `display_order`, raw
   configuration, and implementation rule map directly.
+- A `NONE` row represents a product with no selectable option group, so its
+  source `display_order` is `0`. Selectable `VARIANT` and `ADDON` groups must
+  retain a positive display order. The follow-up migration enforces these two
+  cases explicitly and continues to reject every negative display order.
 - `group_name` must be null for `NONE` rows and present for `VARIANT` or `ADDON`
   rows.
 - `creates_separate_url` is constrained to false, matching all 361 source rows

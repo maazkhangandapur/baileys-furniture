@@ -1,0 +1,5802 @@
+[
+  {
+    "id": "9c5dcc7f-2a0c-54b5-84e4-7012ba408cea",
+    "relation_code": "BF-PC0001",
+    "product_id": "517f6eb4-fe47-57a7-8329-fd9daa5e28b9",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "fa257700-9c28-5bfe-86a6-edc3777f02c4",
+    "relation_code": "BF-PC0002",
+    "product_id": "517f6eb4-fe47-57a7-8329-fd9daa5e28b9",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7d749713-0bf6-51e1-bb09-0f44760d5026",
+    "relation_code": "BF-PC0003",
+    "product_id": "ac400c89-5f1c-5750-ab95-50ea83bde2c3",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "fe05f543-cf61-5801-b81c-8cb89d87e991",
+    "relation_code": "BF-PC0004",
+    "product_id": "ac400c89-5f1c-5750-ab95-50ea83bde2c3",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "be2aab85-88f9-5cd4-b954-44b8c7b990e7",
+    "relation_code": "BF-PC0005",
+    "product_id": "3f73db26-99cb-53ed-9946-ba4709f9643f",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a902484d-1294-52fe-b206-00bb9127e714",
+    "relation_code": "BF-PC0006",
+    "product_id": "3f73db26-99cb-53ed-9946-ba4709f9643f",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "782a6f1d-77e7-5333-8054-1c6308c6125e",
+    "relation_code": "BF-PC0007",
+    "product_id": "0be0ab41-3e7a-5662-8aa1-f7455a9a9acb",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b8d6972f-5a53-5ea2-a98d-0b68bcd8f992",
+    "relation_code": "BF-PC0008",
+    "product_id": "0be0ab41-3e7a-5662-8aa1-f7455a9a9acb",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "02ba4205-078f-5482-8842-4101eb638588",
+    "relation_code": "BF-PC0009",
+    "product_id": "be7e1652-8bda-535b-9dcf-b8dc25b0e6d9",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7c718fc2-4f2f-54b3-8585-28965079ab0e",
+    "relation_code": "BF-PC0010",
+    "product_id": "be7e1652-8bda-535b-9dcf-b8dc25b0e6d9",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "75b0d099-35f7-5da9-a00f-2cb193445f42",
+    "relation_code": "BF-PC0011",
+    "product_id": "b7c77d1b-3cdb-59dc-adee-75a129d98caf",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c2a2908c-b293-5fb8-9658-c1b28264c236",
+    "relation_code": "BF-PC0012",
+    "product_id": "b7c77d1b-3cdb-59dc-adee-75a129d98caf",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "17a7d764-5c18-5680-a51a-8c29bc22e2a6",
+    "relation_code": "BF-PC0013",
+    "product_id": "2ed6d4ca-3f1f-56a7-b66e-2dfa56522d14",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8cfdf346-37ee-5331-a0a4-f93153898de6",
+    "relation_code": "BF-PC0014",
+    "product_id": "2ed6d4ca-3f1f-56a7-b66e-2dfa56522d14",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "be9db935-8c03-57fd-98a2-cf44a64fb9b3",
+    "relation_code": "BF-PC0015",
+    "product_id": "d0fe8e19-93b1-5140-a979-7ef7cb6da56c",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "403bc929-643c-5c18-bf5b-15932e499e51",
+    "relation_code": "BF-PC0016",
+    "product_id": "d0fe8e19-93b1-5140-a979-7ef7cb6da56c",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "85b675a3-95fa-5074-b547-8199a46e1089",
+    "relation_code": "BF-PC0017",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f8c3dc18-c1d1-561a-a6ce-fdc77037ce09",
+    "relation_code": "BF-PC0018",
+    "product_id": "c6c3f0cd-7e26-57cc-85da-66e9bba4af14",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f30bc094-44c9-5e3f-9965-77da6ddd49c2",
+    "relation_code": "BF-PC0019",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "66eccb2b-d9e1-5449-b47a-d9e99aca7c4a",
+    "relation_code": "BF-PC0020",
+    "product_id": "a4945035-2b07-5b87-adc1-c1efd31c51ce",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "691201c0-51cf-59c7-9a11-9b012fefb80f",
+    "relation_code": "BF-PC0021",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9e73f6ef-2d1c-5916-9cd4-ba2a6c42de41",
+    "relation_code": "BF-PC0022",
+    "product_id": "e4983359-acfb-5a35-8f7a-ea5eaddcf50f",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "92e7037a-c808-5d31-8f7b-8349fbc9837e",
+    "relation_code": "BF-PC0023",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cc2e54a9-8945-5e60-9b56-05a252c5327f",
+    "relation_code": "BF-PC0024",
+    "product_id": "d6e41658-d98f-55c2-baf0-389d005180c8",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "21f8db2f-379b-5a6e-b4b1-90e409aae2f5",
+    "relation_code": "BF-PC0025",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "bab23714-a012-5e47-a9cc-4e0d5f58fd8b",
+    "relation_code": "BF-PC0026",
+    "product_id": "5e2e6678-24af-5cc9-aee4-132f92901875",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cbce0f85-4a61-5685-a264-a69ad7ef80e7",
+    "relation_code": "BF-PC0027",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1f80117a-3d4e-5e92-96fb-0c0a770a2b98",
+    "relation_code": "BF-PC0028",
+    "product_id": "20d909e5-f4b6-5994-b620-7957ac72749d",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6969b480-2663-5c5a-8582-c1aef2623b6e",
+    "relation_code": "BF-PC0029",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "04314284-5510-5216-8542-e85ba509a235",
+    "relation_code": "BF-PC0030",
+    "product_id": "60791634-bced-5d25-919c-f6f270b1a25c",
+    "category_id": "dce8ee8c-c101-5fa7-864a-6d3e33724e5c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c47e72e0-eeb4-53d3-b012-7b58d91a8cad",
+    "relation_code": "BF-PC0031",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e6d6a741-afff-5062-99ea-558232ca3d22",
+    "relation_code": "BF-PC0032",
+    "product_id": "dbe2cb78-9098-5e59-b3a5-bc8abddabe97",
+    "category_id": "8d8746a0-abcb-59f6-9e8b-2e218d572183",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "61592702-3a1c-5843-af8a-f269c6118b7f",
+    "relation_code": "BF-PC0033",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "521cd7b6-78ab-5a33-803c-fcc343353d8f",
+    "relation_code": "BF-PC0034",
+    "product_id": "5da5bf31-ec99-58bf-a4c5-4869b0e986ca",
+    "category_id": "8d8746a0-abcb-59f6-9e8b-2e218d572183",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0978127a-23b1-509b-9187-20152e0181b0",
+    "relation_code": "BF-PC0035",
+    "product_id": "603514ec-a0eb-5985-98d7-3b68b96f962d",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4c719d8f-7aab-513f-a13b-2bbeba2e8259",
+    "relation_code": "BF-PC0036",
+    "product_id": "603514ec-a0eb-5985-98d7-3b68b96f962d",
+    "category_id": "2bd02e2e-0e2c-54b3-94b3-c71929d30888",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a747e2d2-82cb-55b4-ae64-9ff5fca9b640",
+    "relation_code": "BF-PC0037",
+    "product_id": "f8ec155c-28f5-5d25-a206-5cd225c7cf81",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6f5b6d00-798d-5ad6-8e50-4f10f9918202",
+    "relation_code": "BF-PC0038",
+    "product_id": "f8ec155c-28f5-5d25-a206-5cd225c7cf81",
+    "category_id": "2bd02e2e-0e2c-54b3-94b3-c71929d30888",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0cde80e6-414a-5d1a-9297-8e9f1e819d94",
+    "relation_code": "BF-PC0039",
+    "product_id": "165db591-4e36-5002-85af-e3506ac400ac",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a406362c-c2d3-5280-a89a-9ceef3d6faeb",
+    "relation_code": "BF-PC0040",
+    "product_id": "165db591-4e36-5002-85af-e3506ac400ac",
+    "category_id": "2bd02e2e-0e2c-54b3-94b3-c71929d30888",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "281dd57a-3ff7-5557-820e-87fe38574c39",
+    "relation_code": "BF-PC0041",
+    "product_id": "f70a1be0-5bd6-5d50-b5c7-e38d806f053d",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c81c71e6-997d-5ca7-9ec6-924d587462eb",
+    "relation_code": "BF-PC0042",
+    "product_id": "f70a1be0-5bd6-5d50-b5c7-e38d806f053d",
+    "category_id": "2bd02e2e-0e2c-54b3-94b3-c71929d30888",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c8a562e2-70dc-563b-af75-348501271dd8",
+    "relation_code": "BF-PC0043",
+    "product_id": "ca2a5121-6dd6-53a7-a142-9f774e059b6c",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "696120e0-e8f5-5d81-95b6-42c753c7b9ca",
+    "relation_code": "BF-PC0044",
+    "product_id": "ca2a5121-6dd6-53a7-a142-9f774e059b6c",
+    "category_id": "a3b3ab69-1092-5b4b-adf8-83e448795863",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5d791113-b2c1-5bd8-a266-35ad08c645b4",
+    "relation_code": "BF-PC0045",
+    "product_id": "cb565f02-da14-5895-abfe-e6bdd27232e4",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5031cea2-5109-5268-ae73-24e5015080ca",
+    "relation_code": "BF-PC0046",
+    "product_id": "cb565f02-da14-5895-abfe-e6bdd27232e4",
+    "category_id": "a3b3ab69-1092-5b4b-adf8-83e448795863",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7dceeb4b-e767-50b9-a748-0e6162d21efb",
+    "relation_code": "BF-PC0047",
+    "product_id": "e77c1bae-107b-5570-b39b-ec369c556da1",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "51ab9d73-bb90-5426-bad3-697c85737057",
+    "relation_code": "BF-PC0048",
+    "product_id": "e77c1bae-107b-5570-b39b-ec369c556da1",
+    "category_id": "a3b3ab69-1092-5b4b-adf8-83e448795863",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b332742b-e943-506a-917a-b0f83ce2407a",
+    "relation_code": "BF-PC0049",
+    "product_id": "fb671c84-043e-5446-9fa2-3ffb9f326911",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ce0c4ffe-ed0a-5cba-b5ef-409578085f1a",
+    "relation_code": "BF-PC0050",
+    "product_id": "fb671c84-043e-5446-9fa2-3ffb9f326911",
+    "category_id": "a3b3ab69-1092-5b4b-adf8-83e448795863",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ee1082d1-366b-51ac-9120-435270ced7e0",
+    "relation_code": "BF-PC0051",
+    "product_id": "b3d046f4-065a-564b-b044-a49313f49ac7",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c72e4fa8-7383-5615-8967-b33f2780681a",
+    "relation_code": "BF-PC0052",
+    "product_id": "b3d046f4-065a-564b-b044-a49313f49ac7",
+    "category_id": "a3b3ab69-1092-5b4b-adf8-83e448795863",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "354d3406-96cd-50dd-9f15-174cb24e26d1",
+    "relation_code": "BF-PC0053",
+    "product_id": "cd900feb-6a1f-5620-ad91-67f97b39c39a",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "beb5d665-4789-5653-9f6c-11ada59f3b13",
+    "relation_code": "BF-PC0054",
+    "product_id": "cd900feb-6a1f-5620-ad91-67f97b39c39a",
+    "category_id": "a3b3ab69-1092-5b4b-adf8-83e448795863",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cb7252b6-390b-5a65-9590-10c37e7d34d4",
+    "relation_code": "BF-PC0055",
+    "product_id": "d87b7408-c271-51c5-ba84-7eb5044720fd",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9086d0d2-df0b-57a7-a758-8aed8290779d",
+    "relation_code": "BF-PC0056",
+    "product_id": "d87b7408-c271-51c5-ba84-7eb5044720fd",
+    "category_id": "c6cf9eaa-0b47-5151-b8c5-277c8c2649b5",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9cd71356-62ae-573c-9f35-529366d1e096",
+    "relation_code": "BF-PC0057",
+    "product_id": "f6afe54e-dd61-50fc-a373-7b71717f4bcb",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "37ccc376-6dda-5f95-8bec-e96da7da9ed2",
+    "relation_code": "BF-PC0058",
+    "product_id": "f6afe54e-dd61-50fc-a373-7b71717f4bcb",
+    "category_id": "c6cf9eaa-0b47-5151-b8c5-277c8c2649b5",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "39eca44e-c2e2-5569-b2ff-53a420a9f35a",
+    "relation_code": "BF-PC0059",
+    "product_id": "2ec4367d-5232-5444-8b9b-c257a1fac870",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "01e8a5b2-9d16-5983-a4c4-d14252b0c1fe",
+    "relation_code": "BF-PC0060",
+    "product_id": "2ec4367d-5232-5444-8b9b-c257a1fac870",
+    "category_id": "c6cf9eaa-0b47-5151-b8c5-277c8c2649b5",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4605ae08-4963-5018-b8ce-492630fe2011",
+    "relation_code": "BF-PC0061",
+    "product_id": "927b15d3-ca47-5508-9151-aa2e5ec93233",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1b03b4e6-b233-5d64-b622-660c8412e445",
+    "relation_code": "BF-PC0062",
+    "product_id": "927b15d3-ca47-5508-9151-aa2e5ec93233",
+    "category_id": "c6cf9eaa-0b47-5151-b8c5-277c8c2649b5",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e368a7a5-e968-5468-ae8c-825d21476da5",
+    "relation_code": "BF-PC0063",
+    "product_id": "6e9d5a1f-d718-58fd-ab8d-e5cbb84b4c2a",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f68c8dae-9ed6-597f-904d-2628fcfc5010",
+    "relation_code": "BF-PC0064",
+    "product_id": "6e9d5a1f-d718-58fd-ab8d-e5cbb84b4c2a",
+    "category_id": "f7da0691-83ae-5d31-a442-8d24923a5965",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2dc38097-1915-5981-a3b6-24d18313436b",
+    "relation_code": "BF-PC0065",
+    "product_id": "a4acd80e-f6c5-5e7e-88c0-5261b39b9c7d",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cd97cf3b-e7ed-5068-a7bf-2b8848f898c9",
+    "relation_code": "BF-PC0066",
+    "product_id": "a4acd80e-f6c5-5e7e-88c0-5261b39b9c7d",
+    "category_id": "f7da0691-83ae-5d31-a442-8d24923a5965",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "37747f0e-6f33-5972-bb0e-a330ef53afb6",
+    "relation_code": "BF-PC0067",
+    "product_id": "2d3f1242-122a-5acd-be63-e93bf4411ff8",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "27587b27-a18e-51e3-908f-49bd5021366b",
+    "relation_code": "BF-PC0068",
+    "product_id": "2d3f1242-122a-5acd-be63-e93bf4411ff8",
+    "category_id": "f7da0691-83ae-5d31-a442-8d24923a5965",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0b8261f3-2992-5289-bbc8-3eaac913ac96",
+    "relation_code": "BF-PC0069",
+    "product_id": "b3395afb-be6e-55ee-9b07-6816d7a7613a",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f36a3f96-f9c3-5003-947e-f2f4f9a9734a",
+    "relation_code": "BF-PC0070",
+    "product_id": "b3395afb-be6e-55ee-9b07-6816d7a7613a",
+    "category_id": "f7da0691-83ae-5d31-a442-8d24923a5965",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "04c8ba2b-3a27-5cd4-8e3e-26755320bd53",
+    "relation_code": "BF-PC0071",
+    "product_id": "cb0b2660-7b34-5c51-a49e-9dbf3fb343d4",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "edf8575c-dcfc-5ca3-b402-45d535888316",
+    "relation_code": "BF-PC0072",
+    "product_id": "cb0b2660-7b34-5c51-a49e-9dbf3fb343d4",
+    "category_id": "f7da0691-83ae-5d31-a442-8d24923a5965",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a9513128-951c-598d-9f96-2a074d4ff973",
+    "relation_code": "BF-PC0073",
+    "product_id": "cfc29791-d2e4-5b9f-b256-099f37187218",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "960b518a-0906-5fa6-895b-7f23a2d08db4",
+    "relation_code": "BF-PC0074",
+    "product_id": "cfc29791-d2e4-5b9f-b256-099f37187218",
+    "category_id": "f7da0691-83ae-5d31-a442-8d24923a5965",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "69c484b8-5d1a-5dcd-bff4-da6cfa640e04",
+    "relation_code": "BF-PC0075",
+    "product_id": "1cfda166-062c-5afa-868a-efda0cfc7d1f",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "181e7549-e247-5905-a0bb-2136b1743ff6",
+    "relation_code": "BF-PC0076",
+    "product_id": "1cfda166-062c-5afa-868a-efda0cfc7d1f",
+    "category_id": "f7da0691-83ae-5d31-a442-8d24923a5965",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b4295b38-7e2a-568f-8ce1-1d09743d0b39",
+    "relation_code": "BF-PC0077",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c9a0f6e7-af7b-5508-8c3b-f2e72b7461c8",
+    "relation_code": "BF-PC0078",
+    "product_id": "95d3a489-2897-5377-be43-bebea1323c84",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8a29aba0-1873-5a86-a649-c8be679930ba",
+    "relation_code": "BF-PC0079",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b93091eb-797d-5a1c-9fa6-6b5839eab514",
+    "relation_code": "BF-PC0080",
+    "product_id": "e6de1fd6-0873-5e41-b2ef-722fe477b8f6",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2d439365-a967-548a-abee-88363d84224e",
+    "relation_code": "BF-PC0081",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6b56ab2d-54b6-5887-ab66-04e101218ad9",
+    "relation_code": "BF-PC0082",
+    "product_id": "04a62590-6a23-5591-8101-ab5098b41754",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4fc33ba6-bd61-50b2-9f15-4a0db8a384d8",
+    "relation_code": "BF-PC0083",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8abc68e4-fd16-5972-82aa-407469dc8107",
+    "relation_code": "BF-PC0084",
+    "product_id": "ba1e8823-7829-53e5-a8ca-fb1dc082a13c",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0888c7a0-9cb5-5ef9-88ca-fd269f567ac1",
+    "relation_code": "BF-PC0085",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d0ca2e70-a207-5ed1-9a42-0cff22231722",
+    "relation_code": "BF-PC0086",
+    "product_id": "78255640-9023-5124-8f5a-1b54a15114c7",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f059b806-5734-59fb-a193-12b6ce3189ab",
+    "relation_code": "BF-PC0087",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1c1673fc-04db-5379-a70b-c1162b0106f6",
+    "relation_code": "BF-PC0088",
+    "product_id": "209e1407-6a7e-5b56-a0af-1a4be637d954",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "18bdb654-6f76-5a30-b975-d7ec90de3e4a",
+    "relation_code": "BF-PC0089",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1eb7cb4d-5c18-538c-96a4-47343bfc3b6e",
+    "relation_code": "BF-PC0090",
+    "product_id": "5052b713-85fb-5e1e-bc0a-4e1f24eb824e",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "86ba69c4-05f5-5c4b-877b-c44a1eaa8e67",
+    "relation_code": "BF-PC0091",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b7b87c28-3cf6-5d83-bbd5-932b22fb429d",
+    "relation_code": "BF-PC0092",
+    "product_id": "8022cbe2-277a-58af-913f-358ecd3b39b3",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d84e987f-8095-56ca-8b59-b2977e197e70",
+    "relation_code": "BF-PC0093",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1e6df0be-c0a2-57c6-b789-f951c2233661",
+    "relation_code": "BF-PC0094",
+    "product_id": "aa133924-f220-5d38-9289-bfb215f2b926",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "64861227-7dc7-56e9-9384-d0c7bb789650",
+    "relation_code": "BF-PC0095",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8c918efe-c951-5bdc-aac1-c2fe2d204fb5",
+    "relation_code": "BF-PC0096",
+    "product_id": "af6be353-e393-5ad1-88bc-ef680642eee1",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "eff9c1ec-6742-5f2d-a103-9c786e07ad59",
+    "relation_code": "BF-PC0097",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2562dc51-ae9d-544d-9e3e-2d470eb7a2b8",
+    "relation_code": "BF-PC0098",
+    "product_id": "aa502ac2-9f3f-5369-9e43-719f2cfafb3c",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "153cd470-7d33-501f-b3f8-7ec179d2b2f2",
+    "relation_code": "BF-PC0099",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "daf3afdd-54b9-5e1a-ab52-df991c3f2ce8",
+    "relation_code": "BF-PC0100",
+    "product_id": "053e0abd-0f3c-5b90-9af7-33ea896c052b",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "31ee563e-4ba4-5159-b756-3636b8d8c087",
+    "relation_code": "BF-PC0101",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c89d5b53-eb07-55d1-8e19-483fd24e1407",
+    "relation_code": "BF-PC0102",
+    "product_id": "e92c848e-eb35-5493-b377-f09689059b70",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "afa9a3f9-78e2-5752-b39d-2a4c8534454e",
+    "relation_code": "BF-PC0103",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "category_id": "7f868cbf-8764-5a4b-8e7a-a1f8b06e565c",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e7ea85c6-2e25-5961-816d-38222ce9acdd",
+    "relation_code": "BF-PC0104",
+    "product_id": "475e69e6-cef6-52b3-9af3-4fa87b6c268e",
+    "category_id": "2690b7c9-578d-50fa-8e99-408ed5626e7f",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "00daa99e-ca00-54a8-98a2-9ec070be42f8",
+    "relation_code": "BF-PC0105",
+    "product_id": "22ba079a-cf75-59e3-8f05-23afcbc94001",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c38b0f4f-b234-5c1a-97b3-3bc4fa3ce2d4",
+    "relation_code": "BF-PC0106",
+    "product_id": "22ba079a-cf75-59e3-8f05-23afcbc94001",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "36500625-b6a9-53cb-b8d0-43eb4aede765",
+    "relation_code": "BF-PC0107",
+    "product_id": "22ba079a-cf75-59e3-8f05-23afcbc94001",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "90f2c4c6-05a5-5eac-8957-90fbb675091f",
+    "relation_code": "BF-PC0108",
+    "product_id": "22ba079a-cf75-59e3-8f05-23afcbc94001",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9472498a-d08d-5512-87a6-71066de73061",
+    "relation_code": "BF-PC0109",
+    "product_id": "22ba079a-cf75-59e3-8f05-23afcbc94001",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "91f30f96-b44c-598b-a114-17ac8f2f8b1c",
+    "relation_code": "BF-PC0110",
+    "product_id": "22ba079a-cf75-59e3-8f05-23afcbc94001",
+    "category_id": "08ce87b5-b26b-5a6b-9065-20ed2a562f0b",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "667f5a05-09d5-591d-ae3e-e93befd8a6df",
+    "relation_code": "BF-PC0111",
+    "product_id": "1672b935-9507-5db9-9af9-216a2d8d56ca",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c518eea8-4ca5-55a4-84cb-8a5c92ff29f8",
+    "relation_code": "BF-PC0112",
+    "product_id": "1672b935-9507-5db9-9af9-216a2d8d56ca",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9eb10bd7-8df1-5f7c-a524-499e719f811c",
+    "relation_code": "BF-PC0113",
+    "product_id": "1672b935-9507-5db9-9af9-216a2d8d56ca",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "645be577-5b37-58fd-b9cd-b580cbf8c869",
+    "relation_code": "BF-PC0114",
+    "product_id": "1672b935-9507-5db9-9af9-216a2d8d56ca",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ee30d9e4-5f6b-553e-9f25-b639d1980146",
+    "relation_code": "BF-PC0115",
+    "product_id": "1672b935-9507-5db9-9af9-216a2d8d56ca",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "536d5791-93ec-5e1a-a323-3530dd44973e",
+    "relation_code": "BF-PC0116",
+    "product_id": "1672b935-9507-5db9-9af9-216a2d8d56ca",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e8c7c6aa-2b47-5072-85b2-3033a958e9e6",
+    "relation_code": "BF-PC0117",
+    "product_id": "54e824b9-4486-5413-b226-ee2dcc26c118",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3bd6f262-4bff-56bd-8b27-c2e1e81b0385",
+    "relation_code": "BF-PC0118",
+    "product_id": "54e824b9-4486-5413-b226-ee2dcc26c118",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1bc72d41-41e7-5326-be1a-6507963d2dfb",
+    "relation_code": "BF-PC0119",
+    "product_id": "54e824b9-4486-5413-b226-ee2dcc26c118",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8c22a597-cbf2-5aac-a65d-ad526334f318",
+    "relation_code": "BF-PC0120",
+    "product_id": "54e824b9-4486-5413-b226-ee2dcc26c118",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "eeaf7933-e2d6-5e70-9be5-c8b160811e66",
+    "relation_code": "BF-PC0121",
+    "product_id": "54e824b9-4486-5413-b226-ee2dcc26c118",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "22c50f2a-9930-58cc-a1db-2d29af135427",
+    "relation_code": "BF-PC0122",
+    "product_id": "54e824b9-4486-5413-b226-ee2dcc26c118",
+    "category_id": "08ce87b5-b26b-5a6b-9065-20ed2a562f0b",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a5fa1ebf-117e-5ff2-8bf3-79f5d118cba2",
+    "relation_code": "BF-PC0123",
+    "product_id": "54e824b9-4486-5413-b226-ee2dcc26c118",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "467c5437-a928-548f-a628-1febf869be3f",
+    "relation_code": "BF-PC0124",
+    "product_id": "e483e044-25a9-5e46-831f-3f625c981a98",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "53e4e3cc-1d4a-5c92-bcdb-0e4e6d7931e8",
+    "relation_code": "BF-PC0125",
+    "product_id": "e483e044-25a9-5e46-831f-3f625c981a98",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "682d6e2f-8a69-5ef6-b309-4b4c42810207",
+    "relation_code": "BF-PC0126",
+    "product_id": "e483e044-25a9-5e46-831f-3f625c981a98",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ea606d8c-8ffb-557b-8533-a3598d60ce20",
+    "relation_code": "BF-PC0127",
+    "product_id": "e483e044-25a9-5e46-831f-3f625c981a98",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "93cf3782-2da9-55c6-9f87-27e3955cd73e",
+    "relation_code": "BF-PC0128",
+    "product_id": "e483e044-25a9-5e46-831f-3f625c981a98",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "fc856a58-fa42-5e5c-a90c-021f04d8f77f",
+    "relation_code": "BF-PC0129",
+    "product_id": "87794a68-d816-5394-a545-9476e7e85a98",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4acf1564-d384-5ff6-ae74-653e998d1919",
+    "relation_code": "BF-PC0130",
+    "product_id": "87794a68-d816-5394-a545-9476e7e85a98",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7ba83909-0625-51d5-b016-615369e3356a",
+    "relation_code": "BF-PC0131",
+    "product_id": "87794a68-d816-5394-a545-9476e7e85a98",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5809a668-05cd-5ecd-8550-47ca50118c5a",
+    "relation_code": "BF-PC0132",
+    "product_id": "87794a68-d816-5394-a545-9476e7e85a98",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d1e1f881-5259-5f1d-940d-fbbabbc14f9c",
+    "relation_code": "BF-PC0133",
+    "product_id": "87794a68-d816-5394-a545-9476e7e85a98",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3098bd4a-3df6-5183-9912-18aef6c18073",
+    "relation_code": "BF-PC0134",
+    "product_id": "68b67971-0738-5604-9246-6af4c80cff4c",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2d4c66df-fcc8-528d-87a4-4f2debf43665",
+    "relation_code": "BF-PC0135",
+    "product_id": "68b67971-0738-5604-9246-6af4c80cff4c",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "98fb8efe-28b8-52ca-b1c7-5dcd48a34ef1",
+    "relation_code": "BF-PC0136",
+    "product_id": "68b67971-0738-5604-9246-6af4c80cff4c",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "74e8500e-6e74-5837-a9b3-642cb5de2c24",
+    "relation_code": "BF-PC0137",
+    "product_id": "68b67971-0738-5604-9246-6af4c80cff4c",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "37785093-3550-5e6a-8a45-2116b90915d0",
+    "relation_code": "BF-PC0138",
+    "product_id": "68b67971-0738-5604-9246-6af4c80cff4c",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "84668b76-b034-5377-a35b-a1605bc07165",
+    "relation_code": "BF-PC0139",
+    "product_id": "68b67971-0738-5604-9246-6af4c80cff4c",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8a482572-1eea-5d49-8d7d-49a5101992c6",
+    "relation_code": "BF-PC0140",
+    "product_id": "68b67971-0738-5604-9246-6af4c80cff4c",
+    "category_id": "f683a45e-34ff-5eb6-966d-b63e2b8a208d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "aacb20ec-2350-5004-b9cd-e22ee48f2fde",
+    "relation_code": "BF-PC0141",
+    "product_id": "784ce960-d1e2-524c-a900-fa8a07415d91",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0187a4a4-0052-5038-8285-dbcb20165355",
+    "relation_code": "BF-PC0142",
+    "product_id": "784ce960-d1e2-524c-a900-fa8a07415d91",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1a58458a-dbd4-597f-b368-0fedadf9025a",
+    "relation_code": "BF-PC0143",
+    "product_id": "784ce960-d1e2-524c-a900-fa8a07415d91",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c7edfd58-6b77-5a35-a2fa-c9de7213f369",
+    "relation_code": "BF-PC0144",
+    "product_id": "784ce960-d1e2-524c-a900-fa8a07415d91",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f5da9fdd-e128-5bce-837d-f83d301e5961",
+    "relation_code": "BF-PC0145",
+    "product_id": "784ce960-d1e2-524c-a900-fa8a07415d91",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e1acb487-8d9c-5603-8c41-96e38e93c129",
+    "relation_code": "BF-PC0146",
+    "product_id": "784ce960-d1e2-524c-a900-fa8a07415d91",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1b368a88-8dcf-51c8-bead-2fef411a26a8",
+    "relation_code": "BF-PC0147",
+    "product_id": "784ce960-d1e2-524c-a900-fa8a07415d91",
+    "category_id": "f683a45e-34ff-5eb6-966d-b63e2b8a208d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "08962c1d-32c4-5fc0-894f-f6411e89f465",
+    "relation_code": "BF-PC0148",
+    "product_id": "e1de6b20-8acb-529b-95e9-d6e050e743f8",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c432a866-51af-5cac-b2bc-6a1ee322533a",
+    "relation_code": "BF-PC0149",
+    "product_id": "e1de6b20-8acb-529b-95e9-d6e050e743f8",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7ec76db6-654a-593a-99a4-d5fb53eda48e",
+    "relation_code": "BF-PC0150",
+    "product_id": "e1de6b20-8acb-529b-95e9-d6e050e743f8",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "79385e17-65bd-5552-a2ff-2303664b54fb",
+    "relation_code": "BF-PC0151",
+    "product_id": "e1de6b20-8acb-529b-95e9-d6e050e743f8",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "29830a0d-5a86-53cd-9f07-27dbc7f6f2f4",
+    "relation_code": "BF-PC0152",
+    "product_id": "e1de6b20-8acb-529b-95e9-d6e050e743f8",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f03d54f6-88e0-50b6-a6da-727093ad8495",
+    "relation_code": "BF-PC0153",
+    "product_id": "e1de6b20-8acb-529b-95e9-d6e050e743f8",
+    "category_id": "08ce87b5-b26b-5a6b-9065-20ed2a562f0b",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7169fb68-4364-519d-b63b-a26d6ef77e4f",
+    "relation_code": "BF-PC0154",
+    "product_id": "e1de6b20-8acb-529b-95e9-d6e050e743f8",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2ef583c4-b0d8-553e-92eb-ec458830991b",
+    "relation_code": "BF-PC0155",
+    "product_id": "5b98e25c-6bba-5479-af86-7fa33a21dfe5",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "17d8d507-24c1-5826-a2c8-8acefae6dfee",
+    "relation_code": "BF-PC0156",
+    "product_id": "5b98e25c-6bba-5479-af86-7fa33a21dfe5",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ca4c5204-244d-569f-a434-af9b763c5d3c",
+    "relation_code": "BF-PC0157",
+    "product_id": "5b98e25c-6bba-5479-af86-7fa33a21dfe5",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "315aa15d-26c4-5df1-b3a8-2bc444dce03c",
+    "relation_code": "BF-PC0158",
+    "product_id": "5b98e25c-6bba-5479-af86-7fa33a21dfe5",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6d63e61e-42e5-5b34-8364-2071c70a460a",
+    "relation_code": "BF-PC0159",
+    "product_id": "5b98e25c-6bba-5479-af86-7fa33a21dfe5",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f446da82-df34-5731-8881-a1d0133397cc",
+    "relation_code": "BF-PC0160",
+    "product_id": "5b98e25c-6bba-5479-af86-7fa33a21dfe5",
+    "category_id": "08ce87b5-b26b-5a6b-9065-20ed2a562f0b",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "dfb7ec23-a480-5c87-9242-4d4773472eb7",
+    "relation_code": "BF-PC0161",
+    "product_id": "b2ba3c69-33f1-567f-8624-7040adab5ca7",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "acc7b3d5-59c2-5eb7-9766-cd5a971dc04a",
+    "relation_code": "BF-PC0162",
+    "product_id": "b2ba3c69-33f1-567f-8624-7040adab5ca7",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "abc9ff0d-a594-562c-84a1-22da31f1e22e",
+    "relation_code": "BF-PC0163",
+    "product_id": "b2ba3c69-33f1-567f-8624-7040adab5ca7",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "61c85137-1f48-573e-b3d2-079f45a1fb7f",
+    "relation_code": "BF-PC0164",
+    "product_id": "b2ba3c69-33f1-567f-8624-7040adab5ca7",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1457cce3-c202-51dc-9376-67c592d13758",
+    "relation_code": "BF-PC0165",
+    "product_id": "b2ba3c69-33f1-567f-8624-7040adab5ca7",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7bf14c64-af4f-5d83-b143-56e2116eb5ed",
+    "relation_code": "BF-PC0166",
+    "product_id": "b2ba3c69-33f1-567f-8624-7040adab5ca7",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f596c363-017c-54be-b787-b9b157cb2723",
+    "relation_code": "BF-PC0167",
+    "product_id": "3efbe696-d1c9-591e-b6c9-96664bad9c6d",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a3b3e6e5-2f8e-51e0-83fd-2590483867b3",
+    "relation_code": "BF-PC0168",
+    "product_id": "3efbe696-d1c9-591e-b6c9-96664bad9c6d",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "73cd1084-9156-5804-9ada-568021d00ebb",
+    "relation_code": "BF-PC0169",
+    "product_id": "3efbe696-d1c9-591e-b6c9-96664bad9c6d",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "341a91ab-41df-5c9e-909d-fcad9617a348",
+    "relation_code": "BF-PC0170",
+    "product_id": "3efbe696-d1c9-591e-b6c9-96664bad9c6d",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5eada2b4-6d69-5cee-b7cc-2185d90b0ada",
+    "relation_code": "BF-PC0171",
+    "product_id": "3efbe696-d1c9-591e-b6c9-96664bad9c6d",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2e250498-be46-52ba-b726-b669fd240175",
+    "relation_code": "BF-PC0172",
+    "product_id": "3a8377a3-60ed-5c8e-86bc-6f37c02d2760",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b04d4244-b3f7-5308-a0e1-e9ed470b821f",
+    "relation_code": "BF-PC0173",
+    "product_id": "3a8377a3-60ed-5c8e-86bc-6f37c02d2760",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6d8d1517-9945-5ac4-9905-421017f72d36",
+    "relation_code": "BF-PC0174",
+    "product_id": "3a8377a3-60ed-5c8e-86bc-6f37c02d2760",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8acb5dc7-f6a2-5133-beb2-584c37640c81",
+    "relation_code": "BF-PC0175",
+    "product_id": "3a8377a3-60ed-5c8e-86bc-6f37c02d2760",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "68021bb3-f1ce-5fbe-9a90-962502c7f419",
+    "relation_code": "BF-PC0176",
+    "product_id": "3a8377a3-60ed-5c8e-86bc-6f37c02d2760",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "061266d0-f843-5df9-aeba-a496b436893f",
+    "relation_code": "BF-PC0177",
+    "product_id": "3a8377a3-60ed-5c8e-86bc-6f37c02d2760",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "35bb74c8-569c-57c1-8131-4a05c373013a",
+    "relation_code": "BF-PC0178",
+    "product_id": "b4c11802-035b-5151-9a46-f1f0c1f62f71",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0ed6c05f-b138-5db0-86f0-371fa7df1839",
+    "relation_code": "BF-PC0179",
+    "product_id": "b4c11802-035b-5151-9a46-f1f0c1f62f71",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "94ffdcbe-0751-50b6-b4d4-5de3b15ec735",
+    "relation_code": "BF-PC0180",
+    "product_id": "b4c11802-035b-5151-9a46-f1f0c1f62f71",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "328db365-77cb-560a-bfe6-070407d71044",
+    "relation_code": "BF-PC0181",
+    "product_id": "b4c11802-035b-5151-9a46-f1f0c1f62f71",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "48aef37b-d727-5e57-b19a-75f10f300d37",
+    "relation_code": "BF-PC0182",
+    "product_id": "b4c11802-035b-5151-9a46-f1f0c1f62f71",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f7ecc7dd-cc4c-5353-bf72-acc51dce59d8",
+    "relation_code": "BF-PC0183",
+    "product_id": "b4c11802-035b-5151-9a46-f1f0c1f62f71",
+    "category_id": "08ce87b5-b26b-5a6b-9065-20ed2a562f0b",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "41fa8682-b1ae-5734-bda5-fdc63d293f42",
+    "relation_code": "BF-PC0184",
+    "product_id": "799ce7bd-b1cd-5e53-90b4-7328cbb1af24",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "66113058-0fd2-51f3-85d0-6206e9dbed6e",
+    "relation_code": "BF-PC0185",
+    "product_id": "799ce7bd-b1cd-5e53-90b4-7328cbb1af24",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d03096fa-c901-5338-bd06-e31c2d799440",
+    "relation_code": "BF-PC0186",
+    "product_id": "799ce7bd-b1cd-5e53-90b4-7328cbb1af24",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2eb33f58-a0d7-5b70-b156-8087456c2f7a",
+    "relation_code": "BF-PC0187",
+    "product_id": "799ce7bd-b1cd-5e53-90b4-7328cbb1af24",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f2b9a90e-2ce0-5b92-bccf-0c1ea9b0646b",
+    "relation_code": "BF-PC0188",
+    "product_id": "799ce7bd-b1cd-5e53-90b4-7328cbb1af24",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "984cfabc-d0ee-5650-941e-6a85c92189c1",
+    "relation_code": "BF-PC0189",
+    "product_id": "799ce7bd-b1cd-5e53-90b4-7328cbb1af24",
+    "category_id": "08ce87b5-b26b-5a6b-9065-20ed2a562f0b",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "fcd1dd55-46d0-5a74-985d-915d12023395",
+    "relation_code": "BF-PC0190",
+    "product_id": "799ce7bd-b1cd-5e53-90b4-7328cbb1af24",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "784a8b89-d89f-58e2-964d-a2eb52620a75",
+    "relation_code": "BF-PC0191",
+    "product_id": "ab7c73f5-6c3b-51ef-9735-ca4e6a6bb42e",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cca481be-19f0-5a90-b725-61333c03ee82",
+    "relation_code": "BF-PC0192",
+    "product_id": "ab7c73f5-6c3b-51ef-9735-ca4e6a6bb42e",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c1e78350-0298-5229-8a8e-bddffa95d5ea",
+    "relation_code": "BF-PC0193",
+    "product_id": "ab7c73f5-6c3b-51ef-9735-ca4e6a6bb42e",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "84fc2245-f127-56ba-9899-9b4613e2e00f",
+    "relation_code": "BF-PC0194",
+    "product_id": "ab7c73f5-6c3b-51ef-9735-ca4e6a6bb42e",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8d414b60-135d-5b8e-8f85-6606e90783b7",
+    "relation_code": "BF-PC0195",
+    "product_id": "ab7c73f5-6c3b-51ef-9735-ca4e6a6bb42e",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6527f611-81de-5220-acbe-58d30096ad10",
+    "relation_code": "BF-PC0196",
+    "product_id": "ab7c73f5-6c3b-51ef-9735-ca4e6a6bb42e",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "661f6ab9-28bc-5c0f-a64e-00552eeae319",
+    "relation_code": "BF-PC0197",
+    "product_id": "ab7c73f5-6c3b-51ef-9735-ca4e6a6bb42e",
+    "category_id": "f683a45e-34ff-5eb6-966d-b63e2b8a208d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4913bbf9-0085-591f-aef8-362f9d34d5b8",
+    "relation_code": "BF-PC0198",
+    "product_id": "df13c227-891e-55c7-92a2-6376dbaa3b51",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4e3f56c0-a9a0-569b-b32a-7543df6fe129",
+    "relation_code": "BF-PC0199",
+    "product_id": "df13c227-891e-55c7-92a2-6376dbaa3b51",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "482770d6-85c4-524f-909b-275f23110944",
+    "relation_code": "BF-PC0200",
+    "product_id": "df13c227-891e-55c7-92a2-6376dbaa3b51",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "03d99542-1402-550a-b38b-3e159ccf8a59",
+    "relation_code": "BF-PC0201",
+    "product_id": "df13c227-891e-55c7-92a2-6376dbaa3b51",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "448b4bd5-de8d-5186-8bc5-03ecfcd8095c",
+    "relation_code": "BF-PC0202",
+    "product_id": "df13c227-891e-55c7-92a2-6376dbaa3b51",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "20aea727-de24-547b-8317-a456ed8f9741",
+    "relation_code": "BF-PC0203",
+    "product_id": "df13c227-891e-55c7-92a2-6376dbaa3b51",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8117d244-5a67-586e-9a25-cfb002e87157",
+    "relation_code": "BF-PC0204",
+    "product_id": "df13c227-891e-55c7-92a2-6376dbaa3b51",
+    "category_id": "f683a45e-34ff-5eb6-966d-b63e2b8a208d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d43cfdf9-36ce-530b-b7d0-56e23b6ef1de",
+    "relation_code": "BF-PC0205",
+    "product_id": "d4469778-9df4-56f8-b823-8a4745030e8e",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "353dfbc9-59d0-576e-9da3-9666fe98c535",
+    "relation_code": "BF-PC0206",
+    "product_id": "d4469778-9df4-56f8-b823-8a4745030e8e",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ce0cdf1d-6123-519a-baf7-38e6de4400cd",
+    "relation_code": "BF-PC0207",
+    "product_id": "d4469778-9df4-56f8-b823-8a4745030e8e",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b8d82c61-3651-504e-91b4-5266151de151",
+    "relation_code": "BF-PC0208",
+    "product_id": "d4469778-9df4-56f8-b823-8a4745030e8e",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "85598fb5-5a11-596e-8ab1-5bd0e842663c",
+    "relation_code": "BF-PC0209",
+    "product_id": "d4469778-9df4-56f8-b823-8a4745030e8e",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "00e972ae-e96c-5fbe-a45d-4f3f15342613",
+    "relation_code": "BF-PC0210",
+    "product_id": "d4469778-9df4-56f8-b823-8a4745030e8e",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5c4ae279-2e2d-5837-ace1-ee5c14951cde",
+    "relation_code": "BF-PC0211",
+    "product_id": "d4469778-9df4-56f8-b823-8a4745030e8e",
+    "category_id": "f683a45e-34ff-5eb6-966d-b63e2b8a208d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b65779b1-e5ea-562b-9132-07270012a6ef",
+    "relation_code": "BF-PC0212",
+    "product_id": "5d387af0-df14-5b2f-aa6d-20ba364a9a44",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4d548993-55a6-5cda-8cd1-368b1e6871ae",
+    "relation_code": "BF-PC0213",
+    "product_id": "5d387af0-df14-5b2f-aa6d-20ba364a9a44",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8f985f99-d9a0-5438-8f48-5b73d15df707",
+    "relation_code": "BF-PC0214",
+    "product_id": "5d387af0-df14-5b2f-aa6d-20ba364a9a44",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a8dd9cfd-38c8-5531-9650-e9f630ddd1ad",
+    "relation_code": "BF-PC0215",
+    "product_id": "5d387af0-df14-5b2f-aa6d-20ba364a9a44",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3e152f50-d0d2-53eb-b58b-6567becfff17",
+    "relation_code": "BF-PC0216",
+    "product_id": "5d387af0-df14-5b2f-aa6d-20ba364a9a44",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "58663940-1c6a-5261-aa58-a5064fffe0f8",
+    "relation_code": "BF-PC0217",
+    "product_id": "5d387af0-df14-5b2f-aa6d-20ba364a9a44",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d70a9898-e976-5264-bfa6-5008f143208f",
+    "relation_code": "BF-PC0218",
+    "product_id": "5d387af0-df14-5b2f-aa6d-20ba364a9a44",
+    "category_id": "f683a45e-34ff-5eb6-966d-b63e2b8a208d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9eb05ec3-8433-53c1-bee5-6dcbdca6cccb",
+    "relation_code": "BF-PC0219",
+    "product_id": "ee37a225-66e4-5073-97a9-69b0c5b943df",
+    "category_id": "fdcf50ec-ec71-56fd-9c4c-a26770a48da9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "285cd458-c8f3-5d40-812e-b2bc692a2267",
+    "relation_code": "BF-PC0220",
+    "product_id": "ee37a225-66e4-5073-97a9-69b0c5b943df",
+    "category_id": "eb2a217c-deee-521a-b1fa-004ae61231ea",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9c3d138c-b163-52d8-acf4-78ff61e3aee7",
+    "relation_code": "BF-PC0221",
+    "product_id": "ee37a225-66e4-5073-97a9-69b0c5b943df",
+    "category_id": "aee266e6-1319-5dc2-ae3a-ebd2d5201251",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ac69a6d3-b600-5a8e-82e3-30e8d7b99cd2",
+    "relation_code": "BF-PC0222",
+    "product_id": "ee37a225-66e4-5073-97a9-69b0c5b943df",
+    "category_id": "0dd91d57-3e27-54b3-b62a-9d0c71828084",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "64cc3f88-b808-5188-9409-f0f4b83ae30d",
+    "relation_code": "BF-PC0223",
+    "product_id": "ee37a225-66e4-5073-97a9-69b0c5b943df",
+    "category_id": "68e31316-e707-5ede-9795-1a2a197282e3",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cb397902-e429-5cff-ac7e-0521cef61bfa",
+    "relation_code": "BF-PC0224",
+    "product_id": "ee37a225-66e4-5073-97a9-69b0c5b943df",
+    "category_id": "3d9e7860-a102-5e43-bc14-692589a63857",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "49e90f2c-7696-51b0-8360-0cd2dc89203d",
+    "relation_code": "BF-PC0225",
+    "product_id": "ee37a225-66e4-5073-97a9-69b0c5b943df",
+    "category_id": "f683a45e-34ff-5eb6-966d-b63e2b8a208d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2742913e-06ee-5e83-b0ed-0e652273e7fa",
+    "relation_code": "BF-PC0226",
+    "product_id": "c063dd8b-fec2-54e6-9a6f-f103d7686dc7",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7931fea3-da19-5edd-ae38-3a93a6c08661",
+    "relation_code": "BF-PC0227",
+    "product_id": "c063dd8b-fec2-54e6-9a6f-f103d7686dc7",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "084dc77e-0601-5b75-b465-9fb36a2be0d3",
+    "relation_code": "BF-PC0228",
+    "product_id": "c063dd8b-fec2-54e6-9a6f-f103d7686dc7",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f76a106d-3aa9-54d4-b21c-b4ccf165ec0a",
+    "relation_code": "BF-PC0229",
+    "product_id": "4bd15ca0-c2df-509e-9f6c-81c6c33451d0",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ac7bffa5-d4a3-5f86-a066-809cf1f8d6e1",
+    "relation_code": "BF-PC0230",
+    "product_id": "4bd15ca0-c2df-509e-9f6c-81c6c33451d0",
+    "category_id": "098fbee1-5152-5fff-9a64-0c56122c8db1",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2facecde-7d29-51c1-b569-69d624d426f7",
+    "relation_code": "BF-PC0231",
+    "product_id": "4bd15ca0-c2df-509e-9f6c-81c6c33451d0",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c069b6e2-6b21-5bc4-81dc-7547479b1357",
+    "relation_code": "BF-PC0232",
+    "product_id": "150b6713-e5f5-5447-9b2c-2c47b863e718",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "76fb6930-e3c6-5254-8fc2-a42da9526401",
+    "relation_code": "BF-PC0233",
+    "product_id": "150b6713-e5f5-5447-9b2c-2c47b863e718",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f7911a3f-c2a4-5417-8939-a0b198c02890",
+    "relation_code": "BF-PC0234",
+    "product_id": "181b89fe-1575-5aa8-819f-94405db2bc3e",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9bf26765-7108-59a8-aeb7-5bd3dc42daaf",
+    "relation_code": "BF-PC0235",
+    "product_id": "181b89fe-1575-5aa8-819f-94405db2bc3e",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f78f519a-9c2d-5d4d-bd1c-6368ae226f7c",
+    "relation_code": "BF-PC0236",
+    "product_id": "364a6314-f4da-59f9-bdbc-4e5fa87301f9",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5ade0fce-354d-58da-b021-6f75ddf7d07b",
+    "relation_code": "BF-PC0237",
+    "product_id": "364a6314-f4da-59f9-bdbc-4e5fa87301f9",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0cde927a-1392-54c2-892d-0ba5bfb6abaf",
+    "relation_code": "BF-PC0238",
+    "product_id": "ffcc47be-a609-5615-98f6-e76e9ab0fd48",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "568810f4-92da-58d3-9db7-3ec8497409fb",
+    "relation_code": "BF-PC0239",
+    "product_id": "ffcc47be-a609-5615-98f6-e76e9ab0fd48",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "92d3642b-b34a-57fc-8c0f-32561671d014",
+    "relation_code": "BF-PC0240",
+    "product_id": "5c03433c-440f-5787-87c9-c13b90173598",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "92cbb45c-c24a-589c-95b2-b031b0f12e44",
+    "relation_code": "BF-PC0241",
+    "product_id": "5c03433c-440f-5787-87c9-c13b90173598",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d6592229-75fc-5914-bd99-2899871f6b59",
+    "relation_code": "BF-PC0242",
+    "product_id": "5c03433c-440f-5787-87c9-c13b90173598",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2c8c9538-68ae-596b-bf43-3788d3d63340",
+    "relation_code": "BF-PC0243",
+    "product_id": "096055c8-504c-5426-bf95-083ee8913ca3",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "dea1129f-f0e9-5ffe-83ae-68c928c174b4",
+    "relation_code": "BF-PC0244",
+    "product_id": "096055c8-504c-5426-bf95-083ee8913ca3",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0eaccdcd-63ec-5af9-accf-fceb723e85e0",
+    "relation_code": "BF-PC0245",
+    "product_id": "096055c8-504c-5426-bf95-083ee8913ca3",
+    "category_id": "9a0322a0-7e73-5052-b2ce-6fc65d50609e",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "94bc4e95-3064-56c3-96b0-00f6d6d2036b",
+    "relation_code": "BF-PC0246",
+    "product_id": "c85bd071-9bb9-5a03-a1eb-04433939f549",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ecac4b3d-a887-5bca-ae7c-b1579e66ac1b",
+    "relation_code": "BF-PC0247",
+    "product_id": "c85bd071-9bb9-5a03-a1eb-04433939f549",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "bbae732a-431d-5971-934b-db7f9696736e",
+    "relation_code": "BF-PC0248",
+    "product_id": "c85bd071-9bb9-5a03-a1eb-04433939f549",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "84f94174-7d29-563a-be61-df849db40a4a",
+    "relation_code": "BF-PC0249",
+    "product_id": "f513973a-3629-5c6d-81c7-407be0d89aca",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c57dcd9d-62ea-5056-9474-80f034c18408",
+    "relation_code": "BF-PC0250",
+    "product_id": "f513973a-3629-5c6d-81c7-407be0d89aca",
+    "category_id": "098fbee1-5152-5fff-9a64-0c56122c8db1",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4ca73f27-a095-5ee8-aef2-af225703b966",
+    "relation_code": "BF-PC0251",
+    "product_id": "f513973a-3629-5c6d-81c7-407be0d89aca",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "54ea03a5-6a68-5a33-981f-9c05a20986d6",
+    "relation_code": "BF-PC0252",
+    "product_id": "97aef7a0-cfae-57fe-9108-315b81c9aef9",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "60357c7c-a2f6-5426-ba1b-c2380d126b3b",
+    "relation_code": "BF-PC0253",
+    "product_id": "97aef7a0-cfae-57fe-9108-315b81c9aef9",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "640e3af6-6769-5e5b-bf2c-e2ca04a9a083",
+    "relation_code": "BF-PC0254",
+    "product_id": "4ea7b7f0-a573-55c6-8328-f7ec346d8556",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c1e09a62-59cd-547c-82bf-997c9226b99c",
+    "relation_code": "BF-PC0255",
+    "product_id": "4ea7b7f0-a573-55c6-8328-f7ec346d8556",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4e674d69-94a1-5367-a2c6-55bf3b90d5c6",
+    "relation_code": "BF-PC0256",
+    "product_id": "8c10c9da-12f4-57da-9836-82a4882f228e",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "95216e21-fe7f-5d8f-b27c-5497d437c1e4",
+    "relation_code": "BF-PC0257",
+    "product_id": "8c10c9da-12f4-57da-9836-82a4882f228e",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "99185a97-ee58-5e40-a237-ba7e0a9b4842",
+    "relation_code": "BF-PC0258",
+    "product_id": "79b8ba3a-2226-5575-8f14-e174af39fd23",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b8634024-956a-570b-9a52-70d4ff0d0ca8",
+    "relation_code": "BF-PC0259",
+    "product_id": "79b8ba3a-2226-5575-8f14-e174af39fd23",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "be122215-249a-5de1-8fe8-5e8be35843db",
+    "relation_code": "BF-PC0260",
+    "product_id": "e7f46d95-cf58-51da-ac66-7aec5b2e8d0e",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e71ac1a1-d1b4-54ae-a538-0a9c7da79400",
+    "relation_code": "BF-PC0261",
+    "product_id": "e7f46d95-cf58-51da-ac66-7aec5b2e8d0e",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b5e3b23d-4f86-5f71-a10e-03399c4e8e5b",
+    "relation_code": "BF-PC0262",
+    "product_id": "e7f46d95-cf58-51da-ac66-7aec5b2e8d0e",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3ecd9b16-22cc-5e59-a112-108eae953441",
+    "relation_code": "BF-PC0263",
+    "product_id": "90b3816d-b0d9-559c-8b63-bfafe8438a70",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e484d531-2e48-5be3-96c6-0914e1c05616",
+    "relation_code": "BF-PC0264",
+    "product_id": "90b3816d-b0d9-559c-8b63-bfafe8438a70",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "611d31c3-405f-5a1e-abe2-f5906f245db1",
+    "relation_code": "BF-PC0265",
+    "product_id": "90b3816d-b0d9-559c-8b63-bfafe8438a70",
+    "category_id": "34594512-68bf-53c2-874f-de66008807f3",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6e71863e-24bd-506b-9661-571791edc636",
+    "relation_code": "BF-PC0266",
+    "product_id": "82927f04-00f7-5649-a0b8-885c0c424b57",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b7afafe6-54c5-5deb-8f52-a85aa6a35346",
+    "relation_code": "BF-PC0267",
+    "product_id": "82927f04-00f7-5649-a0b8-885c0c424b57",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b0e599eb-291e-57f6-95ff-762cc50b34cf",
+    "relation_code": "BF-PC0268",
+    "product_id": "82927f04-00f7-5649-a0b8-885c0c424b57",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "33cf9a26-fe57-5a6f-8157-f5253267b70e",
+    "relation_code": "BF-PC0269",
+    "product_id": "41ac4d05-d4ee-5972-b7dc-0501b15aa9f5",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8a7b9b9a-e343-5627-a327-9561b38bc813",
+    "relation_code": "BF-PC0270",
+    "product_id": "41ac4d05-d4ee-5972-b7dc-0501b15aa9f5",
+    "category_id": "098fbee1-5152-5fff-9a64-0c56122c8db1",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a8bf4825-f07d-5ee5-8d70-b86e208835f6",
+    "relation_code": "BF-PC0271",
+    "product_id": "41ac4d05-d4ee-5972-b7dc-0501b15aa9f5",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3b2a6bc8-0d1f-5ab8-9f03-4aa8bd376b31",
+    "relation_code": "BF-PC0272",
+    "product_id": "81f5744c-d467-5ddd-b89b-2daf17364156",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "bd982075-7b10-5d2a-80bc-555e7c57f1f9",
+    "relation_code": "BF-PC0273",
+    "product_id": "81f5744c-d467-5ddd-b89b-2daf17364156",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "775b0e94-49b3-517d-8036-058e28fa8bd1",
+    "relation_code": "BF-PC0274",
+    "product_id": "06509391-8fae-524c-aee3-b508dad076e6",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "26df9642-7eb2-5c38-b2d7-9ad9b6d9ecb2",
+    "relation_code": "BF-PC0275",
+    "product_id": "06509391-8fae-524c-aee3-b508dad076e6",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4eda5219-1c58-5f32-9034-6089882dea47",
+    "relation_code": "BF-PC0276",
+    "product_id": "7745fa56-bdaa-5d82-bac5-17d1d3cf976d",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f1a3d64a-6757-579e-bbab-fac74b3c8f85",
+    "relation_code": "BF-PC0277",
+    "product_id": "7745fa56-bdaa-5d82-bac5-17d1d3cf976d",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f56b9f83-2328-5969-9c66-9d1b22422738",
+    "relation_code": "BF-PC0278",
+    "product_id": "aabf013a-44a5-5aec-9974-1946b87fc597",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "895e8748-5571-5968-9128-756f3cd74559",
+    "relation_code": "BF-PC0279",
+    "product_id": "aabf013a-44a5-5aec-9974-1946b87fc597",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f4524906-2133-556c-94df-e7cbb41ca64b",
+    "relation_code": "BF-PC0280",
+    "product_id": "13fcc91b-04a5-5d77-9fc7-cf72e23246ba",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "67da63d8-2090-5dce-8730-a7893b0c68d5",
+    "relation_code": "BF-PC0281",
+    "product_id": "13fcc91b-04a5-5d77-9fc7-cf72e23246ba",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "87717103-9332-5f7d-bdf9-0c02e908fe43",
+    "relation_code": "BF-PC0282",
+    "product_id": "13fcc91b-04a5-5d77-9fc7-cf72e23246ba",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a3884901-31af-5259-b8e6-c89a254f014b",
+    "relation_code": "BF-PC0283",
+    "product_id": "a4c2e568-1f00-5f63-8a4e-26053144987e",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "107c9201-d6c0-5175-ad96-0238bcf8dbd1",
+    "relation_code": "BF-PC0284",
+    "product_id": "a4c2e568-1f00-5f63-8a4e-26053144987e",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "08c7816e-7d05-5fd3-ad74-dd66955652a8",
+    "relation_code": "BF-PC0285",
+    "product_id": "a4c2e568-1f00-5f63-8a4e-26053144987e",
+    "category_id": "2a12e1ab-feac-57da-96f0-a62d9f59b355",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b15b6c4f-8d4f-5ba5-aea1-b18856699129",
+    "relation_code": "BF-PC0286",
+    "product_id": "0bb19782-192a-56a6-98f6-3fad2f7a0b95",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "10b9d488-de1e-517f-9f5f-33b8845cb36e",
+    "relation_code": "BF-PC0287",
+    "product_id": "0bb19782-192a-56a6-98f6-3fad2f7a0b95",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "52fabfe1-2962-540d-9989-6c587253b77f",
+    "relation_code": "BF-PC0288",
+    "product_id": "0bb19782-192a-56a6-98f6-3fad2f7a0b95",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c20fcf76-e022-5714-918e-56c0ce63479e",
+    "relation_code": "BF-PC0289",
+    "product_id": "d8e51888-53b6-5a93-98de-ace629d77856",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2bde30e0-1f99-5552-b918-f392d136cfea",
+    "relation_code": "BF-PC0290",
+    "product_id": "d8e51888-53b6-5a93-98de-ace629d77856",
+    "category_id": "098fbee1-5152-5fff-9a64-0c56122c8db1",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c25f575e-f64a-5082-8963-837f7a2dbb14",
+    "relation_code": "BF-PC0291",
+    "product_id": "d8e51888-53b6-5a93-98de-ace629d77856",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "74bc882a-627c-5bb6-a5d5-6e14c9c92dd9",
+    "relation_code": "BF-PC0292",
+    "product_id": "4b31937d-ad7d-50be-9794-90a0437abbd9",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8946cd29-a7c5-5c33-a2f4-041a076e49f9",
+    "relation_code": "BF-PC0293",
+    "product_id": "4b31937d-ad7d-50be-9794-90a0437abbd9",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "76c62742-6afb-53b6-b427-132655ad6165",
+    "relation_code": "BF-PC0294",
+    "product_id": "51ed8043-227e-5f86-b3df-34d1473359d3",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a32983bc-5cd2-5ef1-b808-f8bb9a96b0e7",
+    "relation_code": "BF-PC0295",
+    "product_id": "51ed8043-227e-5f86-b3df-34d1473359d3",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "51483f65-3235-5ad3-9938-4ea6e9f6e4c0",
+    "relation_code": "BF-PC0296",
+    "product_id": "5f293c0d-b087-551b-a1b0-d67072441748",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0cb9e72a-5e91-5013-abe4-eaa41e622887",
+    "relation_code": "BF-PC0297",
+    "product_id": "5f293c0d-b087-551b-a1b0-d67072441748",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ac3de691-8de4-583b-a82b-5d1e59f2147c",
+    "relation_code": "BF-PC0298",
+    "product_id": "814fa55f-a4c9-54bb-b815-057484c40302",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "87128e7e-1e87-5af1-8f2b-a7402da04e7c",
+    "relation_code": "BF-PC0299",
+    "product_id": "814fa55f-a4c9-54bb-b815-057484c40302",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c1a7205f-47bf-562b-8615-080676e22c20",
+    "relation_code": "BF-PC0300",
+    "product_id": "91c6a885-bec9-5fbf-8c94-336f3a3584cb",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "96156dbc-6621-52e5-a7fb-2940407f8277",
+    "relation_code": "BF-PC0301",
+    "product_id": "91c6a885-bec9-5fbf-8c94-336f3a3584cb",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "288e9914-cd9c-5018-9a85-b357b6dfadc0",
+    "relation_code": "BF-PC0302",
+    "product_id": "91c6a885-bec9-5fbf-8c94-336f3a3584cb",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "659cafda-17c3-56c2-9c4f-5552aba1899f",
+    "relation_code": "BF-PC0303",
+    "product_id": "04a9e8e7-861f-55b0-a3de-027339aa2b0a",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "563e6a87-1f39-5b62-a775-44beec6032dc",
+    "relation_code": "BF-PC0304",
+    "product_id": "04a9e8e7-861f-55b0-a3de-027339aa2b0a",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e8f7ae30-6645-5422-8e52-9bef728d06c4",
+    "relation_code": "BF-PC0305",
+    "product_id": "04a9e8e7-861f-55b0-a3de-027339aa2b0a",
+    "category_id": "e087df08-9f69-58b3-b5e2-ad97f682c256",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d9d47a1d-b700-5e3b-958b-492a1c64b27a",
+    "relation_code": "BF-PC0306",
+    "product_id": "9daa72c0-b3c6-51ef-bdb6-9671eb64445b",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3f39756f-882f-564a-8d0c-b9e8a3dd8874",
+    "relation_code": "BF-PC0307",
+    "product_id": "9daa72c0-b3c6-51ef-bdb6-9671eb64445b",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6384a701-7ff5-5016-b95d-5ca044aa0b5f",
+    "relation_code": "BF-PC0308",
+    "product_id": "9daa72c0-b3c6-51ef-bdb6-9671eb64445b",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "98cb4692-bc63-588c-a94e-0607a38a6fc3",
+    "relation_code": "BF-PC0309",
+    "product_id": "fe01640b-666c-5222-a3b1-da94a24396ef",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ccccbdc5-3e13-58c5-8c56-91f756401f3e",
+    "relation_code": "BF-PC0310",
+    "product_id": "fe01640b-666c-5222-a3b1-da94a24396ef",
+    "category_id": "098fbee1-5152-5fff-9a64-0c56122c8db1",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f0ab74e0-37d9-54c4-ab9c-219217c54e3d",
+    "relation_code": "BF-PC0311",
+    "product_id": "fe01640b-666c-5222-a3b1-da94a24396ef",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "07750db5-4581-5075-a85c-fe462d4f6eb8",
+    "relation_code": "BF-PC0312",
+    "product_id": "b5be7e83-c1b6-54d8-bb07-3ceed30aa42b",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "eb0e51f6-3062-5ec9-abd1-b3e4dd8b23eb",
+    "relation_code": "BF-PC0313",
+    "product_id": "b5be7e83-c1b6-54d8-bb07-3ceed30aa42b",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4a5f3acd-d333-5daf-afb5-932546f94040",
+    "relation_code": "BF-PC0314",
+    "product_id": "83d876a7-9adf-557c-914f-b8d69e628165",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "25b611c5-e3a8-5c0d-b08c-5252013f5818",
+    "relation_code": "BF-PC0315",
+    "product_id": "83d876a7-9adf-557c-914f-b8d69e628165",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "19669c5a-447a-5dee-ba3b-566b44b042eb",
+    "relation_code": "BF-PC0316",
+    "product_id": "ee64a4db-88b6-5216-a4d7-c8b3cba6dde9",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "21b9f524-a17f-5471-8638-f396420bd7cb",
+    "relation_code": "BF-PC0317",
+    "product_id": "ee64a4db-88b6-5216-a4d7-c8b3cba6dde9",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9e8b0f2a-bd71-5a6b-a84d-65d6b74d376b",
+    "relation_code": "BF-PC0318",
+    "product_id": "83c128b3-da9f-5368-a0e7-e80729e16e91",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7d9c68fd-6116-5ebf-8c59-1adfd04183de",
+    "relation_code": "BF-PC0319",
+    "product_id": "83c128b3-da9f-5368-a0e7-e80729e16e91",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7f7ecbf2-2ac5-5c78-987d-5f53f5901ef0",
+    "relation_code": "BF-PC0320",
+    "product_id": "ebd1c7d4-4d44-5b74-9ddb-3bced9064f3e",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6e5abdf4-97ae-56f0-ad58-8bc81316a959",
+    "relation_code": "BF-PC0321",
+    "product_id": "ebd1c7d4-4d44-5b74-9ddb-3bced9064f3e",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "59a3e620-5a54-5041-ba3c-1151c3a0e0c4",
+    "relation_code": "BF-PC0322",
+    "product_id": "ebd1c7d4-4d44-5b74-9ddb-3bced9064f3e",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e142ca3d-f334-5c2f-a014-717b12e4913d",
+    "relation_code": "BF-PC0323",
+    "product_id": "ae7c9d15-fe73-5a16-80f3-e789e4c5b7d1",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cec26038-dce5-544e-b86d-802cc783a494",
+    "relation_code": "BF-PC0324",
+    "product_id": "ae7c9d15-fe73-5a16-80f3-e789e4c5b7d1",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "40140de0-de43-5268-b22f-9136c4a42f40",
+    "relation_code": "BF-PC0325",
+    "product_id": "ae7c9d15-fe73-5a16-80f3-e789e4c5b7d1",
+    "category_id": "5af095fd-5749-51a0-ad8c-65a261909d3a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "82fb9878-24a3-5290-8f11-175e29bbe91a",
+    "relation_code": "BF-PC0326",
+    "product_id": "4d271ea2-34a5-5c76-b73f-d471aa7b981d",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2f93db21-fdf4-54d6-aa6a-bd2730e466fa",
+    "relation_code": "BF-PC0327",
+    "product_id": "4d271ea2-34a5-5c76-b73f-d471aa7b981d",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "23030b5f-6e75-5b09-8b4c-e1d684d2cf5d",
+    "relation_code": "BF-PC0328",
+    "product_id": "4d271ea2-34a5-5c76-b73f-d471aa7b981d",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f1ac5906-6080-5068-8f54-f8ab787412ec",
+    "relation_code": "BF-PC0329",
+    "product_id": "2e3d8b62-de18-5d8d-9e33-0e2586d48e43",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "bef2ea3d-49ac-5fe4-bab8-eb0087b54b28",
+    "relation_code": "BF-PC0330",
+    "product_id": "2e3d8b62-de18-5d8d-9e33-0e2586d48e43",
+    "category_id": "098fbee1-5152-5fff-9a64-0c56122c8db1",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "844ef575-5d16-5e82-a594-a5acfd85a4b8",
+    "relation_code": "BF-PC0331",
+    "product_id": "2e3d8b62-de18-5d8d-9e33-0e2586d48e43",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "dcf1a28f-5ef1-5714-985f-89c0aeb881bf",
+    "relation_code": "BF-PC0332",
+    "product_id": "26e21a8a-800b-5116-ac76-cff909ba8b67",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f51ef8ef-e2d1-5be8-bf32-14ba14eb4920",
+    "relation_code": "BF-PC0333",
+    "product_id": "26e21a8a-800b-5116-ac76-cff909ba8b67",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4547ca34-8a3f-59cd-802f-39f474ab7bd1",
+    "relation_code": "BF-PC0334",
+    "product_id": "55f310f8-6b09-53ff-b961-f8f93f100c2b",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8d97f6ad-b894-5a37-a07c-87225e182917",
+    "relation_code": "BF-PC0335",
+    "product_id": "55f310f8-6b09-53ff-b961-f8f93f100c2b",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1b93b843-65b2-5feb-9769-680329a5af9f",
+    "relation_code": "BF-PC0336",
+    "product_id": "94dc0cd2-6f96-53d3-bec2-97a82053f26f",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4ec9c853-8ec4-5d16-84b6-b972770380f4",
+    "relation_code": "BF-PC0337",
+    "product_id": "94dc0cd2-6f96-53d3-bec2-97a82053f26f",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ba2cb283-94cf-58c2-aaca-4383055e8bc9",
+    "relation_code": "BF-PC0338",
+    "product_id": "6280df86-29f3-5106-988b-d1dbc3a3877b",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "407e5e04-093d-5b31-adc0-1609d0d79688",
+    "relation_code": "BF-PC0339",
+    "product_id": "6280df86-29f3-5106-988b-d1dbc3a3877b",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "67c2c752-34bd-5d6a-b8c7-a60f26492c92",
+    "relation_code": "BF-PC0340",
+    "product_id": "cfe503ff-c129-5123-9f1d-7a6ec652c519",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "418b3c96-c8c8-5169-ae5d-8ba5f6d7bcb3",
+    "relation_code": "BF-PC0341",
+    "product_id": "cfe503ff-c129-5123-9f1d-7a6ec652c519",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d702dd27-1991-5281-9850-b10d8da71995",
+    "relation_code": "BF-PC0342",
+    "product_id": "cfe503ff-c129-5123-9f1d-7a6ec652c519",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "dd905db8-979b-5c3f-80f2-53388f21b119",
+    "relation_code": "BF-PC0343",
+    "product_id": "379136e1-de15-5449-a4c8-440e1b7c80d8",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "df343f56-241a-52c7-aaab-7f41b51efe3a",
+    "relation_code": "BF-PC0344",
+    "product_id": "379136e1-de15-5449-a4c8-440e1b7c80d8",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "31878aef-0ba8-5118-9fbc-b72f44329fbe",
+    "relation_code": "BF-PC0345",
+    "product_id": "379136e1-de15-5449-a4c8-440e1b7c80d8",
+    "category_id": "f601b099-1409-5a86-a9c6-6a31476bcfcf",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3b47b493-0bb5-559f-9d17-e9776192fdfc",
+    "relation_code": "BF-PC0346",
+    "product_id": "b80cc9c3-0cb1-5890-abe2-eb112324e087",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "13af3258-6bdd-5ff7-b466-b08190c11af0",
+    "relation_code": "BF-PC0347",
+    "product_id": "b80cc9c3-0cb1-5890-abe2-eb112324e087",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f77432d5-0d8e-564d-af5f-d538b8faf582",
+    "relation_code": "BF-PC0348",
+    "product_id": "b80cc9c3-0cb1-5890-abe2-eb112324e087",
+    "category_id": "0e932f0c-bf29-5e17-97a7-f2db03a87955",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ca9a3869-26f3-5829-8299-da6cd4bb9bb2",
+    "relation_code": "BF-PC0349",
+    "product_id": "b501f87d-224d-5bf4-901c-4e25878ba967",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0164aab4-b768-5a63-940e-5089ddbad510",
+    "relation_code": "BF-PC0350",
+    "product_id": "b501f87d-224d-5bf4-901c-4e25878ba967",
+    "category_id": "098fbee1-5152-5fff-9a64-0c56122c8db1",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d1e53eff-d7a5-5a7e-a59a-9ded09842bbf",
+    "relation_code": "BF-PC0351",
+    "product_id": "b501f87d-224d-5bf4-901c-4e25878ba967",
+    "category_id": "0e932f0c-bf29-5e17-97a7-f2db03a87955",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "902a1b74-b621-5277-8f4d-6adfcffcc9d8",
+    "relation_code": "BF-PC0352",
+    "product_id": "51a7e183-f26d-571c-b947-697a155dac27",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6cc61613-d432-5605-9a88-08a9ca9cf561",
+    "relation_code": "BF-PC0353",
+    "product_id": "51a7e183-f26d-571c-b947-697a155dac27",
+    "category_id": "0e932f0c-bf29-5e17-97a7-f2db03a87955",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c4b4ab66-b40b-59a2-99ad-275f8f38cf74",
+    "relation_code": "BF-PC0354",
+    "product_id": "f3815b27-8dda-57df-aba6-40a73e7673ca",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "899c8803-4fad-58b9-9a48-133317fb023c",
+    "relation_code": "BF-PC0355",
+    "product_id": "f3815b27-8dda-57df-aba6-40a73e7673ca",
+    "category_id": "0e932f0c-bf29-5e17-97a7-f2db03a87955",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "56908c5c-ac35-5c46-958f-0a8cf1a91b77",
+    "relation_code": "BF-PC0356",
+    "product_id": "f89556d9-949b-5ae9-b8d7-f4c95ff3df0f",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "336cddc9-81bb-5b0b-9b20-1debdcea37d4",
+    "relation_code": "BF-PC0357",
+    "product_id": "f89556d9-949b-5ae9-b8d7-f4c95ff3df0f",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0a24d999-d8ea-5fa2-9d19-d195a5987e77",
+    "relation_code": "BF-PC0358",
+    "product_id": "f89556d9-949b-5ae9-b8d7-f4c95ff3df0f",
+    "category_id": "0e932f0c-bf29-5e17-97a7-f2db03a87955",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6fc3a21c-b313-5bdf-b6d6-035b60db87ca",
+    "relation_code": "BF-PC0359",
+    "product_id": "256780a1-9a06-5574-9dce-2e3768a2008d",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "123fcb0a-170f-5b92-8e9d-d67dfbd6b3ea",
+    "relation_code": "BF-PC0360",
+    "product_id": "256780a1-9a06-5574-9dce-2e3768a2008d",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b0d779f8-6d27-5ea1-89ab-a20399605765",
+    "relation_code": "BF-PC0361",
+    "product_id": "256780a1-9a06-5574-9dce-2e3768a2008d",
+    "category_id": "0e932f0c-bf29-5e17-97a7-f2db03a87955",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ef0a0457-9ecc-5f29-b5cd-f53780863bfe",
+    "relation_code": "BF-PC0362",
+    "product_id": "9c6cccc3-527c-5cc3-95cc-63f9678f3d7c",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c7f439e1-1eb2-5251-b88b-8f83941576bb",
+    "relation_code": "BF-PC0363",
+    "product_id": "9c6cccc3-527c-5cc3-95cc-63f9678f3d7c",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "eaab3412-3481-53d4-9fcf-8a786786962d",
+    "relation_code": "BF-PC0364",
+    "product_id": "9c6cccc3-527c-5cc3-95cc-63f9678f3d7c",
+    "category_id": "06e2f85a-dfc0-5227-8839-e9de6672cfbc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d605a1c8-c2c9-56cf-861e-543163ad090c",
+    "relation_code": "BF-PC0365",
+    "product_id": "5a7dbe91-b44c-57b4-84d9-4aba86d9807f",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "07d0b73f-7c88-5883-b0c9-d9b42d755097",
+    "relation_code": "BF-PC0366",
+    "product_id": "5a7dbe91-b44c-57b4-84d9-4aba86d9807f",
+    "category_id": "06e2f85a-dfc0-5227-8839-e9de6672cfbc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "89dd9e97-ac3a-5b98-bdb7-d5b7012959d0",
+    "relation_code": "BF-PC0367",
+    "product_id": "44348087-6838-5c24-bab3-062d540e6151",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1f1f1b0a-1413-5455-a110-b156d459fc5e",
+    "relation_code": "BF-PC0368",
+    "product_id": "44348087-6838-5c24-bab3-062d540e6151",
+    "category_id": "06e2f85a-dfc0-5227-8839-e9de6672cfbc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d80ef957-98f4-5d97-a7d1-ed1edf556fcb",
+    "relation_code": "BF-PC0369",
+    "product_id": "78b5fb50-6913-599c-a662-5e3c3a504662",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b467f413-db5c-5846-8dd0-6d327f39bedf",
+    "relation_code": "BF-PC0370",
+    "product_id": "78b5fb50-6913-599c-a662-5e3c3a504662",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "10a678be-1951-583c-8a34-633f53a03273",
+    "relation_code": "BF-PC0371",
+    "product_id": "78b5fb50-6913-599c-a662-5e3c3a504662",
+    "category_id": "06e2f85a-dfc0-5227-8839-e9de6672cfbc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e7281de7-38e6-5b20-8304-6c50f3d0ebf2",
+    "relation_code": "BF-PC0372",
+    "product_id": "a47734ce-3033-5510-bac7-448dc0ff824c",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4d12eb40-f7aa-584a-b6f7-74264f1978c5",
+    "relation_code": "BF-PC0373",
+    "product_id": "a47734ce-3033-5510-bac7-448dc0ff824c",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1f74bfa9-adee-5a1a-904d-980619f789cd",
+    "relation_code": "BF-PC0374",
+    "product_id": "a47734ce-3033-5510-bac7-448dc0ff824c",
+    "category_id": "06e2f85a-dfc0-5227-8839-e9de6672cfbc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "eb9d51b1-f03d-52f8-9221-856323127651",
+    "relation_code": "BF-PC0375",
+    "product_id": "1751b9e3-3d31-5f35-8e99-54949016bedd",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "100e489f-7cd7-5f00-98f8-01372b4dc021",
+    "relation_code": "BF-PC0376",
+    "product_id": "1751b9e3-3d31-5f35-8e99-54949016bedd",
+    "category_id": "2a43ce7c-7fe2-594c-ad3b-22169e6746a3",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "14910e63-0da8-5e0e-933f-a46ecc0d2e2e",
+    "relation_code": "BF-PC0377",
+    "product_id": "1751b9e3-3d31-5f35-8e99-54949016bedd",
+    "category_id": "06e2f85a-dfc0-5227-8839-e9de6672cfbc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "16e1c4d2-421d-5dc1-9b2b-5b23ed8f2981",
+    "relation_code": "BF-PC0378",
+    "product_id": "90c74c1b-139a-520b-bd41-f60df32970b8",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "26f09f9b-1e01-5115-a496-e69a2b92bcd0",
+    "relation_code": "BF-PC0379",
+    "product_id": "90c74c1b-139a-520b-bd41-f60df32970b8",
+    "category_id": "49edb0b8-c1ec-59d7-9cd4-f7a1b9ef306e",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4c7afa47-9e16-511a-b7d1-1d3af3e4b717",
+    "relation_code": "BF-PC0380",
+    "product_id": "90c74c1b-139a-520b-bd41-f60df32970b8",
+    "category_id": "5c0016e4-e165-54a7-b9c9-11cdac9a4f06",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0b0a5916-4641-5682-95ff-ea99c92ec52b",
+    "relation_code": "BF-PC0381",
+    "product_id": "d68e59db-d960-55b0-a107-057c19aa9797",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b444739a-c60b-5423-86b5-908e7efddfd3",
+    "relation_code": "BF-PC0382",
+    "product_id": "d68e59db-d960-55b0-a107-057c19aa9797",
+    "category_id": "5c0016e4-e165-54a7-b9c9-11cdac9a4f06",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e64dba83-964d-57f3-ba74-984dcff6bbeb",
+    "relation_code": "BF-PC0383",
+    "product_id": "7df458e8-c2a5-572e-a38a-7b73f48caca6",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c191ed5c-1911-5ada-8528-8bab7fad9c68",
+    "relation_code": "BF-PC0384",
+    "product_id": "7df458e8-c2a5-572e-a38a-7b73f48caca6",
+    "category_id": "5c0016e4-e165-54a7-b9c9-11cdac9a4f06",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "331ff83d-2b4b-512b-b9b8-f655866ba9ce",
+    "relation_code": "BF-PC0385",
+    "product_id": "5eee6d1f-0d88-5a98-a9c8-e3328bb362e6",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": false,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0326ed8c-1a54-5148-91d4-a7cf70b756ae",
+    "relation_code": "BF-PC0386",
+    "product_id": "5eee6d1f-0d88-5a98-a9c8-e3328bb362e6",
+    "category_id": "5c0016e4-e165-54a7-b9c9-11cdac9a4f06",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3ea13555-5487-55ee-8bd4-b15dee6e640d",
+    "relation_code": "BF-PC0387",
+    "product_id": "a0d719f6-3579-5871-b24c-b4ec49376474",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "21324104-7f75-5ad6-b1fb-281e1959ec52",
+    "relation_code": "BF-PC0388",
+    "product_id": "a0d719f6-3579-5871-b24c-b4ec49376474",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d5d0c3c8-905f-580b-b9db-80c4ad4e5c0c",
+    "relation_code": "BF-PC0389",
+    "product_id": "a0d719f6-3579-5871-b24c-b4ec49376474",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a5a16028-140d-57a5-aadd-e2eef5191806",
+    "relation_code": "BF-PC0390",
+    "product_id": "ba05cc46-b529-5535-a11d-7b8af709ea50",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a1c285e0-71ff-55fe-868e-5dd66ea4eb70",
+    "relation_code": "BF-PC0391",
+    "product_id": "ba05cc46-b529-5535-a11d-7b8af709ea50",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "da42c1a2-502e-5d9a-a029-245595255373",
+    "relation_code": "BF-PC0392",
+    "product_id": "ba05cc46-b529-5535-a11d-7b8af709ea50",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "fecec1eb-0bf3-5ab7-9963-8a0b316c2ca4",
+    "relation_code": "BF-PC0393",
+    "product_id": "b2f09ecd-3ff8-5536-b314-846798a19f6a",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "58252cc3-a671-578a-8d2a-d75994e0ca88",
+    "relation_code": "BF-PC0394",
+    "product_id": "b2f09ecd-3ff8-5536-b314-846798a19f6a",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "04581736-7162-55b1-97f7-77efcda3c52d",
+    "relation_code": "BF-PC0395",
+    "product_id": "b2f09ecd-3ff8-5536-b314-846798a19f6a",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2ec9434b-8a5d-5840-b367-3326047c9fb4",
+    "relation_code": "BF-PC0396",
+    "product_id": "fb4728de-c355-5dc5-b22f-0022072efef1",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e4b3055b-e5f0-53a6-8a53-8be1937d52db",
+    "relation_code": "BF-PC0397",
+    "product_id": "fb4728de-c355-5dc5-b22f-0022072efef1",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "63b29124-48e7-5aaf-86eb-b7c348a1fb68",
+    "relation_code": "BF-PC0398",
+    "product_id": "fb4728de-c355-5dc5-b22f-0022072efef1",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ea88da8d-f3ed-53a6-8bd1-aff8b2a53ffb",
+    "relation_code": "BF-PC0399",
+    "product_id": "3e2ce6cd-5db4-5b61-a9ae-b9636e7640a7",
+    "category_id": "86e236da-8d36-5f3d-8bed-b839786b2a3b",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7222e6ee-7869-5d82-930f-324e231a3047",
+    "relation_code": "BF-PC0400",
+    "product_id": "3e2ce6cd-5db4-5b61-a9ae-b9636e7640a7",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9df457f1-c3ee-5e65-8126-e2e9655fea15",
+    "relation_code": "BF-PC0401",
+    "product_id": "3e2ce6cd-5db4-5b61-a9ae-b9636e7640a7",
+    "category_id": "fdb589cc-e3a2-546f-8504-328915c9a7bc",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d51d3bab-47af-5b22-a569-c900ca62ac7f",
+    "relation_code": "BF-PC0402",
+    "product_id": "c85fd27f-3197-596d-8d7f-8ec0213dbe9e",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9464d5d5-939c-5879-befb-32db2d5965fd",
+    "relation_code": "BF-PC0403",
+    "product_id": "c85fd27f-3197-596d-8d7f-8ec0213dbe9e",
+    "category_id": "67b176c7-6c80-5535-8d0f-586e35c62e60",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5eaeec08-03d0-5141-a994-05364ea6496b",
+    "relation_code": "BF-PC0404",
+    "product_id": "18a85181-1e9e-5328-9ccf-4d1e726db05b",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d5c4736f-eca9-5bc4-a6e1-608bfb6b060a",
+    "relation_code": "BF-PC0405",
+    "product_id": "18a85181-1e9e-5328-9ccf-4d1e726db05b",
+    "category_id": "32aec14c-3e92-5227-8987-27ad02b7203f",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "64052734-50cf-5550-9ca5-532b4e38b2a8",
+    "relation_code": "BF-PC0406",
+    "product_id": "18a85181-1e9e-5328-9ccf-4d1e726db05b",
+    "category_id": "67b176c7-6c80-5535-8d0f-586e35c62e60",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "00719b89-7566-5d85-a096-4243f64a7135",
+    "relation_code": "BF-PC0407",
+    "product_id": "d5029ba5-4c1a-50da-9ef7-aa9600035d6d",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "67cf2b91-d2c2-59b5-b5ef-54effb3aa05a",
+    "relation_code": "BF-PC0408",
+    "product_id": "d5029ba5-4c1a-50da-9ef7-aa9600035d6d",
+    "category_id": "fe6d1437-ad1c-54b6-8d30-5c603363f2fd",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "96a8a49d-0a3b-5a13-9b68-771b8bfebd5a",
+    "relation_code": "BF-PC0409",
+    "product_id": "d5029ba5-4c1a-50da-9ef7-aa9600035d6d",
+    "category_id": "67b176c7-6c80-5535-8d0f-586e35c62e60",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "450aeb9c-bfef-5991-8eb1-2faefc185636",
+    "relation_code": "BF-PC0410",
+    "product_id": "523c44d8-174d-5ce2-91ca-47ad1f41e744",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "487134ce-f097-5283-a90d-9aca4a2e219d",
+    "relation_code": "BF-PC0411",
+    "product_id": "523c44d8-174d-5ce2-91ca-47ad1f41e744",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9a5f49f5-8b14-5067-96d8-17dfdcde5a18",
+    "relation_code": "BF-PC0412",
+    "product_id": "523c44d8-174d-5ce2-91ca-47ad1f41e744",
+    "category_id": "67b176c7-6c80-5535-8d0f-586e35c62e60",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "50fa6e21-09c4-528a-ace4-b622b1377ac6",
+    "relation_code": "BF-PC0413",
+    "product_id": "2c15fdd9-3289-5bee-8569-a00283b355f6",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e409c716-f08f-5ee5-8f18-18b93b9f5ef8",
+    "relation_code": "BF-PC0414",
+    "product_id": "2c15fdd9-3289-5bee-8569-a00283b355f6",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5282d083-433a-5b23-b21e-e14b5c66e271",
+    "relation_code": "BF-PC0415",
+    "product_id": "2c15fdd9-3289-5bee-8569-a00283b355f6",
+    "category_id": "67b176c7-6c80-5535-8d0f-586e35c62e60",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6cff5bea-1a04-529a-9ac0-f2fe689023ec",
+    "relation_code": "BF-PC0416",
+    "product_id": "013fac5c-4185-5c70-848a-94e38c773bb1",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ce9e5ee7-4d81-550b-ba06-270f67c6f7b0",
+    "relation_code": "BF-PC0417",
+    "product_id": "013fac5c-4185-5c70-848a-94e38c773bb1",
+    "category_id": "8af64482-7691-5ef8-94ac-2842d961d2a9",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "567714de-5017-597f-919b-1f83a46a9a6d",
+    "relation_code": "BF-PC0418",
+    "product_id": "013fac5c-4185-5c70-848a-94e38c773bb1",
+    "category_id": "67b176c7-6c80-5535-8d0f-586e35c62e60",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c3b8c14a-3f35-51b6-a8c7-c31f43357911",
+    "relation_code": "BF-PC0419",
+    "product_id": "ef7cfa38-95c9-570f-b0bd-6a33df494da8",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "83e1e4e7-b929-5315-8e02-6c83211e8f2f",
+    "relation_code": "BF-PC0420",
+    "product_id": "ef7cfa38-95c9-570f-b0bd-6a33df494da8",
+    "category_id": "33c69ec0-0bef-514d-8255-9d56c30f2a90",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f7bb19f6-9afc-5e42-951e-470e65cb988b",
+    "relation_code": "BF-PC0421",
+    "product_id": "b392be41-9ff3-59cb-81c0-98059bce9ee5",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "30019ed7-7974-598f-9508-d3c1e1ac72a3",
+    "relation_code": "BF-PC0422",
+    "product_id": "b392be41-9ff3-59cb-81c0-98059bce9ee5",
+    "category_id": "32aec14c-3e92-5227-8987-27ad02b7203f",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "36ee45c8-0b7f-55c9-8969-0ad67b4bb597",
+    "relation_code": "BF-PC0423",
+    "product_id": "b392be41-9ff3-59cb-81c0-98059bce9ee5",
+    "category_id": "33c69ec0-0bef-514d-8255-9d56c30f2a90",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8cf7f15c-f0d7-5713-9a1d-ddba8ed08b4f",
+    "relation_code": "BF-PC0424",
+    "product_id": "fa489437-ca15-5fa7-a54c-4db04100d01d",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "294aa240-d252-5ca7-898d-7b66992c9705",
+    "relation_code": "BF-PC0425",
+    "product_id": "fa489437-ca15-5fa7-a54c-4db04100d01d",
+    "category_id": "fe6d1437-ad1c-54b6-8d30-5c603363f2fd",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0df12d7f-4e91-5308-9bd2-32b9674273d0",
+    "relation_code": "BF-PC0426",
+    "product_id": "fa489437-ca15-5fa7-a54c-4db04100d01d",
+    "category_id": "33c69ec0-0bef-514d-8255-9d56c30f2a90",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "59780a5b-aa94-5045-b225-060975978977",
+    "relation_code": "BF-PC0427",
+    "product_id": "8bc8944d-3fe5-5f8a-a6d4-bc577e7efb0b",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5627f60b-a0d3-5755-b48d-8b41a2e7a6bf",
+    "relation_code": "BF-PC0428",
+    "product_id": "8bc8944d-3fe5-5f8a-a6d4-bc577e7efb0b",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "381ca6f2-70b6-5c35-b3af-363c0838368b",
+    "relation_code": "BF-PC0429",
+    "product_id": "8bc8944d-3fe5-5f8a-a6d4-bc577e7efb0b",
+    "category_id": "33c69ec0-0bef-514d-8255-9d56c30f2a90",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a4655012-65a0-5805-9022-cadd4e12bb93",
+    "relation_code": "BF-PC0430",
+    "product_id": "9fdd75eb-22e9-5d57-bdce-66435c7b92c9",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "da23273b-2dda-51d0-b417-85aceb674ba6",
+    "relation_code": "BF-PC0431",
+    "product_id": "9fdd75eb-22e9-5d57-bdce-66435c7b92c9",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6dda60d6-7e9c-5b3d-b3d7-01edad1639ea",
+    "relation_code": "BF-PC0432",
+    "product_id": "9fdd75eb-22e9-5d57-bdce-66435c7b92c9",
+    "category_id": "33c69ec0-0bef-514d-8255-9d56c30f2a90",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "50d56d34-914a-5bee-9763-747861c814a7",
+    "relation_code": "BF-PC0433",
+    "product_id": "293718db-42a5-57a3-abac-617deb1d65bc",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "49a67911-e705-5acd-9f7d-fbc59df55dad",
+    "relation_code": "BF-PC0434",
+    "product_id": "293718db-42a5-57a3-abac-617deb1d65bc",
+    "category_id": "8af64482-7691-5ef8-94ac-2842d961d2a9",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "904c95f2-ccb4-5bef-a4a4-2d5297c73b4b",
+    "relation_code": "BF-PC0435",
+    "product_id": "293718db-42a5-57a3-abac-617deb1d65bc",
+    "category_id": "33c69ec0-0bef-514d-8255-9d56c30f2a90",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "602bc7b9-126c-51f6-a823-958c8b085009",
+    "relation_code": "BF-PC0436",
+    "product_id": "97e06d6e-d406-5557-ac51-7e25a6a6b9b1",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8a788738-0894-5bdf-a348-9b1ce1422893",
+    "relation_code": "BF-PC0437",
+    "product_id": "97e06d6e-d406-5557-ac51-7e25a6a6b9b1",
+    "category_id": "557934f8-326d-52e3-aa90-795a0c5c33fe",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cb74823d-d980-5691-8cd2-8a95c8087fce",
+    "relation_code": "BF-PC0438",
+    "product_id": "0d9754c6-0f60-5d30-9487-c9d316d9eedc",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a7543d86-9f83-501f-bae3-f836e2a23475",
+    "relation_code": "BF-PC0439",
+    "product_id": "0d9754c6-0f60-5d30-9487-c9d316d9eedc",
+    "category_id": "32aec14c-3e92-5227-8987-27ad02b7203f",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "be3d9fc6-2d86-51c0-af38-f2d795757665",
+    "relation_code": "BF-PC0440",
+    "product_id": "0d9754c6-0f60-5d30-9487-c9d316d9eedc",
+    "category_id": "557934f8-326d-52e3-aa90-795a0c5c33fe",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d0c42280-f80f-5cd0-a6ff-9e82a91c59da",
+    "relation_code": "BF-PC0441",
+    "product_id": "234e8bac-b021-50f2-9f85-d6aad85c0a3b",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9c51182a-f742-52f0-882e-a1f0159cbadd",
+    "relation_code": "BF-PC0442",
+    "product_id": "234e8bac-b021-50f2-9f85-d6aad85c0a3b",
+    "category_id": "fe6d1437-ad1c-54b6-8d30-5c603363f2fd",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8e9bff0f-42ae-525d-8596-963e52eebd88",
+    "relation_code": "BF-PC0443",
+    "product_id": "234e8bac-b021-50f2-9f85-d6aad85c0a3b",
+    "category_id": "557934f8-326d-52e3-aa90-795a0c5c33fe",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "945700af-877a-5efd-a9b7-f3de802b3423",
+    "relation_code": "BF-PC0444",
+    "product_id": "5709ae93-43e5-556e-b5d2-6f3f2cf66c36",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "aaef18b5-2663-5d1f-9f11-86dcf0c721cb",
+    "relation_code": "BF-PC0445",
+    "product_id": "5709ae93-43e5-556e-b5d2-6f3f2cf66c36",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f17378e4-08da-5da1-916d-f4b2b29cd23e",
+    "relation_code": "BF-PC0446",
+    "product_id": "5709ae93-43e5-556e-b5d2-6f3f2cf66c36",
+    "category_id": "557934f8-326d-52e3-aa90-795a0c5c33fe",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "abdf718b-1aa2-5187-a7ec-f9663d928f52",
+    "relation_code": "BF-PC0447",
+    "product_id": "89c4f3f8-f980-588a-9ff9-aacdd836239f",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "dc9671f6-d80e-546d-8dab-d8a79e243b29",
+    "relation_code": "BF-PC0448",
+    "product_id": "89c4f3f8-f980-588a-9ff9-aacdd836239f",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "88c2811f-e874-50ca-9dce-3249e77136ae",
+    "relation_code": "BF-PC0449",
+    "product_id": "89c4f3f8-f980-588a-9ff9-aacdd836239f",
+    "category_id": "557934f8-326d-52e3-aa90-795a0c5c33fe",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a8a3a953-cd22-564f-8304-4dc138b91eec",
+    "relation_code": "BF-PC0450",
+    "product_id": "df8947a4-7ed5-5e2e-8f84-6a4de0f2245f",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "36247a42-ee53-5921-a48d-cfbe28e23dfc",
+    "relation_code": "BF-PC0451",
+    "product_id": "df8947a4-7ed5-5e2e-8f84-6a4de0f2245f",
+    "category_id": "8af64482-7691-5ef8-94ac-2842d961d2a9",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9f253d93-37bc-575b-8830-483ab5fc52c2",
+    "relation_code": "BF-PC0452",
+    "product_id": "df8947a4-7ed5-5e2e-8f84-6a4de0f2245f",
+    "category_id": "557934f8-326d-52e3-aa90-795a0c5c33fe",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "889d214d-8726-504e-b97f-30baf859801e",
+    "relation_code": "BF-PC0453",
+    "product_id": "36ea4f46-7356-5235-a546-e2432d7ce109",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9a37d904-fcff-5ef1-873b-4d02a4449dc6",
+    "relation_code": "BF-PC0454",
+    "product_id": "36ea4f46-7356-5235-a546-e2432d7ce109",
+    "category_id": "bae6b86e-ff69-5f7c-84a7-b581beee3a3b",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "853a8773-2b99-5150-8100-3fdd0c5aec7e",
+    "relation_code": "BF-PC0455",
+    "product_id": "ab61b6e8-e268-5835-aa9d-6d9722de3f6d",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1267c50c-82cf-530e-b501-a12a9b3b90a3",
+    "relation_code": "BF-PC0456",
+    "product_id": "ab61b6e8-e268-5835-aa9d-6d9722de3f6d",
+    "category_id": "32aec14c-3e92-5227-8987-27ad02b7203f",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "67609bc0-87ad-55e8-b88a-7fa4ce6fbdad",
+    "relation_code": "BF-PC0457",
+    "product_id": "ab61b6e8-e268-5835-aa9d-6d9722de3f6d",
+    "category_id": "bae6b86e-ff69-5f7c-84a7-b581beee3a3b",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "dab9d34d-7e28-5a47-a50b-8de8bd88d75d",
+    "relation_code": "BF-PC0458",
+    "product_id": "a3318cfc-1e88-5771-932b-f779062dfd0f",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3c5b1ca8-5640-58da-bbf4-877fd36eb16d",
+    "relation_code": "BF-PC0459",
+    "product_id": "a3318cfc-1e88-5771-932b-f779062dfd0f",
+    "category_id": "fe6d1437-ad1c-54b6-8d30-5c603363f2fd",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "524fc26d-a2e8-50a7-8d26-c5b07e385a67",
+    "relation_code": "BF-PC0460",
+    "product_id": "a3318cfc-1e88-5771-932b-f779062dfd0f",
+    "category_id": "bae6b86e-ff69-5f7c-84a7-b581beee3a3b",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a880908e-b0c1-5121-a958-821c3fb99c04",
+    "relation_code": "BF-PC0461",
+    "product_id": "8a66ae40-0ae3-5e3f-afd8-4317fa86f5a5",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "29d3aeca-02e8-5382-9712-1f21431d735d",
+    "relation_code": "BF-PC0462",
+    "product_id": "8a66ae40-0ae3-5e3f-afd8-4317fa86f5a5",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "074402c8-c983-544d-8125-bfc9ccbc2464",
+    "relation_code": "BF-PC0463",
+    "product_id": "8a66ae40-0ae3-5e3f-afd8-4317fa86f5a5",
+    "category_id": "bae6b86e-ff69-5f7c-84a7-b581beee3a3b",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "15289137-ebbf-510f-b98e-257d13bd72f4",
+    "relation_code": "BF-PC0464",
+    "product_id": "e51fca76-e219-58c9-86d7-8ba42e675a1f",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "443dffbc-d5b7-5b45-8794-eda686ad2b31",
+    "relation_code": "BF-PC0465",
+    "product_id": "e51fca76-e219-58c9-86d7-8ba42e675a1f",
+    "category_id": "9791f7f4-50ed-564b-8b33-9a8401acc59d",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1b78166b-0751-515f-8265-5cd0458303ed",
+    "relation_code": "BF-PC0466",
+    "product_id": "e51fca76-e219-58c9-86d7-8ba42e675a1f",
+    "category_id": "bae6b86e-ff69-5f7c-84a7-b581beee3a3b",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5395c2e7-7e38-5d07-9dd5-a632fb61c252",
+    "relation_code": "BF-PC0467",
+    "product_id": "b9b6891b-03bc-51b7-af7d-4bad23ff4364",
+    "category_id": "80cde9d4-93dd-5a7d-8698-9301592f49ed",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "98835adf-6781-5d05-b5ef-7402ca9c1cc6",
+    "relation_code": "BF-PC0468",
+    "product_id": "b9b6891b-03bc-51b7-af7d-4bad23ff4364",
+    "category_id": "8af64482-7691-5ef8-94ac-2842d961d2a9",
+    "relation_role": "TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6616345e-a4c2-537f-8ae3-0a7b82452ede",
+    "relation_code": "BF-PC0469",
+    "product_id": "b9b6891b-03bc-51b7-af7d-4bad23ff4364",
+    "category_id": "bae6b86e-ff69-5f7c-84a7-b581beee3a3b",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "65d00873-2dc5-5c2d-b491-3d6e403f035a",
+    "relation_code": "BF-PC0470",
+    "product_id": "c09593c7-e9cf-5803-857e-19f476a70f78",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6708244a-a9d9-500c-b025-4512ea47f429",
+    "relation_code": "BF-PC0471",
+    "product_id": "c09593c7-e9cf-5803-857e-19f476a70f78",
+    "category_id": "f494cc70-2d0c-5759-99dd-86613bbfb22a",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "afa30333-bf45-5965-a421-6dea43091745",
+    "relation_code": "BF-PC0472",
+    "product_id": "9c617c5e-553b-59b6-ba5d-5f221fab7f8e",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6abd67c3-7ca1-5e04-ace3-d08bb1a1cae4",
+    "relation_code": "BF-PC0473",
+    "product_id": "9c617c5e-553b-59b6-ba5d-5f221fab7f8e",
+    "category_id": "f494cc70-2d0c-5759-99dd-86613bbfb22a",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "c63900ec-48df-5149-b341-048ace2d0824",
+    "relation_code": "BF-PC0474",
+    "product_id": "ef527981-6832-5e4e-be26-85a92ab8a2b9",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "301e0c3c-a5f2-52d1-b61d-4a8dacedf30e",
+    "relation_code": "BF-PC0475",
+    "product_id": "ef527981-6832-5e4e-be26-85a92ab8a2b9",
+    "category_id": "5c66e0c8-aeef-5ea9-a6a2-62ca500c5651",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "e1bd5228-cbe8-5d6d-a87a-9814b5d0a796",
+    "relation_code": "BF-PC0476",
+    "product_id": "922d3d5c-9a35-56fe-9b2f-ec9e4ecbe09e",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "58665fee-4b5f-5d99-b75e-49e503bf23c8",
+    "relation_code": "BF-PC0477",
+    "product_id": "922d3d5c-9a35-56fe-9b2f-ec9e4ecbe09e",
+    "category_id": "be57c925-c8b6-5523-8f4c-23846fb2a77c",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "ae2b03c5-4442-5259-b655-d6dd37c70438",
+    "relation_code": "BF-PC0478",
+    "product_id": "18311492-2804-5141-960f-06339a08b74d",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "fbaac5af-be46-57fb-a7f1-9fedd5fdc0ac",
+    "relation_code": "BF-PC0479",
+    "product_id": "18311492-2804-5141-960f-06339a08b74d",
+    "category_id": "5de2540a-271a-5354-a9fa-5b9d135b3c16",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "d67a62d8-32cc-5ec1-a74d-7856ceb6d8f5",
+    "relation_code": "BF-PC0480",
+    "product_id": "1b7b1d66-cde6-58be-b0c0-ac70ef97020c",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5ea960cf-c062-5a24-95bc-4e0902ac5daf",
+    "relation_code": "BF-PC0481",
+    "product_id": "1b7b1d66-cde6-58be-b0c0-ac70ef97020c",
+    "category_id": "5c66e0c8-aeef-5ea9-a6a2-62ca500c5651",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "bc00cc40-d842-50c7-bfd8-ea6f4c30a7b9",
+    "relation_code": "BF-PC0482",
+    "product_id": "d099330a-1af5-507f-bf68-09254f0e5e2b",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a865166b-405e-566a-ae71-7fa5882f4450",
+    "relation_code": "BF-PC0483",
+    "product_id": "d099330a-1af5-507f-bf68-09254f0e5e2b",
+    "category_id": "be57c925-c8b6-5523-8f4c-23846fb2a77c",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "0fe44214-4059-55a2-89da-2fa015c9095d",
+    "relation_code": "BF-PC0484",
+    "product_id": "fb449c69-b18f-52df-ab7c-ab36bb97ad93",
+    "category_id": "d6ae919f-ac7f-5562-8db0-897e51e47f96",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e4ce0c92-ca56-5c4d-b530-8b933a7b9198",
+    "relation_code": "BF-PC0485",
+    "product_id": "fb449c69-b18f-52df-ab7c-ab36bb97ad93",
+    "category_id": "5de2540a-271a-5354-a9fa-5b9d135b3c16",
+    "relation_role": "FUTURE_TYPE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": false,
+    "notes": null
+  },
+  {
+    "id": "f56bcddb-1633-5bff-baeb-b73f031c5b15",
+    "relation_code": "BF-PC0486",
+    "product_id": "7191951f-6bc7-58a7-9e33-1e6de2fa4848",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "379789f4-d05e-5b87-ac8e-2c35e1e3bb8e",
+    "relation_code": "BF-PC0487",
+    "product_id": "7191951f-6bc7-58a7-9e33-1e6de2fa4848",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3fcf10db-fbe3-5d7a-a9e9-22df98acb3af",
+    "relation_code": "BF-PC0488",
+    "product_id": "7191951f-6bc7-58a7-9e33-1e6de2fa4848",
+    "category_id": "56842975-4d11-514f-8142-0ef5a4e92f30",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a2840c4d-0c30-5054-b350-33d5fc52fe86",
+    "relation_code": "BF-PC0489",
+    "product_id": "113488b9-13ac-5310-a2b1-f6cc0ce34969",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "435a2b30-184b-5702-aa48-da2eabd2520a",
+    "relation_code": "BF-PC0490",
+    "product_id": "113488b9-13ac-5310-a2b1-f6cc0ce34969",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "83535b2f-7d71-54a2-9884-46b4c520b6c8",
+    "relation_code": "BF-PC0491",
+    "product_id": "113488b9-13ac-5310-a2b1-f6cc0ce34969",
+    "category_id": "56842975-4d11-514f-8142-0ef5a4e92f30",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b5aae1e0-44e4-5b3d-94a3-bb29f09a41ab",
+    "relation_code": "BF-PC0492",
+    "product_id": "3822a534-e844-59ce-aa29-db28d98414c0",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "50e23550-23df-5ab9-b70d-1f9fb9a0934e",
+    "relation_code": "BF-PC0493",
+    "product_id": "3822a534-e844-59ce-aa29-db28d98414c0",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2b48ec71-9c4d-5016-a325-4557612caf5f",
+    "relation_code": "BF-PC0494",
+    "product_id": "3822a534-e844-59ce-aa29-db28d98414c0",
+    "category_id": "56842975-4d11-514f-8142-0ef5a4e92f30",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "549dc229-eedd-58ba-9341-8d5bebba9f3d",
+    "relation_code": "BF-PC0495",
+    "product_id": "782cf86c-415c-5c26-8a65-20877d31b994",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "dd748f7f-817a-528d-bd07-f7d264c8b184",
+    "relation_code": "BF-PC0496",
+    "product_id": "782cf86c-415c-5c26-8a65-20877d31b994",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "be154881-ae30-5f80-ae57-53ce979a4262",
+    "relation_code": "BF-PC0497",
+    "product_id": "782cf86c-415c-5c26-8a65-20877d31b994",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "5efb508e-952f-5797-a4b5-68b283a638e7",
+    "relation_code": "BF-PC0498",
+    "product_id": "782cf86c-415c-5c26-8a65-20877d31b994",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f7072ad2-3ea9-567a-a9f4-bb095cc1a45b",
+    "relation_code": "BF-PC0499",
+    "product_id": "782cf86c-415c-5c26-8a65-20877d31b994",
+    "category_id": "619d5e02-6125-544d-acdc-cee614c614dd",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4f5fd448-23ac-525e-9408-192f33abd512",
+    "relation_code": "BF-PC0500",
+    "product_id": "df5f4e28-87bf-57b3-aca1-f3c9f984469f",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "69d92606-c451-5f00-96e9-7105b6529526",
+    "relation_code": "BF-PC0501",
+    "product_id": "df5f4e28-87bf-57b3-aca1-f3c9f984469f",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ab2d98c7-79b2-5f08-b31f-7be8872423d4",
+    "relation_code": "BF-PC0502",
+    "product_id": "df5f4e28-87bf-57b3-aca1-f3c9f984469f",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f0aec122-17c6-5792-b895-0ed80b1d2525",
+    "relation_code": "BF-PC0503",
+    "product_id": "df5f4e28-87bf-57b3-aca1-f3c9f984469f",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b62d63d3-c3c3-5a37-96d0-8bf97b29481b",
+    "relation_code": "BF-PC0504",
+    "product_id": "df5f4e28-87bf-57b3-aca1-f3c9f984469f",
+    "category_id": "619d5e02-6125-544d-acdc-cee614c614dd",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e0bc9af9-65d7-5016-ace8-dabf3ebfb539",
+    "relation_code": "BF-PC0505",
+    "product_id": "752f50de-5d8b-566c-b049-0e4971c69ff9",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b543233a-9863-5a38-8753-aebad60113d0",
+    "relation_code": "BF-PC0506",
+    "product_id": "752f50de-5d8b-566c-b049-0e4971c69ff9",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "17e99c44-524d-591c-822a-081accf23e29",
+    "relation_code": "BF-PC0507",
+    "product_id": "752f50de-5d8b-566c-b049-0e4971c69ff9",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "988d2d1d-71d9-5b87-b8cd-58475dfabcfe",
+    "relation_code": "BF-PC0508",
+    "product_id": "752f50de-5d8b-566c-b049-0e4971c69ff9",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ea29b884-3e8c-5b8c-b823-acb4286b129d",
+    "relation_code": "BF-PC0509",
+    "product_id": "752f50de-5d8b-566c-b049-0e4971c69ff9",
+    "category_id": "619d5e02-6125-544d-acdc-cee614c614dd",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "393d7371-2456-5b8f-822a-330e71a5191a",
+    "relation_code": "BF-PC0510",
+    "product_id": "511b1fe2-f016-511d-91b9-d77e11d6bf38",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "25b4a4bf-3cd0-5811-9b0e-78c544acadb0",
+    "relation_code": "BF-PC0511",
+    "product_id": "511b1fe2-f016-511d-91b9-d77e11d6bf38",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e83415d9-f2c4-5796-926a-c742246e1402",
+    "relation_code": "BF-PC0512",
+    "product_id": "511b1fe2-f016-511d-91b9-d77e11d6bf38",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "042dfda4-c607-5c81-9892-61c5810b3501",
+    "relation_code": "BF-PC0513",
+    "product_id": "511b1fe2-f016-511d-91b9-d77e11d6bf38",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "899250bc-3b27-534c-92ec-ab09e5eaefbd",
+    "relation_code": "BF-PC0514",
+    "product_id": "511b1fe2-f016-511d-91b9-d77e11d6bf38",
+    "category_id": "619d5e02-6125-544d-acdc-cee614c614dd",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0ebaae8c-20b1-5dcc-96e0-e33f24b3f6d1",
+    "relation_code": "BF-PC0515",
+    "product_id": "7bc75978-6157-5afd-b9d2-5bdd772b058d",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b48e9448-0e66-5f6b-a889-d6d79cf7d6a4",
+    "relation_code": "BF-PC0516",
+    "product_id": "7bc75978-6157-5afd-b9d2-5bdd772b058d",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "128170f4-ddd8-5f22-837c-9ea2d880d619",
+    "relation_code": "BF-PC0517",
+    "product_id": "7bc75978-6157-5afd-b9d2-5bdd772b058d",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1015cf85-9999-558d-ab79-33ea877359fc",
+    "relation_code": "BF-PC0518",
+    "product_id": "7bc75978-6157-5afd-b9d2-5bdd772b058d",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "8fb5be0c-0e84-5c95-8cb2-f3b212f62cca",
+    "relation_code": "BF-PC0519",
+    "product_id": "7bc75978-6157-5afd-b9d2-5bdd772b058d",
+    "category_id": "76e050c4-de9d-5612-90bc-f7640409b81c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "88af6c32-8c0b-5404-a996-fbac4d44d9b1",
+    "relation_code": "BF-PC0520",
+    "product_id": "6d01e343-6376-52c6-8ba2-b4edb2a4f0ce",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "0994e377-4a5d-562c-912d-e554edd07672",
+    "relation_code": "BF-PC0521",
+    "product_id": "6d01e343-6376-52c6-8ba2-b4edb2a4f0ce",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7d97cc10-c041-550f-8081-78e6889030c0",
+    "relation_code": "BF-PC0522",
+    "product_id": "6d01e343-6376-52c6-8ba2-b4edb2a4f0ce",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a5d28eaf-d025-557d-97ff-09cd36198798",
+    "relation_code": "BF-PC0523",
+    "product_id": "6d01e343-6376-52c6-8ba2-b4edb2a4f0ce",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f4aa6c82-ff18-5fc0-a581-c231a5fbc222",
+    "relation_code": "BF-PC0524",
+    "product_id": "6d01e343-6376-52c6-8ba2-b4edb2a4f0ce",
+    "category_id": "76e050c4-de9d-5612-90bc-f7640409b81c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4c733d58-3b00-57b5-9576-9613d60d79d4",
+    "relation_code": "BF-PC0525",
+    "product_id": "0e91b04d-c33c-52a6-9a23-2aa715bd65f8",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1a3d9785-e67e-5f95-9f2d-b9d25a94a4fb",
+    "relation_code": "BF-PC0526",
+    "product_id": "0e91b04d-c33c-52a6-9a23-2aa715bd65f8",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "484f851b-7eae-5c5e-badc-2583770f3462",
+    "relation_code": "BF-PC0527",
+    "product_id": "0e91b04d-c33c-52a6-9a23-2aa715bd65f8",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f8fd22da-fb35-51f7-af27-268b83854261",
+    "relation_code": "BF-PC0528",
+    "product_id": "0e91b04d-c33c-52a6-9a23-2aa715bd65f8",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "973be11b-0bc6-556a-8bed-67bc2399f3be",
+    "relation_code": "BF-PC0529",
+    "product_id": "0e91b04d-c33c-52a6-9a23-2aa715bd65f8",
+    "category_id": "76e050c4-de9d-5612-90bc-f7640409b81c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2c549160-9f61-57a8-bf0f-d4b6bf36500b",
+    "relation_code": "BF-PC0530",
+    "product_id": "0be81500-ab79-54c4-b4ae-4842a629f7de",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b5ea11a1-e36e-5af1-9dee-41508654f12d",
+    "relation_code": "BF-PC0531",
+    "product_id": "0be81500-ab79-54c4-b4ae-4842a629f7de",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "aa3c769f-58b0-56e8-9411-2b835ae11bd9",
+    "relation_code": "BF-PC0532",
+    "product_id": "0be81500-ab79-54c4-b4ae-4842a629f7de",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "d02701a0-b349-5e13-ac8f-3339ec1fd8a0",
+    "relation_code": "BF-PC0533",
+    "product_id": "0be81500-ab79-54c4-b4ae-4842a629f7de",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b6b8e766-6c84-5222-af15-ef3ccd3d2a66",
+    "relation_code": "BF-PC0534",
+    "product_id": "0be81500-ab79-54c4-b4ae-4842a629f7de",
+    "category_id": "76e050c4-de9d-5612-90bc-f7640409b81c",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "69f246ba-fe6b-5de4-b9c4-0ef284f8a248",
+    "relation_code": "BF-PC0535",
+    "product_id": "fc4a2729-1378-5ebe-baac-d553be897864",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "30a64dcd-8139-5d20-9a3c-a6c733d5af81",
+    "relation_code": "BF-PC0536",
+    "product_id": "fc4a2729-1378-5ebe-baac-d553be897864",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "41a92982-eea8-50af-9280-dc5741bac2a3",
+    "relation_code": "BF-PC0537",
+    "product_id": "fc4a2729-1378-5ebe-baac-d553be897864",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "31d88514-a4cd-58fb-9db5-6bf0b271759d",
+    "relation_code": "BF-PC0538",
+    "product_id": "fc4a2729-1378-5ebe-baac-d553be897864",
+    "category_id": "9a6d855b-a614-508b-a412-da71acffc72a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "3845cec0-7a9d-5b4a-ad18-a1926f4a25f8",
+    "relation_code": "BF-PC0539",
+    "product_id": "49e5c77c-fdef-51ba-b277-d086a6e8231f",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "cb8cc7db-7ec6-560b-86cc-24a394689089",
+    "relation_code": "BF-PC0540",
+    "product_id": "49e5c77c-fdef-51ba-b277-d086a6e8231f",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1758cd96-b405-5e44-abcf-50a9014887f1",
+    "relation_code": "BF-PC0541",
+    "product_id": "49e5c77c-fdef-51ba-b277-d086a6e8231f",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a33d8b46-4017-54b2-8d83-faafeba5a91d",
+    "relation_code": "BF-PC0542",
+    "product_id": "49e5c77c-fdef-51ba-b277-d086a6e8231f",
+    "category_id": "9a6d855b-a614-508b-a412-da71acffc72a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2c8e9b08-8982-5614-ba20-99e3c810d555",
+    "relation_code": "BF-PC0543",
+    "product_id": "bda42f39-5437-5d51-8e7d-a6c2efc48e84",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6e1d28fd-1e77-511e-95d8-325caa07bf71",
+    "relation_code": "BF-PC0544",
+    "product_id": "bda42f39-5437-5d51-8e7d-a6c2efc48e84",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "9ce45b67-4218-5be4-81e3-263271e803c0",
+    "relation_code": "BF-PC0545",
+    "product_id": "bda42f39-5437-5d51-8e7d-a6c2efc48e84",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "2dfdce58-cd89-53be-ae05-4d3e2194a5f3",
+    "relation_code": "BF-PC0546",
+    "product_id": "bda42f39-5437-5d51-8e7d-a6c2efc48e84",
+    "category_id": "9a6d855b-a614-508b-a412-da71acffc72a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "84a2b4b4-554d-5df9-8dbe-1c9852fc0f89",
+    "relation_code": "BF-PC0547",
+    "product_id": "a420d9fe-b8e2-5df2-a8e7-b34e0270251f",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ce6cfa70-9332-5189-8596-ba5ca78e7ae1",
+    "relation_code": "BF-PC0548",
+    "product_id": "a420d9fe-b8e2-5df2-a8e7-b34e0270251f",
+    "category_id": "8eae6bc0-dd4e-5612-bb25-0a29a1d3b076",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a45b9ab0-7c16-5295-b516-d25f3005d942",
+    "relation_code": "BF-PC0549",
+    "product_id": "a420d9fe-b8e2-5df2-a8e7-b34e0270251f",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b4ee0b05-2823-5a21-ac4b-1eaa7259e887",
+    "relation_code": "BF-PC0550",
+    "product_id": "a420d9fe-b8e2-5df2-a8e7-b34e0270251f",
+    "category_id": "9a6d855b-a614-508b-a412-da71acffc72a",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6cec4913-50e7-52de-8b2d-3f7aade26d81",
+    "relation_code": "BF-PC0551",
+    "product_id": "ff028668-e66e-5c42-a413-d9c836947cf3",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "7cfa9e60-1985-5df2-b642-072a18bc4b18",
+    "relation_code": "BF-PC0552",
+    "product_id": "ff028668-e66e-5c42-a413-d9c836947cf3",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "04c3656e-d908-5b66-8744-481599bc40f2",
+    "relation_code": "BF-PC0553",
+    "product_id": "ff028668-e66e-5c42-a413-d9c836947cf3",
+    "category_id": "2453b524-250d-5294-80ea-e9c2bf896f84",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "436a801b-a32e-5630-8cce-190c1e8af524",
+    "relation_code": "BF-PC0554",
+    "product_id": "cd360f3d-5f15-5a2d-b8b1-279228f3462d",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "c8342fae-2841-589d-b300-14190049b826",
+    "relation_code": "BF-PC0555",
+    "product_id": "cd360f3d-5f15-5a2d-b8b1-279228f3462d",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "da283982-9eb5-53bb-bd69-470cc183db96",
+    "relation_code": "BF-PC0556",
+    "product_id": "cd360f3d-5f15-5a2d-b8b1-279228f3462d",
+    "category_id": "2453b524-250d-5294-80ea-e9c2bf896f84",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "17a2ad6d-7820-5c70-aa7a-fd17c48f1fff",
+    "relation_code": "BF-PC0557",
+    "product_id": "63266218-3824-5057-aafd-ebe0d0e1b85d",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f0f08ee5-1582-5f47-934f-ab50bec96ea2",
+    "relation_code": "BF-PC0558",
+    "product_id": "63266218-3824-5057-aafd-ebe0d0e1b85d",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "94fcce82-c665-59c4-974c-009f142154ce",
+    "relation_code": "BF-PC0559",
+    "product_id": "63266218-3824-5057-aafd-ebe0d0e1b85d",
+    "category_id": "2453b524-250d-5294-80ea-e9c2bf896f84",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "eef31bcb-cb78-5e48-a166-dbf8dca3e1e5",
+    "relation_code": "BF-PC0560",
+    "product_id": "8bace920-5b11-5fea-b60b-e15a423ce5ba",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "047e8f5c-8748-5dff-a829-a0cf37fedc58",
+    "relation_code": "BF-PC0561",
+    "product_id": "8bace920-5b11-5fea-b60b-e15a423ce5ba",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "493b12dc-bd6f-55b4-aa61-1b5a3f828565",
+    "relation_code": "BF-PC0562",
+    "product_id": "8bace920-5b11-5fea-b60b-e15a423ce5ba",
+    "category_id": "2453b524-250d-5294-80ea-e9c2bf896f84",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "98e1823c-0274-5d71-b4f3-9dab2f8a6e80",
+    "relation_code": "BF-PC0563",
+    "product_id": "cb421337-3a7b-585e-abe0-e02e0e303b77",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "24a76739-6a81-572b-830c-81df3a658efc",
+    "relation_code": "BF-PC0564",
+    "product_id": "cb421337-3a7b-585e-abe0-e02e0e303b77",
+    "category_id": "eb7c8df4-5d95-579d-acd2-10c26bd11730",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "4955b6c2-b152-54db-97dd-d8409942f116",
+    "relation_code": "BF-PC0565",
+    "product_id": "cb421337-3a7b-585e-abe0-e02e0e303b77",
+    "category_id": "2453b524-250d-5294-80ea-e9c2bf896f84",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "49a347d2-1968-5c22-8490-4267062165d1",
+    "relation_code": "BF-PC0566",
+    "product_id": "ec6c8c53-cc7d-5d33-9cff-c4bc347d8fa3",
+    "category_id": "6845768e-5ba2-5bf8-beba-b484354b3007",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "6a4f2ecc-fea2-514b-aa01-ec26d6d4fc37",
+    "relation_code": "BF-PC0567",
+    "product_id": "ec6c8c53-cc7d-5d33-9cff-c4bc347d8fa3",
+    "category_id": "856157b8-7688-5ff3-9326-93c4d285b25a",
+    "relation_role": "SIZE_COLLECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1aad3c25-0f9d-5724-ac8b-f8b156918687",
+    "relation_code": "BF-PC0568",
+    "product_id": "ec6c8c53-cc7d-5d33-9cff-c4bc347d8fa3",
+    "category_id": "2453b524-250d-5294-80ea-e9c2bf896f84",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ae7e2f57-2132-5956-b07b-810d45075946",
+    "relation_code": "BF-PC0569",
+    "product_id": "208e1323-c76f-57a2-86a5-ef5076009713",
+    "category_id": "dec6dbf3-65f9-52ba-8bc9-4cf1fab5bc79",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "f0a71340-625a-5dd9-b748-3a8527d238a6",
+    "relation_code": "BF-PC0570",
+    "product_id": "208e1323-c76f-57a2-86a5-ef5076009713",
+    "category_id": "87ae28ca-38d7-5a5c-bd4c-df51c7e07dd9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "b2331100-b5f4-5834-b28d-8adaa246a5f0",
+    "relation_code": "BF-PC0571",
+    "product_id": "b481c674-17c6-57f9-82c6-1950aca78cde",
+    "category_id": "dec6dbf3-65f9-52ba-8bc9-4cf1fab5bc79",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "89496cb8-39db-5a5f-884b-eed7b0359eea",
+    "relation_code": "BF-PC0572",
+    "product_id": "b481c674-17c6-57f9-82c6-1950aca78cde",
+    "category_id": "87ae28ca-38d7-5a5c-bd4c-df51c7e07dd9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "73339b2d-6d06-5147-9b60-9075452f05e0",
+    "relation_code": "BF-PC0573",
+    "product_id": "a0628c52-7536-52aa-965a-defac2b9474a",
+    "category_id": "dec6dbf3-65f9-52ba-8bc9-4cf1fab5bc79",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "25ed65b4-3ca6-520b-9e2b-1f48a458d77d",
+    "relation_code": "BF-PC0574",
+    "product_id": "a0628c52-7536-52aa-965a-defac2b9474a",
+    "category_id": "87ae28ca-38d7-5a5c-bd4c-df51c7e07dd9",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "a12899ae-c688-5c68-9547-6d710f5c82b5",
+    "relation_code": "BF-PC0575",
+    "product_id": "7dcafc96-5c86-58ba-b36a-2b956dead62b",
+    "category_id": "dec6dbf3-65f9-52ba-8bc9-4cf1fab5bc79",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "1c858a16-8451-5aed-87b0-3c865013286e",
+    "relation_code": "BF-PC0576",
+    "product_id": "7dcafc96-5c86-58ba-b36a-2b956dead62b",
+    "category_id": "8d7b6082-1cce-5d0d-9ed3-f55f2f494243",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "bbc30c80-00ff-5436-abc2-ded93250ce76",
+    "relation_code": "BF-PC0577",
+    "product_id": "7c0a8b78-b40a-57f5-8792-bf9c349a2d9f",
+    "category_id": "dec6dbf3-65f9-52ba-8bc9-4cf1fab5bc79",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "ca98b075-c799-5a9f-8d07-8cd9f0428d5c",
+    "relation_code": "BF-PC0578",
+    "product_id": "7c0a8b78-b40a-57f5-8792-bf9c349a2d9f",
+    "category_id": "8d7b6082-1cce-5d0d-9ed3-f55f2f494243",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "54ca6f66-53b3-5407-82cf-6fc4b7354551",
+    "relation_code": "BF-PC0579",
+    "product_id": "778d481c-9b24-5069-8961-333deac34ffd",
+    "category_id": "dec6dbf3-65f9-52ba-8bc9-4cf1fab5bc79",
+    "relation_role": "SECTION",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  },
+  {
+    "id": "e5de805c-f132-51ea-aa2c-95c4d51b01a8",
+    "relation_code": "BF-PC0580",
+    "product_id": "778d481c-9b24-5069-8961-333deac34ffd",
+    "category_id": "8d7b6082-1cce-5d0d-9ed3-f55f2f494243",
+    "relation_role": "PRIMARY_CATEGORY",
+    "show_in_listing": true,
+    "launch_active": true,
+    "notes": null
+  }
+]
