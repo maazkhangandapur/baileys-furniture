@@ -1,0 +1,27 @@
+Material,Material Aliases,Colour Value Key,Colour Label,Display Order,Active,Source Product ID,Source / Authority
+Crush Velvet,,black,Black,1,YES,BF-P021,data/import/v1/02_products.csv BF-P021 Raw Variants / Add-ons
+Crush Velvet,,mink,Mink,2,YES,BF-P021,data/import/v1/02_products.csv BF-P021 Raw Variants / Add-ons
+Crush Velvet,,silver,Silver,3,YES,BF-P021,data/import/v1/02_products.csv BF-P021 Raw Variants / Add-ons
+Crush Velvet,,steel,Steel,4,YES,BF-P021,data/import/v1/02_products.csv BF-P021 Raw Variants / Add-ons
+Crush Velvet,,pearl,Pearl,5,YES,BF-P021,data/import/v1/02_products.csv BF-P021 Raw Variants / Add-ons
+Plush Velvet,,blue,Blue,1,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,mustard,Mustard,2,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,sage_green,Sage Green,3,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,dark_grey,Dark Grey,4,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,black,Black,5,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,mink,Mink,6,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,pink,Pink,7,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,light_grey,Light Grey,8,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,forest_green,Forest Green,9,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Plush Velvet,,cream,Cream,10,YES,BF-P022,data/import/v1/02_products.csv BF-P022 Raw Variants / Add-ons
+Linen Fabric,Linen,black_grey,Black Grey,1,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Linen Fabric,Linen,light_grey,Light Grey,2,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Linen Fabric,Linen,brown,Brown,3,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Linen Fabric,Linen,blue,Blue,4,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Linen Fabric,Linen,beige,Beige,5,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Linen Fabric,Linen,cream,Cream,6,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Linen Fabric,Linen,sage,Sage,7,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Linen Fabric,Linen,green,Green,8,YES,BF-P023,data/import/v1/02_products.csv BF-P023 Raw Variants / Add-ons
+Suede,,brown,Brown,1,YES,BF-P024,data/import/v1/02_products.csv BF-P024 Raw Variants / Add-ons
+Suede,,mink,Mink,2,YES,BF-P024,data/import/v1/02_products.csv BF-P024 Raw Variants / Add-ons
+Suede,,grey,Grey,3,YES,BF-P024,data/import/v1/02_products.csv BF-P024 Raw Variants / Add-ons

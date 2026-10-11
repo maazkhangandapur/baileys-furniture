@@ -12,6 +12,14 @@ const businessRulesPath = path.join(
   projectRoot,
   "data/config/product-business-rules.csv",
 );
+const materialColourValuesPath = path.join(
+  projectRoot,
+  "data/config/material-colour-values.csv",
+);
+const optionCorrectionsPath = path.join(
+  projectRoot,
+  "data/config/catalogue-option-corrections.csv",
+);
 const foundationMigrationPath = path.join(
   projectRoot,
   "supabase/migrations/202610110001_catalogue_foundation.sql",
@@ -211,6 +219,24 @@ const expectedHeaders = {
     "COD Eligible",
     "COD Rule",
   ],
+  materialColourValues: [
+    "Material",
+    "Material Aliases",
+    "Colour Value Key",
+    "Colour Label",
+    "Display Order",
+    "Active",
+    "Source Product ID",
+    "Source / Authority",
+  ],
+  optionCorrections: [
+    "Option Group ID",
+    "Product ID",
+    "Action",
+    "Reason",
+    "Source / Authority",
+    "Active",
+  ],
 };
 
 const expectedSourceCounts = {
@@ -224,6 +250,11 @@ const expectedSourceCounts = {
   wardrobeAddons: 52,
   fixedComponents: 38,
   businessRules: 199,
+};
+
+const expectedPreparedCounts = {
+  ...expectedSourceCounts,
+  productOptions: 358,
 };
 
 const tableOutputNames = {
@@ -465,6 +496,33 @@ function makeOptionValues(option, labels) {
   }));
 }
 
+function makeMaterialColourOptionValues(option, materialColours) {
+  const keys = materialColours.map(
+    ({ materialLabel, colourKey }) => `${valueKey(materialLabel)}_${colourKey}`,
+  );
+  if (
+    keys.some((key) => !/^[a-z0-9]+(?:_[a-z0-9]+)*$/.test(key)) ||
+    duplicates(keys).length > 0
+  ) {
+    throw new Error(
+      `${option["Option Group ID"]}: material/colour mappings do not produce unique valid value keys`,
+    );
+  }
+
+  return materialColours.map((entry, index) => ({
+    id: deterministicUuid(
+      `product_option_values:${option["Option Group ID"]}:${keys[index]}`,
+    ),
+    option_group_id: deterministicUuid(
+      `product_options:${option["Option Group ID"]}`,
+    ),
+    value_key: keys[index],
+    label: entry.colourLabel,
+    display_order: index + 1,
+    is_active: entry.isActive,
+  }));
+}
+
 function validateUnique(rows, fields, validationId, description) {
   const values = rows.map((row) => fields.map((field) => row[field] ?? "<null>").join("\u001f"));
   const duplicateValues = duplicates(values);
@@ -529,12 +587,31 @@ function reportMarkdown(report) {
     "",
     "## Option-value normalization",
     "",
+    `- Original source option groups: ${report.optionNormalization.sourceGroupCount}`,
+    `- Prepared production option groups: ${report.optionNormalization.preparedGroupCount}`,
+    `- Original unresolved option groups: ${report.optionNormalization.originalUnresolvedCount}`,
     `- Normalized values: ${report.optionNormalization.normalizedValueCount}`,
     `- Fully normalized option groups: ${report.optionNormalization.normalizedGroupCount}`,
     `- Intentionally value-less \`NONE\` groups: ${report.optionNormalization.noneGroupCount}`,
-    `- Unresolved option groups: ${report.optionNormalization.unresolvedGroups.length}`,
+    `- Final unresolved option groups: ${report.optionNormalization.unresolvedGroups.length}`,
+    `- Ambiguous option groups: ${report.optionNormalization.ambiguousGroups.length}`,
+    `- Explicitly excluded source groups: ${report.optionNormalization.excludedGroups.length}`,
     "",
   ];
+
+  if (report.optionNormalization.excludedGroups.length > 0) {
+    lines.push(
+      "### Explicit exclusions",
+      "",
+      "| Product ID | Option group ID | Action | Reason | Authority |",
+      "| --- | --- | --- | --- | --- |",
+      ...report.optionNormalization.excludedGroups.map(
+        (group) =>
+          `| ${group.productId} | ${group.optionGroupId} | ${group.action} | ${group.reason.replaceAll("|", "\\|")} | ${group.authority.replaceAll("|", "\\|")} |`,
+      ),
+      "",
+    );
+  }
 
   if (report.optionNormalization.unresolvedGroups.length > 0) {
     lines.push(
@@ -607,6 +684,24 @@ async function main() {
   csvInputs.businessRules = businessRulesInput.rows;
   sourceFileHashes["data/config/product-business-rules.csv"] = sha256(
     businessRulesInput.content,
+  );
+
+  const materialColourValuesInput = await readCsv(
+    materialColourValuesPath,
+    expectedHeaders.materialColourValues,
+  );
+  csvInputs.materialColourValues = materialColourValuesInput.rows;
+  sourceFileHashes["data/config/material-colour-values.csv"] = sha256(
+    materialColourValuesInput.content,
+  );
+
+  const optionCorrectionsInput = await readCsv(
+    optionCorrectionsPath,
+    expectedHeaders.optionCorrections,
+  );
+  csvInputs.optionCorrections = optionCorrectionsInput.rows;
+  sourceFileHashes["data/config/catalogue-option-corrections.csv"] = sha256(
+    optionCorrectionsInput.content,
   );
 
   const [
@@ -729,7 +824,187 @@ async function main() {
     "Product ID",
     "product-business-rules.csv",
   );
-  indexUnique(csvInputs.productOptions, "Option Group ID", sourceFiles.productOptions);
+  const productOptionsByCode = indexUnique(
+    csvInputs.productOptions,
+    "Option Group ID",
+    sourceFiles.productOptions,
+  );
+  indexUnique(
+    csvInputs.optionCorrections,
+    "Option Group ID",
+    "catalogue-option-corrections.csv",
+  );
+
+  addValidation(
+    "material-colour-config-count",
+    "authoritative material/colour config row count",
+    26,
+    csvInputs.materialColourValues.length,
+    csvInputs.materialColourValues.length === 26,
+  );
+  addValidation(
+    "option-correction-config-count",
+    "explicit option correction row count",
+    3,
+    csvInputs.optionCorrections.length,
+    csvInputs.optionCorrections.length === 3,
+  );
+
+  const correctionProblems = [];
+  const activeOptionCorrections = [];
+  for (const correction of csvInputs.optionCorrections) {
+    const option = productOptionsByCode.get(correction["Option Group ID"]);
+    let active;
+    try {
+      active = parseBoolean(
+        correction.Active,
+        "Active",
+        correction["Option Group ID"],
+      );
+    } catch (error) {
+      correctionProblems.push(error.message);
+      continue;
+    }
+    if (
+      !option ||
+      option["Product ID"] !== correction["Product ID"] ||
+      option["Group Name"] !== "Matching Bedroom Furniture"
+    ) {
+      correctionProblems.push(
+        `${correction["Option Group ID"]}: source option identity mismatch`,
+      );
+    }
+    if (correction.Action !== "EXCLUDE_FROM_PRODUCTION_IMPORT") {
+      correctionProblems.push(
+        `${correction["Option Group ID"]}: unsupported action ${correction.Action}`,
+      );
+    }
+    if (!correction.Reason || !correction["Source / Authority"]) {
+      correctionProblems.push(
+        `${correction["Option Group ID"]}: correction audit fields must be populated`,
+      );
+    }
+    if (active) activeOptionCorrections.push(correction);
+  }
+  const expectedExcludedOptionGroupIds = [
+    "BF-OG0275",
+    "BF-OG0277",
+    "BF-OG0279",
+  ];
+  const actualExcludedOptionGroupIds = activeOptionCorrections
+    .map((row) => row["Option Group ID"])
+    .sort();
+  if (!arraysEqual(actualExcludedOptionGroupIds, expectedExcludedOptionGroupIds)) {
+    correctionProblems.push(
+      `active exclusions are ${actualExcludedOptionGroupIds.join(", ")}`,
+    );
+  }
+  addValidation(
+    "option-correction-contract",
+    "Alina inferred add-on exclusions match the supplied authoritative correction set",
+    0,
+    correctionProblems.length,
+    correctionProblems.length === 0,
+    correctionProblems,
+  );
+  const excludedOptionGroupIds = new Set(actualExcludedOptionGroupIds);
+  const productionProductOptionRows = csvInputs.productOptions.filter(
+    (row) => !excludedOptionGroupIds.has(row["Option Group ID"]),
+  );
+
+  const materialColourConfigProblems = [];
+  const materialColourPalettes = new Map();
+  const paletteGroups = groupBy(csvInputs.materialColourValues, "Material");
+  for (const [material, paletteRows] of paletteGroups) {
+    const orderedRows = [...paletteRows].sort(
+      (left, right) =>
+        parseInteger(left["Display Order"], "Display Order", material) -
+        parseInteger(right["Display Order"], "Display Order", material),
+    );
+    const sourceProductIds = uniqueValues(
+      orderedRows.map((row) => row["Source Product ID"]),
+    );
+    const aliases = uniqueValues(
+      orderedRows.map((row) => row["Material Aliases"]),
+    );
+    const sourceAuthorities = uniqueValues(
+      orderedRows.map((row) => row["Source / Authority"]),
+    );
+    if (
+      sourceProductIds.length !== 1 ||
+      aliases.length !== 1 ||
+      sourceAuthorities.length !== 1
+    ) {
+      materialColourConfigProblems.push(
+        `${material}: palette audit metadata is inconsistent`,
+      );
+      continue;
+    }
+
+    const sourceProduct = productsByCode.get(sourceProductIds[0]);
+    const authoritativeLabels = sourceProduct
+      ? extractDelimitedList(sourceProduct["Raw Variants / Add-ons"], "Colours")
+      : null;
+    const configuredLabels = orderedRows.map((row) => row["Colour Label"]);
+    const configuredKeys = orderedRows.map((row) => row["Colour Value Key"]);
+    const configuredOrders = orderedRows.map((row) =>
+      parseInteger(row["Display Order"], "Display Order", material),
+    );
+    if (!sourceProduct || !arraysEqual(configuredLabels, authoritativeLabels ?? [])) {
+      materialColourConfigProblems.push(
+        `${material}: configured labels do not match ${sourceProductIds[0]} authoritative Colours`,
+      );
+    }
+    if (
+      configuredKeys.some(
+        (key) => !/^[a-z0-9]+(?:_[a-z0-9]+)*$/.test(key),
+      ) ||
+      duplicates(configuredKeys).length > 0 ||
+      configuredKeys.some((key, index) => key !== valueKey(configuredLabels[index]))
+    ) {
+      materialColourConfigProblems.push(
+        `${material}: colour keys must be unique normalized label keys`,
+      );
+    }
+    if (
+      configuredOrders.some((order, index) => order !== index + 1) ||
+      duplicates(configuredOrders).length > 0
+    ) {
+      materialColourConfigProblems.push(
+        `${material}: display orders must be consecutive from 1`,
+      );
+    }
+
+    const normalizedPalette = orderedRows.map((row) => ({
+      colourKey: row["Colour Value Key"],
+      colourLabel: row["Colour Label"],
+      isActive: parseBoolean(row.Active, "Active", `${material}:${row["Colour Value Key"]}`),
+    }));
+    const materialNames = [
+      material,
+      ...aliases[0]
+        .split("|")
+        .map((alias) => alias.trim())
+        .filter(Boolean),
+    ];
+    for (const materialName of materialNames) {
+      if (materialColourPalettes.has(materialName)) {
+        materialColourConfigProblems.push(
+          `${materialName}: material or alias is defined more than once`,
+        );
+      } else {
+        materialColourPalettes.set(materialName, normalizedPalette);
+      }
+    }
+  }
+  addValidation(
+    "material-colour-config-contract",
+    "material/colour config matches authoritative Baileys product colour lists",
+    0,
+    materialColourConfigProblems.length,
+    materialColourConfigProblems.length === 0,
+    materialColourConfigProblems,
+  );
 
   addValidation(
     "unique-product-ids",
@@ -1062,7 +1337,7 @@ async function main() {
   );
 
   const preparedProductOptions = sortByCode(
-    csvInputs.productOptions,
+    productionProductOptionRows,
     "Option Group ID",
   ).map((row) => {
     const product = productsByCode.get(row["Product ID"]);
@@ -1188,6 +1463,42 @@ async function main() {
     priceConsistencyProblems.length,
     priceConsistencyProblems.length === 0,
     priceConsistencyProblems.slice(0, 20),
+  );
+
+  const bfP041 = productsByCode.get("BF-P041");
+  const bfP041RawSizes = bfP041
+    ? extractDelimitedList(bfP041["Raw Variants / Add-ons"], "Sizes")
+    : null;
+  const bfP041PriceRows = normalizedPricesByProduct.get("BF-P041") ?? [];
+  const bfP041NormalizedSizes = bfP041PriceRows
+    .filter((row) => sizePriceKeys.has(row["Price Key"]))
+    .map((row) => row["Price Label"]);
+  const bfP041KingPrice = bfP041PriceRows.find(
+    (row) => row["Price Key"] === "king_size",
+  );
+  const bfP041PricingPrecedenceValid =
+    arraysEqual(bfP041RawSizes ?? [], ["Single", "Small Double", "Double"]) &&
+    arraysEqual(bfP041NormalizedSizes, [
+      "Single",
+      "Small Double",
+      "Double",
+      "King Size",
+    ]) &&
+    bfP041?.["King Size (£)"] === "230" &&
+    bfP041KingPrice?.["Price Label"] === "King Size" &&
+    bfP041KingPrice?.["Price GBP"] === "230";
+  addValidation(
+    "bf-p041-size-source-precedence",
+    "BF-P041 King Size is authorized by matching wide and normalized structured pricing",
+    true,
+    bfP041PricingPrecedenceValid,
+    bfP041PricingPrecedenceValid,
+    {
+      rawSizes: bfP041RawSizes,
+      normalizedSizes: bfP041NormalizedSizes,
+      wideKingPriceGbp: bfP041?.["King Size (£)"],
+      normalizedKingPriceGbp: bfP041KingPrice?.["Price GBP"],
+    },
   );
 
   const preparedBedAddons = sortByCode(csvInputs.bedAddons, "Add-on Price ID").map(
@@ -1338,15 +1649,94 @@ async function main() {
     incompleteHeadboardCombinations.length === 0,
     incompleteHeadboardCombinations,
   );
+  const expectedHeadboardCombinations = [
+    "Plain|Wooden Strut",
+    "Plain|Free Standing",
+    "Hampchier|Wooden Strut",
+    "Hampchier|Free Standing",
+    "Slington|Wooden Strut",
+    "Slington|Free Standing",
+    "Lopez|Wooden Strut",
+    "Lopez|Free Standing",
+    "Magestic|Wooden Strut",
+    "Magestic|Free Standing",
+    "Savoy|Wooden Strut",
+    "Savoy|Free Standing",
+    "Westminster|Wooden Strut",
+    "Westminster|Free Standing",
+    "Zara|Wooden Strut",
+    "Zara|Free Standing",
+    "Lopez Wing|Free Standing",
+  ].sort();
+  const actualHeadboardCombinations = uniqueValues(
+    sharedHeadboardRows.map(
+      (row) => `${row["Option Name"]}|${row["Option Detail"]}`,
+    ),
+  ).sort();
+  const lopezWingRows = sharedHeadboardRows.filter(
+    (row) => row["Option Name"] === "Lopez Wing",
+  );
+  const headboardCombinationSetValid =
+    sharedHeadboardRows.length === 68 &&
+    arraysEqual(actualHeadboardCombinations, expectedHeadboardCombinations) &&
+    lopezWingRows.length === 4 &&
+    lopezWingRows.every((row) => row["Option Detail"] === "Free Standing") &&
+    arraysEqual(
+      lopezWingRows.map((row) => row.Size).sort(),
+      ["Double", "King Size", "Single", "Small Double"],
+    );
+  addValidation(
+    "headboard-authoritative-combination-set",
+    "all 17 headboard combinations match structured pricing and Lopez Wing is Free Standing only",
+    true,
+    headboardCombinationSetValid,
+    headboardCombinationSetValid,
+    {
+      pricedRows: sharedHeadboardRows.length,
+      combinations: actualHeadboardCombinations,
+      lopezWingRows: lopezWingRows.map((row) => ({
+        type: row["Option Detail"],
+        size: row.Size,
+      })),
+    },
+  );
 
   const preparedProductOptionValues = [];
   const unresolvedGroups = [];
+  const ambiguousGroups = [];
   const normalizationConflicts = [];
   const normalizedGroupSources = [];
   let normalizedGroupCount = 0;
   let noneGroupCount = 0;
 
-  for (const option of sortByCode(csvInputs.productOptions, "Option Group ID")) {
+  const materialLinkedSourceGroups = csvInputs.productOptions.filter(
+    (row) => row["Group Name"] === "Material-linked Colour",
+  );
+  const originalUnresolvedOptionGroupIds = [
+    ...materialLinkedSourceGroups.map((row) => row["Option Group ID"]),
+    ...actualExcludedOptionGroupIds,
+  ].sort();
+  addValidation(
+    "original-unresolved-option-groups",
+    "original unresolved option group count before authoritative corrections",
+    26,
+    originalUnresolvedOptionGroupIds.length,
+    materialLinkedSourceGroups.length === 23 &&
+      originalUnresolvedOptionGroupIds.length === 26,
+  );
+  const sourceOptionsByProduct = groupBy(
+    productionProductOptionRows,
+    "Product ID",
+  );
+  const materialAdjustmentsByProduct = groupBy(
+    csvInputs.materialAdjustments,
+    "Product ID",
+  );
+
+  for (const option of sortByCode(
+    productionProductOptionRows,
+    "Option Group ID",
+  )) {
     const groupName = option["Group Name"];
     const source = option["Raw Configuration Source"];
     let labels = null;
@@ -1392,13 +1782,87 @@ async function main() {
         normalizationSource = "04_product_options.csv:Raw Configuration Source";
         break;
       case "Material-linked Colour":
-        unresolvedGroups.push({
-          productId: option["Product ID"],
-          optionGroupId: option["Option Group ID"],
-          groupName,
-          reason:
-            "The source says only ‘Material-linked colours’; no authoritative colour values are supplied.",
-        });
+        {
+          const materialOption = (
+            sourceOptionsByProduct.get(option["Product ID"]) ?? []
+          ).find((row) => row["Group Name"] === "Material");
+          const materialLabels = materialOption
+            ? extractDelimitedList(
+                materialOption["Raw Configuration Source"],
+                "Material",
+              )
+            : null;
+          const materialColours = [];
+          if (materialLabels) {
+            const adjustmentMaterials = uniqueValues(
+              (materialAdjustmentsByProduct.get(option["Product ID"]) ?? []).map(
+                (row) => row.Material,
+              ),
+            );
+            if (
+              !arraysEqual(
+                [...materialLabels].sort(),
+                [...adjustmentMaterials].sort(),
+              )
+            ) {
+              ambiguousGroups.push({
+                productId: option["Product ID"],
+                optionGroupId: option["Option Group ID"],
+                groupName,
+                reason:
+                  "Material option values do not match structured material-adjustment materials.",
+                optionMaterials: materialLabels,
+                adjustmentMaterials,
+              });
+              continue;
+            }
+            for (const materialLabel of materialLabels) {
+              const palette = materialColourPalettes.get(materialLabel);
+              if (!palette) {
+                unresolvedGroups.push({
+                  productId: option["Product ID"],
+                  optionGroupId: option["Option Group ID"],
+                  groupName,
+                  reason: `No authoritative colour palette is configured for material ${materialLabel}.`,
+                });
+                break;
+              }
+              materialColours.push(
+                ...palette.map((colour) => ({
+                  materialLabel,
+                  ...colour,
+                })),
+              );
+            }
+          } else {
+            unresolvedGroups.push({
+              productId: option["Product ID"],
+              optionGroupId: option["Option Group ID"],
+              groupName,
+              reason: "No authoritative Material option group is available for this product.",
+            });
+          }
+          if (
+            unresolvedGroups.some(
+              (group) => group.optionGroupId === option["Option Group ID"],
+            )
+          ) {
+            continue;
+          }
+          preparedProductOptionValues.push(
+            ...makeMaterialColourOptionValues(option, materialColours),
+          );
+          normalizedGroupSources.push({
+            productId: option["Product ID"],
+            optionGroupId: option["Option Group ID"],
+            groupName,
+            source:
+              "data/config/material-colour-values.csv joined to the product Material option",
+            materials: materialLabels,
+            valueCount: materialColours.length,
+          });
+          normalizedGroupCount += 1;
+        }
         continue;
       case "Headboard":
         labels = sharedHeadboardLabels;
@@ -1482,14 +1946,55 @@ async function main() {
   }
 
   const optionValuesForOutput = preparedProductOptionValues;
+  const normalizedMaterialLinkedGroups = normalizedGroupSources.filter(
+    (group) => group.groupName === "Material-linked Colour",
+  );
+  addValidation(
+    "material-linked-colour-groups",
+    "all material-linked colour groups use authoritative normalized palettes",
+    23,
+    normalizedMaterialLinkedGroups.length,
+    normalizedMaterialLinkedGroups.length === 23,
+    normalizedMaterialLinkedGroups,
+  );
 
   addValidation(
     "option-group-accounting",
-    "every option group is normalized, intentionally NONE, or explicitly unresolved",
+    "every production option group is normalized, intentionally NONE, unresolved, or ambiguous",
+    productionProductOptionRows.length,
+    normalizedGroupCount +
+      noneGroupCount +
+      unresolvedGroups.length +
+      ambiguousGroups.length,
+    normalizedGroupCount +
+      noneGroupCount +
+      unresolvedGroups.length +
+      ambiguousGroups.length ===
+      productionProductOptionRows.length,
+  );
+  addValidation(
+    "option-correction-accounting",
+    "source option groups equal prepared, excluded, and unresolved groups",
     csvInputs.productOptions.length,
-    normalizedGroupCount + noneGroupCount + unresolvedGroups.length,
-    normalizedGroupCount + noneGroupCount + unresolvedGroups.length ===
+    productionProductOptionRows.length + activeOptionCorrections.length,
+    productionProductOptionRows.length + activeOptionCorrections.length ===
       csvInputs.productOptions.length,
+  );
+  addValidation(
+    "unresolved-option-groups",
+    "unresolved production option groups",
+    0,
+    unresolvedGroups.length,
+    unresolvedGroups.length === 0,
+    unresolvedGroups,
+  );
+  addValidation(
+    "ambiguous-option-groups",
+    "ambiguous production option groups",
+    0,
+    ambiguousGroups.length,
+    ambiguousGroups.length === 0,
+    ambiguousGroups,
   );
   validateUnique(
     optionValuesForOutput,
@@ -1739,15 +2244,16 @@ async function main() {
     schemaConstraintProblems,
   );
 
-  for (const [key, expectedCount] of Object.entries(expectedSourceCounts)) {
+  for (const key of Object.keys(expectedSourceCounts)) {
     if (key === "businessRules") continue;
     const preparedKey = key === "materialAdjustments" ? "materialPriceAdjustments" : key;
+    const expectedPreparedCount = expectedPreparedCounts[key];
     addValidation(
       `prepared-count-${preparedKey}`,
-      `${preparedKey} prepared row count matches source`,
-      expectedCount,
+      `${preparedKey} prepared row count matches the corrected production contract`,
+      expectedPreparedCount,
       prepared[preparedKey].length,
-      prepared[preparedKey].length === expectedCount,
+      prepared[preparedKey].length === expectedPreparedCount,
     );
   }
 
@@ -1852,12 +2358,7 @@ async function main() {
     allPreparedRows.length === new Set(allPreparedRows.map((row) => row.id)).size,
   );
 
-  const sourceInconsistencies = [
-    ...normalizationConflicts,
-    "Twenty-three Material-linked Colour option groups provide no colour values; they remain unresolved and receive no product_option_values rows.",
-    "Three Alina Matching Bedroom Furniture groups (BF-OG0275, BF-OG0277, BF-OG0279) have no structured wardrobe add-on rows and their raw configuration contains only colours; they remain unresolved.",
-    "The raw headboard configuration lists two types and nine designs without an explicit compatibility matrix. The authoritative bed-add-on rows provide 17 priced combinations: Lopez Wing exists only as Free Standing. Normalization follows those structured combinations and does not fabricate Wooden Strut + Lopez Wing.",
-  ];
+  const sourceInconsistencies = [...normalizationConflicts];
   warnings.push(...sourceInconsistencies);
 
   const invalidDisplayOrderOptions = preparedProductOptions
@@ -1903,15 +2404,30 @@ async function main() {
     },
     sourceFileHashes,
     sourceRowCounts: Object.fromEntries(
-      Object.entries(expectedSourceCounts).map(([key]) => [key, csvInputs[key].length]),
+      [
+        ...Object.keys(expectedSourceCounts),
+        "materialColourValues",
+        "optionCorrections",
+      ].map((key) => [key, csvInputs[key].length]),
     ),
     preparedRowCounts,
     optionNormalization: {
+      sourceGroupCount: csvInputs.productOptions.length,
+      preparedGroupCount: preparedProductOptions.length,
+      originalUnresolvedCount: originalUnresolvedOptionGroupIds.length,
       normalizedValueCount: optionValuesForOutput.length,
       normalizedGroupCount,
       noneGroupCount,
       normalizedGroupSources,
       unresolvedGroups,
+      ambiguousGroups,
+      excludedGroups: activeOptionCorrections.map((correction) => ({
+        optionGroupId: correction["Option Group ID"],
+        productId: correction["Product ID"],
+        action: correction.Action,
+        reason: correction.Reason,
+        authority: correction["Source / Authority"],
+      })),
     },
     validations,
     validationSummary: {
@@ -1953,9 +2469,11 @@ async function main() {
     [
       `Catalogue dry run: ${report.result}`,
       `Candidate rows validated: ${Object.values(preparedRowCounts).reduce((sum, count) => sum + count, 0)} across 10 tables.`,
+      `Product option groups: ${csvInputs.productOptions.length} source, ${preparedProductOptions.length} prepared, ${activeOptionCorrections.length} explicitly excluded.`,
       `Normalized product option values: ${optionValuesForOutput.length}.`,
       `Validations: ${report.validationSummary.passed} passed, ${report.validationSummary.failed} failed.`,
       `Unresolved option groups: ${unresolvedGroups.length} (reported, not guessed).`,
+      `Ambiguous option groups: ${ambiguousGroups.length}.`,
       `Artifacts: ${path.relative(projectRoot, outputDirectory)}`,
       "No Supabase connection or database write was performed.",
       "",

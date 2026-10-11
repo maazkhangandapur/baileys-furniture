@@ -34,6 +34,23 @@ rules source derived from the reviewed catalogue and owner-supplied rules. It
 contains exactly one availability and COD classification for every one of the
 199 product codes. It does not modify or replace the import package.
 
+Two further reviewed configuration sources are applied during local import
+preparation without changing any file in `data/import/v1`:
+
+- `data/config/material-colour-values.csv` records 26 authoritative colour
+  values across Crush Velvet, Plush Velvet, Linen Fabric (also used by the
+  source alias `Linen`), and Suede. Each palette cites BF-P021, BF-P022,
+  BF-P023, or BF-P024 in `02_products.csv`, whose explicit colour list is the
+  authority.
+- `data/config/catalogue-option-corrections.csv` records three active,
+  auditable exclusions. BF-OG0275, BF-OG0277, and BF-OG0279 incorrectly model
+  Alina products as having a `Matching Bedroom Furniture` add-on. The
+  authoritative Alina model has six separate products and five colour variants,
+  not that inferred add-on.
+
+The immutable source therefore remains at 361 option groups, while the
+corrected production preparation contains 358 `product_options` rows.
+
 ## Shared design rules
 
 - Every table has an internal UUID primary key. Import codes such as `BF-P001`
@@ -131,6 +148,8 @@ Stores the product option-group rows from `04_product_options.csv`.
 
 `raw_configuration_source` is retained for source traceability and later import
 normalization. It is not intended to be parsed by the production storefront.
+The three excluded Alina rows remain in `04_product_options.csv` for audit
+history but are absent from the prepared `product_options` artifact.
 
 ### `product_option_values`
 
@@ -146,9 +165,18 @@ The migration intentionally creates no rows.
   catalogue structure.
 - An active-value partial index supports ordered storefront reads.
 
-The later importer may create values only when they can be derived
+The local preparation pipeline creates values only when they can be derived
 deterministically from the option configuration and authoritative price/add-on
-files. It must not infer values from ambiguous prose.
+files. It does not infer values from ambiguous prose.
+
+For each `Material-linked Colour` group, preparation joins the product's
+authoritative `Material` option to `material-colour-values.csv`. The output uses
+the selected Material option's normalized key as a prefix—for example,
+`plush_velvet_black`—and retains `Black` as the customer-facing label. This
+keeps same-named colours distinct across materials and lets the storefront map
+a selected material to only its valid colours without parsing
+`raw_configuration_source`. Palette order and active state come directly from
+the reviewed config. All 23 affected option groups are resolved this way.
 
 ### `product_prices`
 
@@ -242,6 +270,13 @@ normalized price rows.
 tables store their own pence values because they describe increments or linked
 choices rather than canonical base prices.
 
+BF-P041 is a documented source-precedence case. Its raw option prose lists
+Single, Small Double, and Double, but both the structured King Size column in
+`02_products.csv` and the normalized `BF-PR0164` row in
+`05_product_prices.csv` independently specify King Size at GBP 230. Because the
+two structured price sources agree, the prepared Size values include King Size;
+the prose omission remains reported as a source warning.
+
 ## Options and add-ons
 
 `product_options` defines what a canonical product can vary or add.
@@ -256,6 +291,12 @@ an import trace only. Price and rule tables supply applicable amounts:
 
 None of these tables has an SEO slug or canonical URL. The selected combination
 must remain UI state on the parent product page.
+
+The authoritative `Divan Headboard` pricing rows contain exactly 17 distinct
+design/type combinations and four size prices for each combination (68 rows).
+Every design except Lopez Wing has Wooden Strut and Free Standing prices. Lopez
+Wing has Free Standing prices only; preparation does not create a Wooden Strut
+combination.
 
 ## Availability and COD
 
@@ -311,6 +352,77 @@ or shared application code.
 
 The import should run transactionally and fail on unresolved nonblank business
 codes rather than silently creating or guessing related rows.
+
+## Initial production import
+
+The deterministic generator is
+`scripts/catalogue-import/generate-initial-sql.mjs`. It reads only the reviewed
+JSON artifacts in `data/generated/catalogue-import-v1` and their validation
+report. Run `npm run catalogue:generate-sql` to create:
+
+- `supabase/imports/202610110001_initial_catalogue_import.sql`
+- `supabase/imports/202610110001_verify_initial_catalogue.sql`
+
+Run `npm run catalogue:validate-sql` to prove that both checked-in SQL files are
+byte-for-byte equal to fresh deterministic output, that each expected prepared
+row is represented exactly once, and that the artifact counts, stable keys,
+foreign references, monetary values, and reviewed special cases still satisfy
+the production contract. The generator reads no environment variables and has
+no network or database client.
+
+### Import order and expected rows
+
+The production insert order follows the applied foreign keys:
+
+1. `categories` — 56
+2. `products` — 199
+3. `product_options` — 358
+4. `product_option_values` — 1,804
+5. `product_prices` — 401
+6. `bed_addons` — 183
+7. `material_price_adjustments` — 284
+8. `wardrobe_addons` — 52
+9. `fixed_components` — 38
+10. `product_categories` — 580
+
+The import opens one transaction, loads the prepared rows into transaction-local
+temporary tables, performs a target-state preflight, inserts into the production
+tables, runs database-side assertions, and commits only if every check passes.
+The temporary tables are dropped automatically at commit or rollback.
+
+### Safe reruns
+
+This file is an initial import, not a future catalogue synchronizer. Its
+preflight accepts exactly two target states:
+
+- every catalogue table is empty, for the first import; or
+- all ten tables have the expected counts and every prepared UUID still maps to
+  the same stable business identity, for a safe rerun.
+
+Production inserts use `ON CONFLICT (id) DO NOTHING`. They never update an
+existing row, so a rerun does not silently reset owner-controlled fields or
+manual edits. A partially populated catalogue, added/removed rows, or a stable
+identity mismatch raises an exception. Initial-state assertions also require
+all 199 products to remain available and the original public/FUTURE state; if a
+later owner change makes those initial assertions false, the rerun fails and
+rolls back instead of overwriting the change.
+
+### Verification and recovery
+
+After a successful import, run
+`supabase/imports/202610110001_verify_initial_catalogue.sql`. It starts a
+read-only transaction and returns separate result sets for table counts,
+products by major category, COD and availability, category launch state,
+option-group/value totals, orphan checks, the three Alina exclusions, BF-P041
+King Size, and the Lopez Wing headboard rule. Every `passed` value should be
+true, and every orphan or invalid-combination count should be zero.
+
+If any insert, constraint, preflight, or post-import assertion fails, PostgreSQL
+aborts the transaction and `COMMIT` cannot leave a partial catalogue. Record the
+first error, issue `ROLLBACK` if the SQL client leaves the failed transaction
+open, correct the prepared artifact or target-state mismatch, regenerate and
+validate the SQL locally, then rerun the complete initial import. Do not delete
+or truncate catalogue tables as a recovery shortcut.
 
 ## Source observations and deferred mappings
 

@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "catalogue:dry-run": "node scripts/catalogue-import/dry-run.mjs"
+    "catalogue:dry-run": "node scripts/catalogue-import/dry-run.mjs",
+    "catalogue:generate-sql": "node scripts/catalogue-import/generate-initial-sql.mjs",
+    "catalogue:validate-sql": "node scripts/catalogue-import/generate-initial-sql.mjs --check"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

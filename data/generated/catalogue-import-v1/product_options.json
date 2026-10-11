@@ -3288,18 +3288,6 @@
     "implementation_rule": "Variant/add-on selections stay on one canonical PDP and must not create indexable combination URLs."
   },
   {
-    "id": "64d7828b-38b8-5966-a7d6-f5577f08f1ca",
-    "option_group_code": "BF-OG0275",
-    "product_id": "78b5fb50-6913-599c-a662-5e3c3a504662",
-    "product_model": "Variants + Add-ons",
-    "option_kind": "ADDON",
-    "group_name": "Matching Bedroom Furniture",
-    "display_order": 2,
-    "creates_separate_url": false,
-    "raw_configuration_source": "Colours: Black | Grey | White | Black & Oak | White & Oak",
-    "implementation_rule": "Variant/add-on selections stay on one canonical PDP and must not create indexable combination URLs."
-  },
-  {
     "id": "b44a9844-131b-5d76-9992-86c80bdc2ee0",
     "option_group_code": "BF-OG0276",
     "product_id": "a47734ce-3033-5510-bac7-448dc0ff824c",
@@ -3312,18 +3300,6 @@
     "implementation_rule": "Variant/add-on selections stay on one canonical PDP and must not create indexable combination URLs."
   },
   {
-    "id": "cac737fb-3051-5ae8-ada2-6778a3084301",
-    "option_group_code": "BF-OG0277",
-    "product_id": "a47734ce-3033-5510-bac7-448dc0ff824c",
-    "product_model": "Variants + Add-ons",
-    "option_kind": "ADDON",
-    "group_name": "Matching Bedroom Furniture",
-    "display_order": 2,
-    "creates_separate_url": false,
-    "raw_configuration_source": "Colours: Black | Grey | White | Black & Oak | White & Oak",
-    "implementation_rule": "Variant/add-on selections stay on one canonical PDP and must not create indexable combination URLs."
-  },
-  {
     "id": "d2b0baa7-939e-57da-a7f5-8b1727927c2f",
     "option_group_code": "BF-OG0278",
     "product_id": "1751b9e3-3d31-5f35-8e99-54949016bedd",
@@ -3331,18 +3307,6 @@
     "option_kind": "VARIANT",
     "group_name": "Colour",
     "display_order": 1,
-    "creates_separate_url": false,
-    "raw_configuration_source": "Colours: Black | Grey | White | Black & Oak | White & Oak",
-    "implementation_rule": "Variant/add-on selections stay on one canonical PDP and must not create indexable combination URLs."
-  },
-  {
-    "id": "d34821a7-a8b0-5d29-9c5b-688364b70e9d",
-    "option_group_code": "BF-OG0279",
-    "product_id": "1751b9e3-3d31-5f35-8e99-54949016bedd",
-    "product_model": "Variants + Add-ons",
-    "option_kind": "ADDON",
-    "group_name": "Matching Bedroom Furniture",
-    "display_order": 2,
     "creates_separate_url": false,
     "raw_configuration_source": "Colours: Black | Grey | White | Black & Oak | White & Oak",
     "implementation_rule": "Variant/add-on selections stay on one canonical PDP and must not create indexable combination URLs."

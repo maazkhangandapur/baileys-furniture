@@ -21,10 +21,12 @@
     "data/import/v1/08_wardrobe_addons.csv": "670f0612b639c59f838a8e2e479b56442b1e436d2b46253b1d58ff44ef0f0256",
     "data/import/v1/09_fixed_components.csv": "dd29dbb359784c7e6b7903e723dde152512bb910c19654c7eeb4d726fd333c07",
     "data/config/product-business-rules.csv": "db629558e87d8986283e0e46b3d3d6ef295cd292a6b50ebe73088bf901974c74",
+    "data/config/material-colour-values.csv": "d9adfdc59abc0ee0155b0d0f851bbb469bb13040f52ed7bad2973ca70c07ffaa",
+    "data/config/catalogue-option-corrections.csv": "b4c1aed25bbce8720b3e53338904c529982cf0eb5663c30dffd4055c1c123038",
     "data/import/v1/README.txt": "f75a065e4b7b053ac44810e0fddc1559e06c9fa6fbad5b04494f0ccab77f7a74",
     "supabase/migrations/202610110001_catalogue_foundation.sql": "ed75ba8826d5caf4cf5a3f01cb3b0185beed6656a6897f69c5372303bc296f84",
     "supabase/migrations/202610110002_allow_none_option_display_order_zero.sql": "e296231e71f1cfffc1a6e4fde7f2ed2124b26b62e43913f5628f7076eb88d4ac",
-    "docs/catalogue-database-schema.md": "2bb33dea92af591c357bf583c3d631e7a15850c12e00b437fe390fc7fe19c423"
+    "docs/catalogue-database-schema.md": "c30623f3839862a45f427e2e660d78ac3e3cf44e5e6bca9a9f456a6128ee9dc0"
   },
   "sourceRowCounts": {
     "categories": 56,
@@ -36,14 +38,16 @@
     "materialAdjustments": 284,
     "wardrobeAddons": 52,
     "fixedComponents": 38,
-    "businessRules": 199
+    "businessRules": 199,
+    "materialColourValues": 26,
+    "optionCorrections": 3
   },
   "preparedRowCounts": {
     "categories": 56,
     "products": 199,
     "product_categories": 580,
-    "product_options": 361,
-    "product_option_values": 1269,
+    "product_options": 358,
+    "product_option_values": 1804,
     "product_prices": 401,
     "bed_addons": 183,
     "material_price_adjustments": 284,
@@ -51,8 +55,11 @@
     "fixed_components": 38
   },
   "optionNormalization": {
-    "normalizedValueCount": 1269,
-    "normalizedGroupCount": 274,
+    "sourceGroupCount": 361,
+    "preparedGroupCount": 358,
+    "originalUnresolvedCount": 26,
+    "normalizedValueCount": 1804,
+    "normalizedGroupCount": 297,
     "noneGroupCount": 61,
     "normalizedGroupSources": [
       {
@@ -477,6 +484,18 @@
       },
       {
         "productId": "BF-P028",
+        "optionGroupId": "BF-OG0061",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P028",
         "optionGroupId": "BF-OG0062",
         "groupName": "Headboard",
         "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
@@ -502,6 +521,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P029",
+        "optionGroupId": "BF-OG0066",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P029",
@@ -533,6 +564,18 @@
       },
       {
         "productId": "BF-P030",
+        "optionGroupId": "BF-OG0071",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P030",
         "optionGroupId": "BF-OG0072",
         "groupName": "Headboard",
         "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
@@ -558,6 +601,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P031",
+        "optionGroupId": "BF-OG0076",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P031",
@@ -589,6 +644,18 @@
       },
       {
         "productId": "BF-P032",
+        "optionGroupId": "BF-OG0081",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P032",
         "optionGroupId": "BF-OG0082",
         "groupName": "Headboard",
         "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
@@ -614,6 +681,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P033",
+        "optionGroupId": "BF-OG0086",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P033",
@@ -645,6 +724,18 @@
       },
       {
         "productId": "BF-P034",
+        "optionGroupId": "BF-OG0091",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P034",
         "optionGroupId": "BF-OG0092",
         "groupName": "Headboard",
         "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
@@ -673,6 +764,19 @@
       },
       {
         "productId": "BF-P035",
+        "optionGroupId": "BF-OG0096",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen",
+          "Suede"
+        ],
+        "valueCount": 26
+      },
+      {
+        "productId": "BF-P035",
         "optionGroupId": "BF-OG0097",
         "groupName": "Headboard",
         "source": "06_bed_addons.csv:Divan Headboard design/type combinations",
@@ -698,6 +802,19 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 4
+      },
+      {
+        "productId": "BF-P036",
+        "optionGroupId": "BF-OG0101",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen",
+          "Suede"
+        ],
+        "valueCount": 26
       },
       {
         "productId": "BF-P036",
@@ -1030,6 +1147,18 @@
       },
       {
         "productId": "BF-P058",
+        "optionGroupId": "BF-OG0149",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P058",
         "optionGroupId": "BF-OG0150",
         "groupName": "Storage",
         "source": "04_product_options.csv:Raw Configuration Source",
@@ -1055,6 +1184,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P059",
+        "optionGroupId": "BF-OG0154",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P059",
@@ -1086,6 +1227,18 @@
       },
       {
         "productId": "BF-P060",
+        "optionGroupId": "BF-OG0159",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P060",
         "optionGroupId": "BF-OG0160",
         "groupName": "Storage",
         "source": "04_product_options.csv:Raw Configuration Source",
@@ -1111,6 +1264,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P061",
+        "optionGroupId": "BF-OG0164",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P061",
@@ -1142,6 +1307,18 @@
       },
       {
         "productId": "BF-P062",
+        "optionGroupId": "BF-OG0169",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P062",
         "optionGroupId": "BF-OG0170",
         "groupName": "Storage",
         "source": "04_product_options.csv:Raw Configuration Source",
@@ -1167,6 +1344,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P063",
+        "optionGroupId": "BF-OG0174",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P063",
@@ -1198,6 +1387,18 @@
       },
       {
         "productId": "BF-P064",
+        "optionGroupId": "BF-OG0179",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P064",
         "optionGroupId": "BF-OG0180",
         "groupName": "Storage",
         "source": "04_product_options.csv:Raw Configuration Source",
@@ -1223,6 +1424,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P065",
+        "optionGroupId": "BF-OG0184",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P065",
@@ -1254,6 +1467,18 @@
       },
       {
         "productId": "BF-P066",
+        "optionGroupId": "BF-OG0189",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P066",
         "optionGroupId": "BF-OG0190",
         "groupName": "Storage",
         "source": "04_product_options.csv:Raw Configuration Source",
@@ -1279,6 +1504,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P067",
+        "optionGroupId": "BF-OG0194",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P067",
@@ -1310,6 +1547,18 @@
       },
       {
         "productId": "BF-P068",
+        "optionGroupId": "BF-OG0199",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P068",
         "optionGroupId": "BF-OG0200",
         "groupName": "Storage",
         "source": "04_product_options.csv:Raw Configuration Source",
@@ -1335,6 +1584,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P069",
+        "optionGroupId": "BF-OG0204",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P069",
@@ -1366,6 +1627,18 @@
       },
       {
         "productId": "BF-P070",
+        "optionGroupId": "BF-OG0209",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
+      },
+      {
+        "productId": "BF-P070",
         "optionGroupId": "BF-OG0210",
         "groupName": "Storage",
         "source": "04_product_options.csv:Raw Configuration Source",
@@ -1391,6 +1664,18 @@
         "groupName": "Material",
         "source": "04_product_options.csv:Raw Configuration Source",
         "valueCount": 3
+      },
+      {
+        "productId": "BF-P071",
+        "optionGroupId": "BF-OG0214",
+        "groupName": "Material-linked Colour",
+        "source": "data/config/material-colour-values.csv joined to the product Material option",
+        "materials": [
+          "Crush Velvet",
+          "Plush Velvet",
+          "Linen Fabric"
+        ],
+        "valueCount": 23
       },
       {
         "productId": "BF-P071",
@@ -1974,162 +2259,29 @@
         "valueCount": 2
       }
     ],
-    "unresolvedGroups": [
+    "unresolvedGroups": [],
+    "ambiguousGroups": [],
+    "excludedGroups": [
       {
-        "productId": "BF-P028",
-        "optionGroupId": "BF-OG0061",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P029",
-        "optionGroupId": "BF-OG0066",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P030",
-        "optionGroupId": "BF-OG0071",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P031",
-        "optionGroupId": "BF-OG0076",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P032",
-        "optionGroupId": "BF-OG0081",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P033",
-        "optionGroupId": "BF-OG0086",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P034",
-        "optionGroupId": "BF-OG0091",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P035",
-        "optionGroupId": "BF-OG0096",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P036",
-        "optionGroupId": "BF-OG0101",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P058",
-        "optionGroupId": "BF-OG0149",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P059",
-        "optionGroupId": "BF-OG0154",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P060",
-        "optionGroupId": "BF-OG0159",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P061",
-        "optionGroupId": "BF-OG0164",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P062",
-        "optionGroupId": "BF-OG0169",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P063",
-        "optionGroupId": "BF-OG0174",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P064",
-        "optionGroupId": "BF-OG0179",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P065",
-        "optionGroupId": "BF-OG0184",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P066",
-        "optionGroupId": "BF-OG0189",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P067",
-        "optionGroupId": "BF-OG0194",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P068",
-        "optionGroupId": "BF-OG0199",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P069",
-        "optionGroupId": "BF-OG0204",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P070",
-        "optionGroupId": "BF-OG0209",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P071",
-        "optionGroupId": "BF-OG0214",
-        "groupName": "Material-linked Colour",
-        "reason": "The source says only ‘Material-linked colours’; no authoritative colour values are supplied."
-      },
-      {
-        "productId": "BF-P129",
         "optionGroupId": "BF-OG0275",
-        "groupName": "Matching Bedroom Furniture",
-        "reason": "No wardrobe add-on rows target this product and Raw Configuration Source contains no add-on values."
+        "productId": "BF-P129",
+        "action": "EXCLUDE_FROM_PRODUCTION_IMPORT",
+        "reason": "Inferred Matching Bedroom Furniture add-on has no authoritative option values",
+        "authority": "Authoritative Alina catalogue model supplied 2026-10-11: six separate products with colour variants only"
       },
       {
-        "productId": "BF-P130",
         "optionGroupId": "BF-OG0277",
-        "groupName": "Matching Bedroom Furniture",
-        "reason": "No wardrobe add-on rows target this product and Raw Configuration Source contains no add-on values."
+        "productId": "BF-P130",
+        "action": "EXCLUDE_FROM_PRODUCTION_IMPORT",
+        "reason": "Inferred Matching Bedroom Furniture add-on has no authoritative option values",
+        "authority": "Authoritative Alina catalogue model supplied 2026-10-11: six separate products with colour variants only"
       },
       {
-        "productId": "BF-P131",
         "optionGroupId": "BF-OG0279",
-        "groupName": "Matching Bedroom Furniture",
-        "reason": "No wardrobe add-on rows target this product and Raw Configuration Source contains no add-on values."
+        "productId": "BF-P131",
+        "action": "EXCLUDE_FROM_PRODUCTION_IMPORT",
+        "reason": "Inferred Matching Bedroom Furniture add-on has no authoritative option values",
+        "authority": "Authoritative Alina catalogue model supplied 2026-10-11: six separate products with colour variants only"
       }
     ]
   },
@@ -2214,6 +2366,36 @@
     {
       "id": "migration-structure",
       "description": "effective migration contract contains all required tables, core columns, and the conditional option display-order rule",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "material-colour-config-count",
+      "description": "authoritative material/colour config row count",
+      "expected": 26,
+      "actual": 26,
+      "status": "passed"
+    },
+    {
+      "id": "option-correction-config-count",
+      "description": "explicit option correction row count",
+      "expected": 3,
+      "actual": 3,
+      "status": "passed"
+    },
+    {
+      "id": "option-correction-contract",
+      "description": "Alina inferred add-on exclusions match the supplied authoritative correction set",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "material-colour-config-contract",
+      "description": "material/colour config matches authoritative Baileys product colour lists",
       "expected": 0,
       "actual": 0,
       "status": "passed",
@@ -2362,6 +2544,28 @@
       "details": []
     },
     {
+      "id": "bf-p041-size-source-precedence",
+      "description": "BF-P041 King Size is authorized by matching wide and normalized structured pricing",
+      "expected": true,
+      "actual": true,
+      "status": "passed",
+      "details": {
+        "rawSizes": [
+          "Single",
+          "Small Double",
+          "Double"
+        ],
+        "normalizedSizes": [
+          "Single",
+          "Small Double",
+          "Double",
+          "King Size"
+        ],
+        "wideKingPriceGbp": "230",
+        "normalizedKingPriceGbp": "230"
+      }
+    },
+    {
       "id": "headboard-structured-values",
       "description": "each structured headboard design/type combination has all four size prices",
       "expected": 0,
@@ -2370,11 +2574,375 @@
       "details": []
     },
     {
+      "id": "headboard-authoritative-combination-set",
+      "description": "all 17 headboard combinations match structured pricing and Lopez Wing is Free Standing only",
+      "expected": true,
+      "actual": true,
+      "status": "passed",
+      "details": {
+        "pricedRows": 68,
+        "combinations": [
+          "Hampchier|Free Standing",
+          "Hampchier|Wooden Strut",
+          "Lopez Wing|Free Standing",
+          "Lopez|Free Standing",
+          "Lopez|Wooden Strut",
+          "Magestic|Free Standing",
+          "Magestic|Wooden Strut",
+          "Plain|Free Standing",
+          "Plain|Wooden Strut",
+          "Savoy|Free Standing",
+          "Savoy|Wooden Strut",
+          "Slington|Free Standing",
+          "Slington|Wooden Strut",
+          "Westminster|Free Standing",
+          "Westminster|Wooden Strut",
+          "Zara|Free Standing",
+          "Zara|Wooden Strut"
+        ],
+        "lopezWingRows": [
+          {
+            "type": "Free Standing",
+            "size": "Single"
+          },
+          {
+            "type": "Free Standing",
+            "size": "Small Double"
+          },
+          {
+            "type": "Free Standing",
+            "size": "Double"
+          },
+          {
+            "type": "Free Standing",
+            "size": "King Size"
+          }
+        ]
+      }
+    },
+    {
+      "id": "original-unresolved-option-groups",
+      "description": "original unresolved option group count before authoritative corrections",
+      "expected": 26,
+      "actual": 26,
+      "status": "passed"
+    },
+    {
+      "id": "material-linked-colour-groups",
+      "description": "all material-linked colour groups use authoritative normalized palettes",
+      "expected": 23,
+      "actual": 23,
+      "status": "passed",
+      "details": [
+        {
+          "productId": "BF-P028",
+          "optionGroupId": "BF-OG0061",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P029",
+          "optionGroupId": "BF-OG0066",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P030",
+          "optionGroupId": "BF-OG0071",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P031",
+          "optionGroupId": "BF-OG0076",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P032",
+          "optionGroupId": "BF-OG0081",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P033",
+          "optionGroupId": "BF-OG0086",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P034",
+          "optionGroupId": "BF-OG0091",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P035",
+          "optionGroupId": "BF-OG0096",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen",
+            "Suede"
+          ],
+          "valueCount": 26
+        },
+        {
+          "productId": "BF-P036",
+          "optionGroupId": "BF-OG0101",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen",
+            "Suede"
+          ],
+          "valueCount": 26
+        },
+        {
+          "productId": "BF-P058",
+          "optionGroupId": "BF-OG0149",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P059",
+          "optionGroupId": "BF-OG0154",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P060",
+          "optionGroupId": "BF-OG0159",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P061",
+          "optionGroupId": "BF-OG0164",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P062",
+          "optionGroupId": "BF-OG0169",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P063",
+          "optionGroupId": "BF-OG0174",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P064",
+          "optionGroupId": "BF-OG0179",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P065",
+          "optionGroupId": "BF-OG0184",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P066",
+          "optionGroupId": "BF-OG0189",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P067",
+          "optionGroupId": "BF-OG0194",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P068",
+          "optionGroupId": "BF-OG0199",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P069",
+          "optionGroupId": "BF-OG0204",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P070",
+          "optionGroupId": "BF-OG0209",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        },
+        {
+          "productId": "BF-P071",
+          "optionGroupId": "BF-OG0214",
+          "groupName": "Material-linked Colour",
+          "source": "data/config/material-colour-values.csv joined to the product Material option",
+          "materials": [
+            "Crush Velvet",
+            "Plush Velvet",
+            "Linen Fabric"
+          ],
+          "valueCount": 23
+        }
+      ]
+    },
+    {
       "id": "option-group-accounting",
-      "description": "every option group is normalized, intentionally NONE, or explicitly unresolved",
+      "description": "every production option group is normalized, intentionally NONE, unresolved, or ambiguous",
+      "expected": 358,
+      "actual": 358,
+      "status": "passed"
+    },
+    {
+      "id": "option-correction-accounting",
+      "description": "source option groups equal prepared, excluded, and unresolved groups",
       "expected": 361,
       "actual": 361,
       "status": "passed"
+    },
+    {
+      "id": "unresolved-option-groups",
+      "description": "unresolved production option groups",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
+    },
+    {
+      "id": "ambiguous-option-groups",
+      "description": "ambiguous production option groups",
+      "expected": 0,
+      "actual": 0,
+      "status": "passed",
+      "details": []
     },
     {
       "id": "unique-option-value-keys",
@@ -2456,63 +3024,63 @@
     },
     {
       "id": "prepared-count-categories",
-      "description": "categories prepared row count matches source",
+      "description": "categories prepared row count matches the corrected production contract",
       "expected": 56,
       "actual": 56,
       "status": "passed"
     },
     {
       "id": "prepared-count-products",
-      "description": "products prepared row count matches source",
+      "description": "products prepared row count matches the corrected production contract",
       "expected": 199,
       "actual": 199,
       "status": "passed"
     },
     {
       "id": "prepared-count-productCategories",
-      "description": "productCategories prepared row count matches source",
+      "description": "productCategories prepared row count matches the corrected production contract",
       "expected": 580,
       "actual": 580,
       "status": "passed"
     },
     {
       "id": "prepared-count-productOptions",
-      "description": "productOptions prepared row count matches source",
-      "expected": 361,
-      "actual": 361,
+      "description": "productOptions prepared row count matches the corrected production contract",
+      "expected": 358,
+      "actual": 358,
       "status": "passed"
     },
     {
       "id": "prepared-count-productPrices",
-      "description": "productPrices prepared row count matches source",
+      "description": "productPrices prepared row count matches the corrected production contract",
       "expected": 401,
       "actual": 401,
       "status": "passed"
     },
     {
       "id": "prepared-count-bedAddons",
-      "description": "bedAddons prepared row count matches source",
+      "description": "bedAddons prepared row count matches the corrected production contract",
       "expected": 183,
       "actual": 183,
       "status": "passed"
     },
     {
       "id": "prepared-count-materialPriceAdjustments",
-      "description": "materialPriceAdjustments prepared row count matches source",
+      "description": "materialPriceAdjustments prepared row count matches the corrected production contract",
       "expected": 284,
       "actual": 284,
       "status": "passed"
     },
     {
       "id": "prepared-count-wardrobeAddons",
-      "description": "wardrobeAddons prepared row count matches source",
+      "description": "wardrobeAddons prepared row count matches the corrected production contract",
       "expected": 52,
       "actual": 52,
       "status": "passed"
     },
     {
       "id": "prepared-count-fixedComponents",
-      "description": "fixedComponents prepared row count matches source",
+      "description": "fixedComponents prepared row count matches the corrected production contract",
       "expected": 38,
       "actual": 38,
       "status": "passed"
@@ -2604,27 +3172,21 @@
     {
       "id": "prepared-primary-keys",
       "description": "prepared rows have unique deterministic UUID primary keys",
-      "expected": 3423,
-      "actual": 3423,
+      "expected": 3955,
+      "actual": 3955,
       "status": "passed"
     }
   ],
   "validationSummary": {
-    "passed": 67,
+    "passed": 78,
     "failed": 0
   },
   "sourceInconsistencies": [
-    "BF-OG0114 / BF-P041 Size lists Single, Small Double, Double in Raw Configuration Source but normalized prices list Single, Small Double, Double, King Size; values follow authoritative 05_product_prices.csv.",
-    "Twenty-three Material-linked Colour option groups provide no colour values; they remain unresolved and receive no product_option_values rows.",
-    "Three Alina Matching Bedroom Furniture groups (BF-OG0275, BF-OG0277, BF-OG0279) have no structured wardrobe add-on rows and their raw configuration contains only colours; they remain unresolved.",
-    "The raw headboard configuration lists two types and nine designs without an explicit compatibility matrix. The authoritative bed-add-on rows provide 17 priced combinations: Lopez Wing exists only as Free Standing. Normalization follows those structured combinations and does not fabricate Wooden Strut + Lopez Wing."
+    "BF-OG0114 / BF-P041 Size lists Single, Small Double, Double in Raw Configuration Source but normalized prices list Single, Small Double, Double, King Size; values follow authoritative 05_product_prices.csv."
   ],
   "structuralMismatches": [],
   "warnings": [
-    "BF-OG0114 / BF-P041 Size lists Single, Small Double, Double in Raw Configuration Source but normalized prices list Single, Small Double, Double, King Size; values follow authoritative 05_product_prices.csv.",
-    "Twenty-three Material-linked Colour option groups provide no colour values; they remain unresolved and receive no product_option_values rows.",
-    "Three Alina Matching Bedroom Furniture groups (BF-OG0275, BF-OG0277, BF-OG0279) have no structured wardrobe add-on rows and their raw configuration contains only colours; they remain unresolved.",
-    "The raw headboard configuration lists two types and nine designs without an explicit compatibility matrix. The authoritative bed-add-on rows provide 17 priced combinations: Lopez Wing exists only as Free Standing. Normalization follows those structured combinations and does not fabricate Wooden Strut + Lopez Wing."
+    "BF-OG0114 / BF-P041 Size lists Single, Small Double, Double in Raw Configuration Source but normalized prices list Single, Small Double, Double, King Size; values follow authoritative 05_product_prices.csv."
   ],
   "errors": []
 }
