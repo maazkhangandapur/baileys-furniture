@@ -1,0 +1,184 @@
+﻿Add-on Price ID,Add-on Group,Target Product ID,Target Product,Linked Product ID,Option Name,Option Detail,Size,Price GBP,Notes
+BF-BA0001,Standard Mattress Add-on,,,BF-P001,Orthopaedic,,Single,50,Eligible beds only
+BF-BA0002,Standard Mattress Add-on,,,BF-P001,Orthopaedic,,Small Double,70,Eligible beds only
+BF-BA0003,Standard Mattress Add-on,,,BF-P001,Orthopaedic,,Double,70,Eligible beds only
+BF-BA0004,Standard Mattress Add-on,,,BF-P001,Orthopaedic,,King Size,80,Eligible beds only
+BF-BA0005,Standard Mattress Add-on,,,BF-P002,Memory Foam,,Single,80,Eligible beds only
+BF-BA0006,Standard Mattress Add-on,,,BF-P002,Memory Foam,,Small Double,100,Eligible beds only
+BF-BA0007,Standard Mattress Add-on,,,BF-P002,Memory Foam,,Double,100,Eligible beds only
+BF-BA0008,Standard Mattress Add-on,,,BF-P002,Memory Foam,,King Size,110,Eligible beds only
+BF-BA0009,Standard Mattress Add-on,,,BF-P003,Memory Orthopaedic,,Single,80,Eligible beds only
+BF-BA0010,Standard Mattress Add-on,,,BF-P003,Memory Orthopaedic,,Small Double,100,Eligible beds only
+BF-BA0011,Standard Mattress Add-on,,,BF-P003,Memory Orthopaedic,,Double,100,Eligible beds only
+BF-BA0012,Standard Mattress Add-on,,,BF-P003,Memory Orthopaedic,,King Size,110,Eligible beds only
+BF-BA0013,Standard Mattress Add-on,,,BF-P004,Regency,,Single,80,Eligible beds only
+BF-BA0014,Standard Mattress Add-on,,,BF-P004,Regency,,Small Double,100,Eligible beds only
+BF-BA0015,Standard Mattress Add-on,,,BF-P004,Regency,,Double,100,Eligible beds only
+BF-BA0016,Standard Mattress Add-on,,,BF-P004,Regency,,King Size,110,Eligible beds only
+BF-BA0017,Standard Mattress Add-on,,,BF-P005,Emperor,,Single,80,Eligible beds only
+BF-BA0018,Standard Mattress Add-on,,,BF-P005,Emperor,,Small Double,100,Eligible beds only
+BF-BA0019,Standard Mattress Add-on,,,BF-P005,Emperor,,Double,100,Eligible beds only
+BF-BA0020,Standard Mattress Add-on,,,BF-P005,Emperor,,King Size,110,Eligible beds only
+BF-BA0021,Standard Mattress Add-on,,,BF-P006,1000 Pocket,,Single,100,Eligible beds only
+BF-BA0022,Standard Mattress Add-on,,,BF-P006,1000 Pocket,,Small Double,120,Eligible beds only
+BF-BA0023,Standard Mattress Add-on,,,BF-P006,1000 Pocket,,Double,120,Eligible beds only
+BF-BA0024,Standard Mattress Add-on,,,BF-P006,1000 Pocket,,King Size,130,Eligible beds only
+BF-BA0025,Standard Mattress Add-on,,,BF-P007,2000 Pocket,,Single,120,Eligible beds only
+BF-BA0026,Standard Mattress Add-on,,,BF-P007,2000 Pocket,,Small Double,140,Eligible beds only
+BF-BA0027,Standard Mattress Add-on,,,BF-P007,2000 Pocket,,Double,140,Eligible beds only
+BF-BA0028,Standard Mattress Add-on,,,BF-P007,2000 Pocket,,King Size,150,Eligible beds only
+BF-BA0029,Divan Storage Upgrade,,,,2 Drawers,,Single,40,Additional charge over No Drawers
+BF-BA0030,Divan Storage Upgrade,,,,2 Drawers,,Small Double,40,Additional charge over No Drawers
+BF-BA0031,Divan Storage Upgrade,,,,2 Drawers,,Double,40,Additional charge over No Drawers
+BF-BA0032,Divan Storage Upgrade,,,,2 Drawers,,King Size,40,Additional charge over No Drawers
+BF-BA0033,Divan Storage Upgrade,,,,4 Drawers,,Small Double,80,Additional charge over No Drawers
+BF-BA0034,Divan Storage Upgrade,,,,4 Drawers,,Double,80,Additional charge over No Drawers
+BF-BA0035,Divan Storage Upgrade,,,,4 Drawers,,King Size,80,Additional charge over No Drawers
+BF-BA0036,Divan Headboard,,,,Plain,Wooden Strut,Single,0,Additional charge by size
+BF-BA0037,Divan Headboard,,,,Plain,Wooden Strut,Small Double,0,Additional charge by size
+BF-BA0038,Divan Headboard,,,,Plain,Wooden Strut,Double,0,Additional charge by size
+BF-BA0039,Divan Headboard,,,,Plain,Wooden Strut,King Size,0,Additional charge by size
+BF-BA0040,Divan Headboard,,,,Plain,Free Standing,Single,50,Additional charge by size
+BF-BA0041,Divan Headboard,,,,Plain,Free Standing,Small Double,60,Additional charge by size
+BF-BA0042,Divan Headboard,,,,Plain,Free Standing,Double,60,Additional charge by size
+BF-BA0043,Divan Headboard,,,,Plain,Free Standing,King Size,70,Additional charge by size
+BF-BA0044,Divan Headboard,,,,Hampchier,Wooden Strut,Single,20,Additional charge by size
+BF-BA0045,Divan Headboard,,,,Hampchier,Wooden Strut,Small Double,20,Additional charge by size
+BF-BA0046,Divan Headboard,,,,Hampchier,Wooden Strut,Double,20,Additional charge by size
+BF-BA0047,Divan Headboard,,,,Hampchier,Wooden Strut,King Size,20,Additional charge by size
+BF-BA0048,Divan Headboard,,,,Hampchier,Free Standing,Single,70,Additional charge by size
+BF-BA0049,Divan Headboard,,,,Hampchier,Free Standing,Small Double,80,Additional charge by size
+BF-BA0050,Divan Headboard,,,,Hampchier,Free Standing,Double,80,Additional charge by size
+BF-BA0051,Divan Headboard,,,,Hampchier,Free Standing,King Size,90,Additional charge by size
+BF-BA0052,Divan Headboard,,,,Slington,Wooden Strut,Single,20,Additional charge by size
+BF-BA0053,Divan Headboard,,,,Slington,Wooden Strut,Small Double,20,Additional charge by size
+BF-BA0054,Divan Headboard,,,,Slington,Wooden Strut,Double,20,Additional charge by size
+BF-BA0055,Divan Headboard,,,,Slington,Wooden Strut,King Size,20,Additional charge by size
+BF-BA0056,Divan Headboard,,,,Slington,Free Standing,Single,70,Additional charge by size
+BF-BA0057,Divan Headboard,,,,Slington,Free Standing,Small Double,80,Additional charge by size
+BF-BA0058,Divan Headboard,,,,Slington,Free Standing,Double,80,Additional charge by size
+BF-BA0059,Divan Headboard,,,,Slington,Free Standing,King Size,90,Additional charge by size
+BF-BA0060,Divan Headboard,,,,Lopez,Wooden Strut,Single,20,Additional charge by size
+BF-BA0061,Divan Headboard,,,,Lopez,Wooden Strut,Small Double,20,Additional charge by size
+BF-BA0062,Divan Headboard,,,,Lopez,Wooden Strut,Double,20,Additional charge by size
+BF-BA0063,Divan Headboard,,,,Lopez,Wooden Strut,King Size,20,Additional charge by size
+BF-BA0064,Divan Headboard,,,,Lopez,Free Standing,Single,70,Additional charge by size
+BF-BA0065,Divan Headboard,,,,Lopez,Free Standing,Small Double,80,Additional charge by size
+BF-BA0066,Divan Headboard,,,,Lopez,Free Standing,Double,80,Additional charge by size
+BF-BA0067,Divan Headboard,,,,Lopez,Free Standing,King Size,90,Additional charge by size
+BF-BA0068,Divan Headboard,,,,Magestic,Wooden Strut,Single,20,Additional charge by size
+BF-BA0069,Divan Headboard,,,,Magestic,Wooden Strut,Small Double,20,Additional charge by size
+BF-BA0070,Divan Headboard,,,,Magestic,Wooden Strut,Double,20,Additional charge by size
+BF-BA0071,Divan Headboard,,,,Magestic,Wooden Strut,King Size,20,Additional charge by size
+BF-BA0072,Divan Headboard,,,,Magestic,Free Standing,Single,70,Additional charge by size
+BF-BA0073,Divan Headboard,,,,Magestic,Free Standing,Small Double,80,Additional charge by size
+BF-BA0074,Divan Headboard,,,,Magestic,Free Standing,Double,80,Additional charge by size
+BF-BA0075,Divan Headboard,,,,Magestic,Free Standing,King Size,90,Additional charge by size
+BF-BA0076,Divan Headboard,,,,Savoy,Wooden Strut,Single,20,Additional charge by size
+BF-BA0077,Divan Headboard,,,,Savoy,Wooden Strut,Small Double,20,Additional charge by size
+BF-BA0078,Divan Headboard,,,,Savoy,Wooden Strut,Double,20,Additional charge by size
+BF-BA0079,Divan Headboard,,,,Savoy,Wooden Strut,King Size,20,Additional charge by size
+BF-BA0080,Divan Headboard,,,,Savoy,Free Standing,Single,70,Additional charge by size
+BF-BA0081,Divan Headboard,,,,Savoy,Free Standing,Small Double,80,Additional charge by size
+BF-BA0082,Divan Headboard,,,,Savoy,Free Standing,Double,80,Additional charge by size
+BF-BA0083,Divan Headboard,,,,Savoy,Free Standing,King Size,90,Additional charge by size
+BF-BA0084,Divan Headboard,,,,Westminster,Wooden Strut,Single,20,Additional charge by size
+BF-BA0085,Divan Headboard,,,,Westminster,Wooden Strut,Small Double,20,Additional charge by size
+BF-BA0086,Divan Headboard,,,,Westminster,Wooden Strut,Double,20,Additional charge by size
+BF-BA0087,Divan Headboard,,,,Westminster,Wooden Strut,King Size,20,Additional charge by size
+BF-BA0088,Divan Headboard,,,,Westminster,Free Standing,Single,70,Additional charge by size
+BF-BA0089,Divan Headboard,,,,Westminster,Free Standing,Small Double,80,Additional charge by size
+BF-BA0090,Divan Headboard,,,,Westminster,Free Standing,Double,80,Additional charge by size
+BF-BA0091,Divan Headboard,,,,Westminster,Free Standing,King Size,90,Additional charge by size
+BF-BA0092,Divan Headboard,,,,Zara,Wooden Strut,Single,20,Additional charge by size
+BF-BA0093,Divan Headboard,,,,Zara,Wooden Strut,Small Double,20,Additional charge by size
+BF-BA0094,Divan Headboard,,,,Zara,Wooden Strut,Double,20,Additional charge by size
+BF-BA0095,Divan Headboard,,,,Zara,Wooden Strut,King Size,20,Additional charge by size
+BF-BA0096,Divan Headboard,,,,Zara,Free Standing,Single,70,Additional charge by size
+BF-BA0097,Divan Headboard,,,,Zara,Free Standing,Small Double,80,Additional charge by size
+BF-BA0098,Divan Headboard,,,,Zara,Free Standing,Double,80,Additional charge by size
+BF-BA0099,Divan Headboard,,,,Zara,Free Standing,King Size,90,Additional charge by size
+BF-BA0100,Divan Headboard,,,,Lopez Wing,Free Standing,Single,70,Additional charge by size
+BF-BA0101,Divan Headboard,,,,Lopez Wing,Free Standing,Small Double,80,Additional charge by size
+BF-BA0102,Divan Headboard,,,,Lopez Wing,Free Standing,Double,80,Additional charge by size
+BF-BA0103,Divan Headboard,,,,Lopez Wing,Free Standing,King Size,90,Additional charge by size
+BF-BA0104,Bunk Mattress Package,BF-P051,London Single Metal Bunk Bed,,No Mattress,,,0,No extra charge
+BF-BA0105,Bunk Mattress Package,BF-P051,London Single Metal Bunk Bed,,One Single Orthopaedic Mattress,,,60,
+BF-BA0106,Bunk Mattress Package,BF-P051,London Single Metal Bunk Bed,,Two Single Orthopaedic Mattress Set,,,100,
+BF-BA0107,Bunk Mattress Package,BF-P053,Oslo Single Metal Bunk Bed,,No Mattress,,,0,No extra charge
+BF-BA0108,Bunk Mattress Package,BF-P053,Oslo Single Metal Bunk Bed,,One Single Orthopaedic Mattress,,,60,
+BF-BA0109,Bunk Mattress Package,BF-P053,Oslo Single Metal Bunk Bed,,Two Single Orthopaedic Mattress Set,,,100,
+BF-BA0110,Bunk Mattress Package,BF-P055,Sherwood Single Wooden Bunk Bed,,No Mattress,,,0,No extra charge
+BF-BA0111,Bunk Mattress Package,BF-P055,Sherwood Single Wooden Bunk Bed,,One Single Orthopaedic Mattress,,,60,
+BF-BA0112,Bunk Mattress Package,BF-P055,Sherwood Single Wooden Bunk Bed,,Two Single Orthopaedic Mattress Set,,,100,
+BF-BA0113,Bunk Mattress Package,BF-P056,Alaska Single Wooden Bunk Bed,,No Mattress,,,0,No extra charge
+BF-BA0114,Bunk Mattress Package,BF-P056,Alaska Single Wooden Bunk Bed,,One Single Orthopaedic Mattress,,,60,
+BF-BA0115,Bunk Mattress Package,BF-P056,Alaska Single Wooden Bunk Bed,,Two Single Orthopaedic Mattress Set,,,100,
+BF-BA0116,Bunk Mattress Package,BF-P052,Paris Trio Sleeper Metal Bunk Bed,,No Mattress,,,0,No extra charge
+BF-BA0117,Bunk Mattress Package,BF-P052,Paris Trio Sleeper Metal Bunk Bed,,One Single Orthopaedic Mattress,,,60,
+BF-BA0118,Bunk Mattress Package,BF-P052,Paris Trio Sleeper Metal Bunk Bed,,One Double Orthopaedic Mattress,,,80,
+BF-BA0119,Bunk Mattress Package,BF-P052,Paris Trio Sleeper Metal Bunk Bed,,One Single + One Double Orthopaedic Mattress Set,,,120,
+BF-BA0120,Bunk Mattress Package,BF-P054,Aladdin Trio Sleeper Metal Bunk Bed,,No Mattress,,,0,No extra charge
+BF-BA0121,Bunk Mattress Package,BF-P054,Aladdin Trio Sleeper Metal Bunk Bed,,One Single Orthopaedic Mattress,,,60,
+BF-BA0122,Bunk Mattress Package,BF-P054,Aladdin Trio Sleeper Metal Bunk Bed,,One Double Orthopaedic Mattress,,,80,
+BF-BA0123,Bunk Mattress Package,BF-P054,Aladdin Trio Sleeper Metal Bunk Bed,,One Single + One Double Orthopaedic Mattress Set,,,120,
+BF-BA0124,Bunk Mattress Package,BF-P057,Alaska Trio Sleeper Wooden Bunk Bed,,No Mattress,,,0,No extra charge
+BF-BA0125,Bunk Mattress Package,BF-P057,Alaska Trio Sleeper Wooden Bunk Bed,,One Single Orthopaedic Mattress,,,60,
+BF-BA0126,Bunk Mattress Package,BF-P057,Alaska Trio Sleeper Wooden Bunk Bed,,One Double Orthopaedic Mattress,,,80,
+BF-BA0127,Bunk Mattress Package,BF-P057,Alaska Trio Sleeper Wooden Bunk Bed,,One Single + One Double Orthopaedic Mattress Set,,,120,
+BF-BA0128,Luxury Ottoman Storage,BF-P058,Cloud Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0129,Luxury Ottoman Storage,BF-P058,Cloud Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0130,Luxury Ottoman Storage,BF-P058,Cloud Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0131,Luxury Ottoman Storage,BF-P058,Cloud Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0132,Luxury Ottoman Storage,BF-P059,Lopez Wing Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0133,Luxury Ottoman Storage,BF-P059,Lopez Wing Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0134,Luxury Ottoman Storage,BF-P059,Lopez Wing Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0135,Luxury Ottoman Storage,BF-P059,Lopez Wing Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0136,Luxury Ottoman Storage,BF-P060,Windsor Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0137,Luxury Ottoman Storage,BF-P060,Windsor Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0138,Luxury Ottoman Storage,BF-P060,Windsor Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0139,Luxury Ottoman Storage,BF-P060,Windsor Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0140,Luxury Ottoman Storage,BF-P061,Bexley Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0141,Luxury Ottoman Storage,BF-P061,Bexley Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0142,Luxury Ottoman Storage,BF-P061,Bexley Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0143,Luxury Ottoman Storage,BF-P061,Bexley Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0144,Luxury Ottoman Storage,BF-P062,Cleo Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0145,Luxury Ottoman Storage,BF-P062,Cleo Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0146,Luxury Ottoman Storage,BF-P062,Cleo Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0147,Luxury Ottoman Storage,BF-P062,Cleo Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0148,Luxury Ottoman Storage,BF-P063,Athens Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0149,Luxury Ottoman Storage,BF-P063,Athens Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0150,Luxury Ottoman Storage,BF-P063,Athens Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0151,Luxury Ottoman Storage,BF-P063,Athens Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0152,Luxury Ottoman Storage,BF-P064,Sydney Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0153,Luxury Ottoman Storage,BF-P064,Sydney Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0154,Luxury Ottoman Storage,BF-P064,Sydney Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0155,Luxury Ottoman Storage,BF-P064,Sydney Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0156,Luxury Ottoman Storage,BF-P065,Montreal Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0157,Luxury Ottoman Storage,BF-P065,Montreal Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0158,Luxury Ottoman Storage,BF-P065,Montreal Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0159,Luxury Ottoman Storage,BF-P065,Montreal Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0160,Luxury Ottoman Storage,BF-P066,Cordoba Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0161,Luxury Ottoman Storage,BF-P066,Cordoba Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0162,Luxury Ottoman Storage,BF-P066,Cordoba Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0163,Luxury Ottoman Storage,BF-P066,Cordoba Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0164,Luxury Ottoman Storage,BF-P067,Chesterfield Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0165,Luxury Ottoman Storage,BF-P067,Chesterfield Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0166,Luxury Ottoman Storage,BF-P067,Chesterfield Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0167,Luxury Ottoman Storage,BF-P067,Chesterfield Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0168,Luxury Ottoman Storage,BF-P068,Sterling Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0169,Luxury Ottoman Storage,BF-P068,Sterling Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0170,Luxury Ottoman Storage,BF-P068,Sterling Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0171,Luxury Ottoman Storage,BF-P068,Sterling Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0172,Luxury Ottoman Storage,BF-P069,Perth Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0173,Luxury Ottoman Storage,BF-P069,Perth Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0174,Luxury Ottoman Storage,BF-P069,Perth Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0175,Luxury Ottoman Storage,BF-P069,Perth Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0176,Luxury Ottoman Storage,BF-P070,Rio Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0177,Luxury Ottoman Storage,BF-P070,Rio Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0178,Luxury Ottoman Storage,BF-P070,Rio Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0179,Luxury Ottoman Storage,BF-P070,Rio Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage
+BF-BA0180,Luxury Ottoman Storage,BF-P071,Peru Bed,,Ottoman Storage,,Single,60,Upgrade over No Storage
+BF-BA0181,Luxury Ottoman Storage,BF-P071,Peru Bed,,Ottoman Storage,,Small Double,60,Upgrade over No Storage
+BF-BA0182,Luxury Ottoman Storage,BF-P071,Peru Bed,,Ottoman Storage,,Double,70,Upgrade over No Storage
+BF-BA0183,Luxury Ottoman Storage,BF-P071,Peru Bed,,Ottoman Storage,,King Size,70,Upgrade over No Storage

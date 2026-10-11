@@ -1,0 +1,10 @@
+﻿Import Order,File,Rows,Purpose,Depends On,Launch Required
+1,01_categories.csv,56,"Category/landing page routes, SEO content, schema, robots and sitemap flags",None,YES
+2,02_products.csv,199,"One canonical record per sellable product, content and price matrix",None,YES
+3,04_product_options.csv,361,Normalized product variant/add-on group architecture,02_products.csv,YES where relevant
+4,05_product_prices.csv,401,Normalized base/size/set-size GBP prices,02_products.csv,YES
+5,06_bed_addons.csv,183,"Mattress, divan storage, headboard, bunk mattress and luxury ottoman add-on prices",02_products.csv + 04_product_options.csv,YES where relevant
+6,07_material_adjustments.csv,284,Size-dependent material price adjustments,02_products.csv + 04_product_options.csv,YES where relevant
+7,08_wardrobe_addons.csv,52,Wardrobe complete-set add-on items and prices with product IDs,02_products.csv,YES where relevant
+8,09_fixed_components.csv,38,Included/fixed components for product UI and rules,02_products.csv,YES where relevant
+9,03_product_category_map.csv,580,Many-to-many placement of products across category/collection pages,01_categories.csv + 02_products.csv,YES

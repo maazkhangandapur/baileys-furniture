@@ -1,0 +1,402 @@
+﻿Price ID,Product ID,Product Name,Category,Pricing Basis,Price Key,Price Label,Price GBP,From Price GBP
+BF-PR0001,BF-P001,Orthopaedic,Mattresses,Size-based,single,Single,130,130
+BF-PR0002,BF-P001,Orthopaedic,Mattresses,Size-based,small_double,Small Double,160,130
+BF-PR0003,BF-P001,Orthopaedic,Mattresses,Size-based,double,Double,160,130
+BF-PR0004,BF-P001,Orthopaedic,Mattresses,Size-based,king_size,King Size,180,130
+BF-PR0005,BF-P002,Memory Foam,Mattresses,Size-based,single,Single,160,160
+BF-PR0006,BF-P002,Memory Foam,Mattresses,Size-based,small_double,Small Double,190,160
+BF-PR0007,BF-P002,Memory Foam,Mattresses,Size-based,double,Double,190,160
+BF-PR0008,BF-P002,Memory Foam,Mattresses,Size-based,king_size,King Size,210,160
+BF-PR0009,BF-P003,Memory Orthopaedic,Mattresses,Size-based,single,Single,160,160
+BF-PR0010,BF-P003,Memory Orthopaedic,Mattresses,Size-based,small_double,Small Double,190,160
+BF-PR0011,BF-P003,Memory Orthopaedic,Mattresses,Size-based,double,Double,190,160
+BF-PR0012,BF-P003,Memory Orthopaedic,Mattresses,Size-based,king_size,King Size,210,160
+BF-PR0013,BF-P004,Regency,Mattresses,Size-based,single,Single,160,160
+BF-PR0014,BF-P004,Regency,Mattresses,Size-based,small_double,Small Double,190,160
+BF-PR0015,BF-P004,Regency,Mattresses,Size-based,double,Double,190,160
+BF-PR0016,BF-P004,Regency,Mattresses,Size-based,king_size,King Size,210,160
+BF-PR0017,BF-P005,Emperor,Mattresses,Size-based,single,Single,160,160
+BF-PR0018,BF-P005,Emperor,Mattresses,Size-based,small_double,Small Double,190,160
+BF-PR0019,BF-P005,Emperor,Mattresses,Size-based,double,Double,190,160
+BF-PR0020,BF-P005,Emperor,Mattresses,Size-based,king_size,King Size,210,160
+BF-PR0021,BF-P006,1000 Pocket,Mattresses,Size-based,single,Single,170,170
+BF-PR0022,BF-P006,1000 Pocket,Mattresses,Size-based,small_double,Small Double,200,170
+BF-PR0023,BF-P006,1000 Pocket,Mattresses,Size-based,double,Double,200,170
+BF-PR0024,BF-P006,1000 Pocket,Mattresses,Size-based,king_size,King Size,230,170
+BF-PR0025,BF-P007,2000 Pocket,Mattresses,Size-based,single,Single,190,190
+BF-PR0026,BF-P007,2000 Pocket,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0027,BF-P007,2000 Pocket,Mattresses,Size-based,double,Double,220,190
+BF-PR0028,BF-P007,2000 Pocket,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0029,BF-P008,Memory Ortho Flex,Mattresses,Size-based,single,Single,190,190
+BF-PR0030,BF-P008,Memory Ortho Flex,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0031,BF-P008,Memory Ortho Flex,Mattresses,Size-based,double,Double,220,190
+BF-PR0032,BF-P008,Memory Ortho Flex,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0033,BF-P009,Ortho Flex,Mattresses,Size-based,single,Single,190,190
+BF-PR0034,BF-P009,Ortho Flex,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0035,BF-P009,Ortho Flex,Mattresses,Size-based,double,Double,220,190
+BF-PR0036,BF-P009,Ortho Flex,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0037,BF-P010,Visco Flex,Mattresses,Size-based,single,Single,190,190
+BF-PR0038,BF-P010,Visco Flex,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0039,BF-P010,Visco Flex,Mattresses,Size-based,double,Double,220,190
+BF-PR0040,BF-P010,Visco Flex,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0041,BF-P011,Contour Flex,Mattresses,Size-based,single,Single,190,190
+BF-PR0042,BF-P011,Contour Flex,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0043,BF-P011,Contour Flex,Mattresses,Size-based,double,Double,220,190
+BF-PR0044,BF-P011,Contour Flex,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0045,BF-P012,Galaxy,Mattresses,Size-based,single,Single,190,190
+BF-PR0046,BF-P012,Galaxy,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0047,BF-P012,Galaxy,Mattresses,Size-based,double,Double,220,190
+BF-PR0048,BF-P012,Galaxy,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0049,BF-P013,Deluxe Ortho,Mattresses,Size-based,single,Single,190,190
+BF-PR0050,BF-P013,Deluxe Ortho,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0051,BF-P013,Deluxe Ortho,Mattresses,Size-based,double,Double,220,190
+BF-PR0052,BF-P013,Deluxe Ortho,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0053,BF-P014,Hampton Ortho,Mattresses,Size-based,single,Single,190,190
+BF-PR0054,BF-P014,Hampton Ortho,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0055,BF-P014,Hampton Ortho,Mattresses,Size-based,double,Double,220,190
+BF-PR0056,BF-P014,Hampton Ortho,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0057,BF-P015,Newby,Mattresses,Size-based,single,Single,190,190
+BF-PR0058,BF-P015,Newby,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0059,BF-P015,Newby,Mattresses,Size-based,double,Double,220,190
+BF-PR0060,BF-P015,Newby,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0061,BF-P016,Harmony,Mattresses,Size-based,single,Single,190,190
+BF-PR0062,BF-P016,Harmony,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0063,BF-P016,Harmony,Mattresses,Size-based,double,Double,220,190
+BF-PR0064,BF-P016,Harmony,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0065,BF-P017,Air Flow 2000,Mattresses,Size-based,single,Single,220,220
+BF-PR0066,BF-P017,Air Flow 2000,Mattresses,Size-based,small_double,Small Double,240,220
+BF-PR0067,BF-P017,Air Flow 2000,Mattresses,Size-based,double,Double,240,220
+BF-PR0068,BF-P017,Air Flow 2000,Mattresses,Size-based,king_size,King Size,260,220
+BF-PR0069,BF-P018,Mirage,Mattresses,Size-based,single,Single,190,190
+BF-PR0070,BF-P018,Mirage,Mattresses,Size-based,small_double,Small Double,220,190
+BF-PR0071,BF-P018,Mirage,Mattresses,Size-based,double,Double,220,190
+BF-PR0072,BF-P018,Mirage,Mattresses,Size-based,king_size,King Size,250,190
+BF-PR0073,BF-P019,Ella 3000,Mattresses,Size-based,single,Single,240,240
+BF-PR0074,BF-P019,Ella 3000,Mattresses,Size-based,small_double,Small Double,260,240
+BF-PR0075,BF-P019,Ella 3000,Mattresses,Size-based,double,Double,260,240
+BF-PR0076,BF-P019,Ella 3000,Mattresses,Size-based,king_size,King Size,280,240
+BF-PR0077,BF-P020,Classic Fabric Divan Bed,Beds,Size-based,single,Single,130,130
+BF-PR0078,BF-P020,Classic Fabric Divan Bed,Beds,Size-based,small_double,Small Double,150,130
+BF-PR0079,BF-P020,Classic Fabric Divan Bed,Beds,Size-based,double,Double,150,130
+BF-PR0080,BF-P020,Classic Fabric Divan Bed,Beds,Size-based,king_size,King Size,160,130
+BF-PR0081,BF-P021,Crush Velvet Divan Bed,Beds,Size-based,single,Single,160,160
+BF-PR0082,BF-P021,Crush Velvet Divan Bed,Beds,Size-based,small_double,Small Double,180,160
+BF-PR0083,BF-P021,Crush Velvet Divan Bed,Beds,Size-based,double,Double,180,160
+BF-PR0084,BF-P021,Crush Velvet Divan Bed,Beds,Size-based,king_size,King Size,190,160
+BF-PR0085,BF-P022,Plush Velvet Divan Bed,Beds,Size-based,single,Single,160,160
+BF-PR0086,BF-P022,Plush Velvet Divan Bed,Beds,Size-based,small_double,Small Double,180,160
+BF-PR0087,BF-P022,Plush Velvet Divan Bed,Beds,Size-based,double,Double,180,160
+BF-PR0088,BF-P022,Plush Velvet Divan Bed,Beds,Size-based,king_size,King Size,190,160
+BF-PR0089,BF-P023,Linen Fabric Divan Bed,Beds,Size-based,single,Single,130,130
+BF-PR0090,BF-P023,Linen Fabric Divan Bed,Beds,Size-based,small_double,Small Double,150,130
+BF-PR0091,BF-P023,Linen Fabric Divan Bed,Beds,Size-based,double,Double,150,130
+BF-PR0092,BF-P023,Linen Fabric Divan Bed,Beds,Size-based,king_size,King Size,160,130
+BF-PR0093,BF-P024,Suede Divan Bed,Beds,Size-based,single,Single,150,150
+BF-PR0094,BF-P024,Suede Divan Bed,Beds,Size-based,small_double,Small Double,170,150
+BF-PR0095,BF-P024,Suede Divan Bed,Beds,Size-based,double,Double,170,150
+BF-PR0096,BF-P024,Suede Divan Bed,Beds,Size-based,king_size,King Size,180,150
+BF-PR0097,BF-P025,Jacquard Divan Bed,Beds,Size-based,single,Single,150,150
+BF-PR0098,BF-P025,Jacquard Divan Bed,Beds,Size-based,small_double,Small Double,170,150
+BF-PR0099,BF-P025,Jacquard Divan Bed,Beds,Size-based,double,Double,170,150
+BF-PR0100,BF-P025,Jacquard Divan Bed,Beds,Size-based,king_size,King Size,180,150
+BF-PR0101,BF-P026,PVC Divan Bed,Beds,Size-based,single,Single,150,150
+BF-PR0102,BF-P026,PVC Divan Bed,Beds,Size-based,small_double,Small Double,170,150
+BF-PR0103,BF-P026,PVC Divan Bed,Beds,Size-based,double,Double,170,150
+BF-PR0104,BF-P026,PVC Divan Bed,Beds,Size-based,king_size,King Size,180,150
+BF-PR0105,BF-P027,Chenille Divan Bed,Beds,Size-based,single,Single,150,150
+BF-PR0106,BF-P027,Chenille Divan Bed,Beds,Size-based,small_double,Small Double,170,150
+BF-PR0107,BF-P027,Chenille Divan Bed,Beds,Size-based,double,Double,170,150
+BF-PR0108,BF-P027,Chenille Divan Bed,Beds,Size-based,king_size,King Size,180,150
+BF-PR0109,BF-P028,Galaxy,Beds,Size-based,single,Single,230,230
+BF-PR0110,BF-P028,Galaxy,Beds,Size-based,small_double,Small Double,240,230
+BF-PR0111,BF-P028,Galaxy,Beds,Size-based,double,Double,240,230
+BF-PR0112,BF-P028,Galaxy,Beds,Size-based,king_size,King Size,250,230
+BF-PR0113,BF-P029,Hampton Ortho,Beds,Size-based,single,Single,230,230
+BF-PR0114,BF-P029,Hampton Ortho,Beds,Size-based,small_double,Small Double,240,230
+BF-PR0115,BF-P029,Hampton Ortho,Beds,Size-based,double,Double,240,230
+BF-PR0116,BF-P029,Hampton Ortho,Beds,Size-based,king_size,King Size,250,230
+BF-PR0117,BF-P030,Ella 3000,Beds,Size-based,single,Single,270,270
+BF-PR0118,BF-P030,Ella 3000,Beds,Size-based,small_double,Small Double,290,270
+BF-PR0119,BF-P030,Ella 3000,Beds,Size-based,double,Double,290,270
+BF-PR0120,BF-P030,Ella 3000,Beds,Size-based,king_size,King Size,310,270
+BF-PR0121,BF-P031,Newby,Beds,Size-based,single,Single,230,230
+BF-PR0122,BF-P031,Newby,Beds,Size-based,small_double,Small Double,240,230
+BF-PR0123,BF-P031,Newby,Beds,Size-based,double,Double,240,230
+BF-PR0124,BF-P031,Newby,Beds,Size-based,king_size,King Size,250,230
+BF-PR0125,BF-P032,Harmony,Beds,Size-based,single,Single,230,230
+BF-PR0126,BF-P032,Harmony,Beds,Size-based,small_double,Small Double,240,230
+BF-PR0127,BF-P032,Harmony,Beds,Size-based,double,Double,240,230
+BF-PR0128,BF-P032,Harmony,Beds,Size-based,king_size,King Size,250,230
+BF-PR0129,BF-P033,Mirage,Beds,Size-based,single,Single,230,230
+BF-PR0130,BF-P033,Mirage,Beds,Size-based,small_double,Small Double,240,230
+BF-PR0131,BF-P033,Mirage,Beds,Size-based,double,Double,240,230
+BF-PR0132,BF-P033,Mirage,Beds,Size-based,king_size,King Size,250,230
+BF-PR0133,BF-P034,Air Flow 2000,Beds,Size-based,single,Single,250,250
+BF-PR0134,BF-P034,Air Flow 2000,Beds,Size-based,small_double,Small Double,270,250
+BF-PR0135,BF-P034,Air Flow 2000,Beds,Size-based,double,Double,270,250
+BF-PR0136,BF-P034,Air Flow 2000,Beds,Size-based,king_size,King Size,290,250
+BF-PR0137,BF-P035,Divan End Lift Ottoman Bed,Beds,Size-based,single,Single,200,200
+BF-PR0138,BF-P035,Divan End Lift Ottoman Bed,Beds,Size-based,small_double,Small Double,220,200
+BF-PR0139,BF-P035,Divan End Lift Ottoman Bed,Beds,Size-based,double,Double,220,200
+BF-PR0140,BF-P035,Divan End Lift Ottoman Bed,Beds,Size-based,king_size,King Size,240,200
+BF-PR0141,BF-P036,Divan Side Lift Ottoman Bed,Beds,Size-based,single,Single,200,200
+BF-PR0142,BF-P036,Divan Side Lift Ottoman Bed,Beds,Size-based,small_double,Small Double,220,200
+BF-PR0143,BF-P036,Divan Side Lift Ottoman Bed,Beds,Size-based,double,Double,220,200
+BF-PR0144,BF-P036,Divan Side Lift Ottoman Bed,Beds,Size-based,king_size,King Size,240,200
+BF-PR0145,BF-P037,Faux Leather Bed,Beds,Size-based,single,Single,170,170
+BF-PR0146,BF-P037,Faux Leather Bed,Beds,Size-based,small_double,Small Double,190,170
+BF-PR0147,BF-P037,Faux Leather Bed,Beds,Size-based,double,Double,190,170
+BF-PR0148,BF-P037,Faux Leather Bed,Beds,Size-based,king_size,King Size,210,170
+BF-PR0149,BF-P038,Faux Leather Ottoman Bed,Beds,Size-based,single,Single,190,190
+BF-PR0150,BF-P038,Faux Leather Ottoman Bed,Beds,Size-based,small_double,Small Double,210,190
+BF-PR0151,BF-P038,Faux Leather Ottoman Bed,Beds,Size-based,double,Double,210,190
+BF-PR0152,BF-P038,Faux Leather Ottoman Bed,Beds,Size-based,king_size,King Size,230,190
+BF-PR0153,BF-P039,Faux Leather Bed with 2000 Pocket Sprung Mattress,Beds,Size-based,single,Single,290,290
+BF-PR0154,BF-P039,Faux Leather Bed with 2000 Pocket Sprung Mattress,Beds,Size-based,small_double,Small Double,380,290
+BF-PR0155,BF-P039,Faux Leather Bed with 2000 Pocket Sprung Mattress,Beds,Size-based,double,Double,380,290
+BF-PR0156,BF-P039,Faux Leather Bed with 2000 Pocket Sprung Mattress,Beds,Size-based,king_size,King Size,400,290
+BF-PR0157,BF-P040,Faux Leather Bed with Full Memory Foam Mattress,Beds,Size-based,single,Single,260,260
+BF-PR0158,BF-P040,Faux Leather Bed with Full Memory Foam Mattress,Beds,Size-based,small_double,Small Double,350,260
+BF-PR0159,BF-P040,Faux Leather Bed with Full Memory Foam Mattress,Beds,Size-based,double,Double,350,260
+BF-PR0160,BF-P040,Faux Leather Bed with Full Memory Foam Mattress,Beds,Size-based,king_size,King Size,370,260
+BF-PR0161,BF-P041,Timber Slat City Block Metal Bed Frame,Beds,Size-based,single,Single,190,190
+BF-PR0162,BF-P041,Timber Slat City Block Metal Bed Frame,Beds,Size-based,small_double,Small Double,210,190
+BF-PR0163,BF-P041,Timber Slat City Block Metal Bed Frame,Beds,Size-based,double,Double,210,190
+BF-PR0164,BF-P041,Timber Slat City Block Metal Bed Frame,Beds,Size-based,king_size,King Size,230,190
+BF-PR0165,BF-P042,Dallas Metal Rod Bed,Beds,Size-based,single,Single,190,190
+BF-PR0166,BF-P042,Dallas Metal Rod Bed,Beds,Size-based,small_double,Small Double,210,190
+BF-PR0167,BF-P042,Dallas Metal Rod Bed,Beds,Size-based,double,Double,210,190
+BF-PR0168,BF-P042,Dallas Metal Rod Bed,Beds,Size-based,king_size,King Size,230,190
+BF-PR0169,BF-P043,Timber Slat Olivia Bed,Beds,Size-based,single,Single,190,190
+BF-PR0170,BF-P043,Timber Slat Olivia Bed,Beds,Size-based,double,Double,210,190
+BF-PR0171,BF-P044,Alphen Metal Bed,Beds,Size-based,single,Single,190,190
+BF-PR0172,BF-P044,Alphen Metal Bed,Beds,Size-based,double,Double,210,190
+BF-PR0173,BF-P045,Jersey Metal Bed,Beds,Size-based,single,Single,190,190
+BF-PR0174,BF-P045,Jersey Metal Bed,Beds,Size-based,small_double,Small Double,210,190
+BF-PR0175,BF-P045,Jersey Metal Bed,Beds,Size-based,double,Double,210,190
+BF-PR0176,BF-P045,Jersey Metal Bed,Beds,Size-based,king_size,King Size,230,190
+BF-PR0177,BF-P046,Atlanta Metal Bed,Beds,Size-based,single,Single,190,190
+BF-PR0178,BF-P046,Atlanta Metal Bed,Beds,Size-based,small_double,Small Double,210,190
+BF-PR0179,BF-P046,Atlanta Metal Bed,Beds,Size-based,double,Double,210,190
+BF-PR0180,BF-P046,Atlanta Metal Bed,Beds,Size-based,king_size,King Size,230,190
+BF-PR0181,BF-P047,Amazon Pine Wooden Bed,Beds,Size-based,single,Single,190,190
+BF-PR0182,BF-P047,Amazon Pine Wooden Bed,Beds,Size-based,double,Double,210,190
+BF-PR0183,BF-P048,Melanie Pine Wooden Bed,Beds,Size-based,single,Single,190,190
+BF-PR0184,BF-P048,Melanie Pine Wooden Bed,Beds,Size-based,double,Double,210,190
+BF-PR0185,BF-P049,Colorado Pine Wooden Bed,Beds,Size-based,single,Single,190,190
+BF-PR0186,BF-P049,Colorado Pine Wooden Bed,Beds,Size-based,double,Double,210,190
+BF-PR0187,BF-P049,Colorado Pine Wooden Bed,Beds,Size-based,king_size,King Size,230,190
+BF-PR0188,BF-P050,Helsinki Pine Wooden Bed,Beds,Size-based,single,Single,190,190
+BF-PR0189,BF-P050,Helsinki Pine Wooden Bed,Beds,Size-based,double,Double,210,190
+BF-PR0190,BF-P050,Helsinki Pine Wooden Bed,Beds,Size-based,king_size,King Size,230,190
+BF-PR0191,BF-P051,London Single Metal Bunk Bed,Beds,Base price,base,Base,200,200
+BF-PR0192,BF-P052,Paris Trio Sleeper Metal Bunk Bed,Beds,Base price,base,Base,240,240
+BF-PR0193,BF-P053,Oslo Single Metal Bunk Bed,Beds,Base price,base,Base,200,200
+BF-PR0194,BF-P054,Aladdin Trio Sleeper Metal Bunk Bed,Beds,Base price,base,Base,240,240
+BF-PR0195,BF-P055,Sherwood Single Wooden Bunk Bed,Beds,Base price,base,Base,240,240
+BF-PR0196,BF-P056,Alaska Single Wooden Bunk Bed,Beds,Base price,base,Base,240,240
+BF-PR0197,BF-P057,Alaska Trio Sleeper Wooden Bunk Bed,Beds,Base price,base,Base,280,280
+BF-PR0198,BF-P058,Cloud Bed,Beds,Size-based,single,Single,230,230
+BF-PR0199,BF-P058,Cloud Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0200,BF-P058,Cloud Bed,Beds,Size-based,double,Double,250,230
+BF-PR0201,BF-P058,Cloud Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0202,BF-P059,Lopez Wing Bed,Beds,Size-based,single,Single,230,230
+BF-PR0203,BF-P059,Lopez Wing Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0204,BF-P059,Lopez Wing Bed,Beds,Size-based,double,Double,250,230
+BF-PR0205,BF-P059,Lopez Wing Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0206,BF-P060,Windsor Bed,Beds,Size-based,single,Single,230,230
+BF-PR0207,BF-P060,Windsor Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0208,BF-P060,Windsor Bed,Beds,Size-based,double,Double,250,230
+BF-PR0209,BF-P060,Windsor Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0210,BF-P061,Bexley Bed,Beds,Size-based,single,Single,250,250
+BF-PR0211,BF-P061,Bexley Bed,Beds,Size-based,small_double,Small Double,270,250
+BF-PR0212,BF-P061,Bexley Bed,Beds,Size-based,double,Double,270,250
+BF-PR0213,BF-P061,Bexley Bed,Beds,Size-based,king_size,King Size,300,250
+BF-PR0214,BF-P062,Cleo Bed,Beds,Size-based,single,Single,230,230
+BF-PR0215,BF-P062,Cleo Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0216,BF-P062,Cleo Bed,Beds,Size-based,double,Double,250,230
+BF-PR0217,BF-P062,Cleo Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0218,BF-P063,Athens Bed,Beds,Size-based,single,Single,230,230
+BF-PR0219,BF-P063,Athens Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0220,BF-P063,Athens Bed,Beds,Size-based,double,Double,250,230
+BF-PR0221,BF-P063,Athens Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0222,BF-P064,Sydney Bed,Beds,Size-based,single,Single,230,230
+BF-PR0223,BF-P064,Sydney Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0224,BF-P064,Sydney Bed,Beds,Size-based,double,Double,250,230
+BF-PR0225,BF-P064,Sydney Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0226,BF-P065,Montreal Bed,Beds,Size-based,single,Single,230,230
+BF-PR0227,BF-P065,Montreal Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0228,BF-P065,Montreal Bed,Beds,Size-based,double,Double,250,230
+BF-PR0229,BF-P065,Montreal Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0230,BF-P066,Cordoba Bed,Beds,Size-based,single,Single,230,230
+BF-PR0231,BF-P066,Cordoba Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0232,BF-P066,Cordoba Bed,Beds,Size-based,double,Double,250,230
+BF-PR0233,BF-P066,Cordoba Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0234,BF-P067,Chesterfield Bed,Beds,Size-based,single,Single,250,250
+BF-PR0235,BF-P067,Chesterfield Bed,Beds,Size-based,small_double,Small Double,270,250
+BF-PR0236,BF-P067,Chesterfield Bed,Beds,Size-based,double,Double,270,250
+BF-PR0237,BF-P067,Chesterfield Bed,Beds,Size-based,king_size,King Size,300,250
+BF-PR0238,BF-P068,Sterling Bed,Beds,Size-based,single,Single,230,230
+BF-PR0239,BF-P068,Sterling Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0240,BF-P068,Sterling Bed,Beds,Size-based,double,Double,250,230
+BF-PR0241,BF-P068,Sterling Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0242,BF-P069,Perth Bed,Beds,Size-based,single,Single,230,230
+BF-PR0243,BF-P069,Perth Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0244,BF-P069,Perth Bed,Beds,Size-based,double,Double,250,230
+BF-PR0245,BF-P069,Perth Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0246,BF-P070,Rio Bed,Beds,Size-based,single,Single,230,230
+BF-PR0247,BF-P070,Rio Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0248,BF-P070,Rio Bed,Beds,Size-based,double,Double,250,230
+BF-PR0249,BF-P070,Rio Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0250,BF-P071,Peru Bed,Beds,Size-based,single,Single,230,230
+BF-PR0251,BF-P071,Peru Bed,Beds,Size-based,small_double,Small Double,250,230
+BF-PR0252,BF-P071,Peru Bed,Beds,Size-based,double,Double,250,230
+BF-PR0253,BF-P071,Peru Bed,Beds,Size-based,king_size,King Size,280,230
+BF-PR0254,BF-P072,2 Door Wardrobe,Wardrobes,Base price,base,Base,160,160
+BF-PR0255,BF-P073,2 Door Wardrobe with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0256,BF-P074,3 Drawer Bedside Chest,Wardrobes,Base price,base,Base,120,120
+BF-PR0257,BF-P075,3 Drawer Desk,Wardrobes,Base price,base,Base,150,150
+BF-PR0258,BF-P076,4 Drawer Chest,Wardrobes,Base price,base,Base,140,140
+BF-PR0259,BF-P077,5 Drawer Chest,Wardrobes,Base price,base,Base,160,160
+BF-PR0260,BF-P078,Beech Collection 2 Door Complete Wardrobe Set,Wardrobes,Base price,base,Base,160,160
+BF-PR0261,BF-P079,Beech Collection 2 Door Complete Wardrobe Set with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0262,BF-P080,2 Door Wardrobe,Wardrobes,Base price,base,Base,160,160
+BF-PR0263,BF-P081,2 Door Wardrobe with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0264,BF-P082,3 Drawer Bedside Chest,Wardrobes,Base price,base,Base,120,120
+BF-PR0265,BF-P083,3 Drawer Desk,Wardrobes,Base price,base,Base,150,150
+BF-PR0266,BF-P084,4 Drawer Chest,Wardrobes,Base price,base,Base,140,140
+BF-PR0267,BF-P085,5 Drawer Chest,Wardrobes,Base price,base,Base,160,160
+BF-PR0268,BF-P086,Black Collection 2 Door Complete Wardrobe Set,Wardrobes,Base price,base,Base,160,160
+BF-PR0269,BF-P087,Black Collection 2 Door Complete Wardrobe Set with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0270,BF-P088,2 Door Wardrobe,Wardrobes,Base price,base,Base,160,160
+BF-PR0271,BF-P089,2 Door Wardrobe with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0272,BF-P090,3 Drawer Bedside Chest,Wardrobes,Base price,base,Base,120,120
+BF-PR0273,BF-P091,3 Drawer Desk,Wardrobes,Base price,base,Base,150,150
+BF-PR0274,BF-P092,4 Drawer Chest,Wardrobes,Base price,base,Base,140,140
+BF-PR0275,BF-P093,5 Drawer Chest,Wardrobes,Base price,base,Base,160,160
+BF-PR0276,BF-P094,Grey Collection 2 Door Complete Wardrobe Set,Wardrobes,Base price,base,Base,160,160
+BF-PR0277,BF-P095,Grey Collection 2 Door Complete Wardrobe Set with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0278,BF-P096,2 Door Wardrobe,Wardrobes,Base price,base,Base,160,160
+BF-PR0279,BF-P097,2 Door Wardrobe with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0280,BF-P098,3 Drawer Bedside Chest,Wardrobes,Base price,base,Base,120,120
+BF-PR0281,BF-P099,3 Drawer Desk,Wardrobes,Base price,base,Base,150,150
+BF-PR0282,BF-P100,4 Drawer Chest,Wardrobes,Base price,base,Base,140,140
+BF-PR0283,BF-P101,5 Drawer Chest,Wardrobes,Base price,base,Base,160,160
+BF-PR0284,BF-P102,White Collection 2 Door Complete Wardrobe Set,Wardrobes,Base price,base,Base,160,160
+BF-PR0285,BF-P103,White Collection 2 Door Complete Wardrobe Set with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0286,BF-P104,2 Door Wardrobe,Wardrobes,Base price,base,Base,160,160
+BF-PR0287,BF-P105,2 Door Wardrobe with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0288,BF-P106,3 Drawer Bedside Chest,Wardrobes,Base price,base,Base,120,120
+BF-PR0289,BF-P107,3 Drawer Desk,Wardrobes,Base price,base,Base,150,150
+BF-PR0290,BF-P108,4 Drawer Chest,Wardrobes,Base price,base,Base,140,140
+BF-PR0291,BF-P109,5 Drawer Chest,Wardrobes,Base price,base,Base,160,160
+BF-PR0292,BF-P110,Oak Collection 2 Door Complete Wardrobe Set,Wardrobes,Base price,base,Base,160,160
+BF-PR0293,BF-P111,Oak Collection 2 Door Complete Wardrobe Set with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0294,BF-P112,2 Door Wardrobe,Wardrobes,Base price,base,Base,170,170
+BF-PR0295,BF-P113,2 Door Wardrobe with 2 Drawers,Wardrobes,Base price,base,Base,200,200
+BF-PR0296,BF-P114,3 Drawer Bedside Chest,Wardrobes,Base price,base,Base,130,130
+BF-PR0297,BF-P115,3 Drawer Desk,Wardrobes,Base price,base,Base,160,160
+BF-PR0298,BF-P116,4 Drawer Chest,Wardrobes,Base price,base,Base,150,150
+BF-PR0299,BF-P117,5 Drawer Chest,Wardrobes,Base price,base,Base,170,170
+BF-PR0300,BF-P118,Oak with Grey Gloss Collection 2 Door Complete Wardrobe Set,Wardrobes,Base price,base,Base,170,170
+BF-PR0301,BF-P119,Oak with Grey Gloss Collection 2 Door Complete Wardrobe Set with 2 Drawers,Wardrobes,Base price,base,Base,200,200
+BF-PR0302,BF-P120,2 Door Wardrobe,Wardrobes,Base price,base,Base,160,160
+BF-PR0303,BF-P121,2 Door Wardrobe with 2 Drawers,Wardrobes,Base price,base,Base,190,190
+BF-PR0304,BF-P122,3 Drawer Bedside Chest,Wardrobes,Base price,base,Base,120,120
+BF-PR0305,BF-P123,4 Drawer Chest,Wardrobes,Base price,base,Base,150,150
+BF-PR0306,BF-P124,Ava 2 Door Wardrobe Complete Set,Wardrobes,Base price,base,Base,160,160
+BF-PR0307,BF-P125,Ava 2 Door Wardrobe with 2 Drawers Complete Set,Wardrobes,Base price,base,Base,190,190
+BF-PR0308,BF-P126,Alina 2 Door Wardrobe,Wardrobes,Base price,base,Base,170,170
+BF-PR0309,BF-P127,Alina Bedside Table,Wardrobes,Base price,base,Base,130,130
+BF-PR0310,BF-P128,Alina 4 Drawer Chest,Wardrobes,Base price,base,Base,160,160
+BF-PR0311,BF-P129,Alina Complete Wardrobe Set,Wardrobes,Base price,base,Base,290,290
+BF-PR0312,BF-P130,Alina Wardrobe with Bedside Table,Wardrobes,Base price,base,Base,250,250
+BF-PR0313,BF-P131,Alina Wardrobe with 4 Drawer Chest,Wardrobes,Base price,base,Base,270,270
+BF-PR0314,BF-P132,2 Door Wardrobe,Wardrobes,Base price,base,Base,140,140
+BF-PR0315,BF-P133,4 Drawer Chest,Wardrobes,Base price,base,Base,130,130
+BF-PR0316,BF-P134,5 Drawer Chest,Wardrobes,Base price,base,Base,140,140
+BF-PR0317,BF-P135,Bedside Table,Wardrobes,Base price,base,Base,120,120
+BF-PR0318,BF-P136,Full Mirrored 120 cm Wardrobe,Wardrobes,Base price,base,Base,280,280
+BF-PR0319,BF-P137,Full Mirrored 150 cm Wardrobe,Wardrobes,Base price,base,Base,300,300
+BF-PR0320,BF-P138,Full Mirrored 180 cm Wardrobe,Wardrobes,Base price,base,Base,320,320
+BF-PR0321,BF-P139,Full Mirrored 203 cm Wardrobe,Wardrobes,Base price,base,Base,350,350
+BF-PR0322,BF-P140,Full Mirrored 250 cm Wardrobe,Wardrobes,Base price,base,Base,450,450
+BF-PR0323,BF-P141,1 Seater Dylan Sofa,Sofas,Base price,base,Base,230,230
+BF-PR0324,BF-P142,2 Seater Dylan Sofa,Sofas,Base price,base,Base,250,250
+BF-PR0325,BF-P143,3 Seater Dylan Sofa,Sofas,Base price,base,Base,280,280
+BF-PR0326,BF-P144,3+2 Seater Dylan Sofa,Sofas,Base price,base,Base,380,380
+BF-PR0327,BF-P145,2+2 Seater Dylan Sofa,Sofas,Base price,base,Base,360,360
+BF-PR0328,BF-P146,Corner Dylan Sofa,Sofas,Base price,base,Base,380,380
+BF-PR0329,BF-P147,1 Seater Dino Sofa,Sofas,Base price,base,Base,280,280
+BF-PR0330,BF-P148,2 Seater Dino Sofa,Sofas,Base price,base,Base,290,290
+BF-PR0331,BF-P149,3 Seater Dino Sofa,Sofas,Base price,base,Base,320,320
+BF-PR0332,BF-P150,3+2 Seater Dino Sofa,Sofas,Base price,base,Base,500,500
+BF-PR0333,BF-P151,2+2 Seater Dino Sofa,Sofas,Base price,base,Base,480,480
+BF-PR0334,BF-P152,Corner Dino Sofa,Sofas,Base price,base,Base,500,500
+BF-PR0335,BF-P153,1 Seater Shannon Sofa,Sofas,Base price,base,Base,280,280
+BF-PR0336,BF-P154,2 Seater Shannon Sofa,Sofas,Base price,base,Base,290,290
+BF-PR0337,BF-P155,3 Seater Shannon Sofa,Sofas,Base price,base,Base,320,320
+BF-PR0338,BF-P156,3+2 Seater Shannon Sofa,Sofas,Base price,base,Base,500,500
+BF-PR0339,BF-P157,2+2 Seater Shannon Sofa,Sofas,Base price,base,Base,480,480
+BF-PR0340,BF-P158,Shannon Universal Corner Sofa,Sofas,Base price,base,Base,500,500
+BF-PR0341,BF-P159,1 Seater Verona Sofa,Sofas,Base price,base,Base,320,320
+BF-PR0342,BF-P160,2 Seater Verona Sofa,Sofas,Base price,base,Base,340,340
+BF-PR0343,BF-P161,3 Seater Verona Sofa,Sofas,Base price,base,Base,370,370
+BF-PR0344,BF-P162,3+2 Seater Verona Sofa,Sofas,Base price,base,Base,600,600
+BF-PR0345,BF-P163,2+2 Seater Verona Sofa,Sofas,Base price,base,Base,580,580
+BF-PR0346,BF-P164,Verona Universal Corner Sofa,Sofas,Base price,base,Base,600,600
+BF-PR0347,BF-P165,Luca Sofa Bed,Sofa Beds,Base price,base,Base,720,720
+BF-PR0348,BF-P166,Artic Sofa Bed,Sofa Beds,Base price,base,Base,720,720
+BF-PR0349,BF-P167,2 Seater Black Sofa Bed,Sofa Beds,Base price,base,Base,300,300
+BF-PR0350,BF-P168,3 Seater Black Sofa Bed,Sofa Beds,Base price,base,Base,340,340
+BF-PR0351,BF-P169,3+2 Seater Black Sofa Bed,Sofa Beds,Base price,base,Base,540,540
+BF-PR0352,BF-P170,2 Seater Grey Sofa Bed,Sofa Beds,Base price,base,Base,300,300
+BF-PR0353,BF-P171,3 Seater Grey Sofa Bed,Sofa Beds,Base price,base,Base,340,340
+BF-PR0354,BF-P172,3+2 Seater Grey Sofa Bed,Sofa Beds,Base price,base,Base,540,540
+BF-PR0355,BF-P173,Louis Dining Table with 2 Chairs,Dining Tables,Base price,base,Base,240,240
+BF-PR0356,BF-P174,Louis Dining Table with 4 Chairs,Dining Tables,Base price,base,Base,280,280
+BF-PR0357,BF-P175,Louis Dining Table with 6 Chairs,Dining Tables,Base price,base,Base,320,320
+BF-PR0358,BF-P176,Naples Dining Table with Dune Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0359,BF-P176,Naples Dining Table with Dune Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0360,BF-P176,Naples Dining Table with Dune Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0361,BF-P177,Naples Dining Table with Ares Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0362,BF-P177,Naples Dining Table with Ares Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0363,BF-P177,Naples Dining Table with Ares Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0364,BF-P178,Naples Dining Table with Leo Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0365,BF-P178,Naples Dining Table with Leo Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0366,BF-P178,Naples Dining Table with Leo Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0367,BF-P179,Naples Dining Table with Lola Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0368,BF-P179,Naples Dining Table with Lola Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0369,BF-P179,Naples Dining Table with Lola Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0370,BF-P180,New York Dining Table with Dune Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0371,BF-P180,New York Dining Table with Dune Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0372,BF-P180,New York Dining Table with Dune Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0373,BF-P181,New York Dining Table with Ares Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0374,BF-P181,New York Dining Table with Ares Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0375,BF-P181,New York Dining Table with Ares Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0376,BF-P182,New York Dining Table with Leo Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0377,BF-P182,New York Dining Table with Leo Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0378,BF-P182,New York Dining Table with Leo Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0379,BF-P183,New York Dining Table with Lola Chairs,Dining Tables,Set-size based,2_seater,2 Seater,240,240
+BF-PR0380,BF-P183,New York Dining Table with Lola Chairs,Dining Tables,Set-size based,4_seater,4 Seater,280,240
+BF-PR0381,BF-P183,New York Dining Table with Lola Chairs,Dining Tables,Set-size based,6_seater,6 Seater,320,240
+BF-PR0382,BF-P184,Toronto Dining Table with Dune Chairs,Dining Tables,Set-size based,2_seater,2 Seater,250,250
+BF-PR0383,BF-P184,Toronto Dining Table with Dune Chairs,Dining Tables,Set-size based,4_seater,4 Seater,290,250
+BF-PR0384,BF-P185,Toronto Dining Table with Ares Chairs,Dining Tables,Set-size based,2_seater,2 Seater,250,250
+BF-PR0385,BF-P185,Toronto Dining Table with Ares Chairs,Dining Tables,Set-size based,4_seater,4 Seater,290,250
+BF-PR0386,BF-P186,Toronto Dining Table with Leo Chairs,Dining Tables,Set-size based,2_seater,2 Seater,250,250
+BF-PR0387,BF-P186,Toronto Dining Table with Leo Chairs,Dining Tables,Set-size based,4_seater,4 Seater,290,250
+BF-PR0388,BF-P187,Toronto Dining Table with Lola Chairs,Dining Tables,Set-size based,2_seater,2 Seater,250,250
+BF-PR0389,BF-P187,Toronto Dining Table with Lola Chairs,Dining Tables,Set-size based,4_seater,4 Seater,290,250
+BF-PR0390,BF-P188,Black Turkish Dining Table with 4 Chairs,Dining Tables,Base price,base,Base,250,250
+BF-PR0391,BF-P189,Black Turkish Dining Table with 6 Chairs,Dining Tables,Base price,base,Base,290,290
+BF-PR0392,BF-P190,Grey Turkish Dining Table with 4 Chairs,Dining Tables,Base price,base,Base,250,250
+BF-PR0393,BF-P191,Grey Turkish Dining Table with 6 Chairs,Dining Tables,Base price,base,Base,290,290
+BF-PR0394,BF-P192,White Turkish Dining Table with 4 Chairs,Dining Tables,Base price,base,Base,250,250
+BF-PR0395,BF-P193,White Turkish Dining Table with 6 Chairs,Dining Tables,Base price,base,Base,290,290
+BF-PR0396,BF-P194,Bentley Coffee Table,Occasional Furniture,Base price,base,Base,150,150
+BF-PR0397,BF-P195,Hudson Coffee Table,Occasional Furniture,Base price,base,Base,180,180
+BF-PR0398,BF-P196,Luna Coffee Table,Occasional Furniture,Base price,base,Base,160,160
+BF-PR0399,BF-P197,Mimi Media Unit,Occasional Furniture,Base price,base,Base,160,160
+BF-PR0400,BF-P198,Robbie Media Unit Black,Occasional Furniture,Base price,base,Base,180,180
+BF-PR0401,BF-P199,Robbie Media Unit White,Occasional Furniture,Base price,base,Base,180,180

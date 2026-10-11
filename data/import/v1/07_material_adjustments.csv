@@ -1,0 +1,285 @@
+﻿Material Adjustment ID,Product ID,Product Name,Material,Size,Price Adjustment GBP,Notes
+BF-MA0001,BF-P028,Galaxy,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0002,BF-P028,Galaxy,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0003,BF-P028,Galaxy,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0004,BF-P028,Galaxy,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0005,BF-P028,Galaxy,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0006,BF-P028,Galaxy,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0007,BF-P028,Galaxy,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0008,BF-P028,Galaxy,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0009,BF-P028,Galaxy,Linen,Single,0,Additional charge versus base/default material
+BF-MA0010,BF-P028,Galaxy,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0011,BF-P028,Galaxy,Linen,Double,0,Additional charge versus base/default material
+BF-MA0012,BF-P028,Galaxy,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0013,BF-P029,Hampton Ortho,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0014,BF-P029,Hampton Ortho,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0015,BF-P029,Hampton Ortho,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0016,BF-P029,Hampton Ortho,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0017,BF-P029,Hampton Ortho,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0018,BF-P029,Hampton Ortho,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0019,BF-P029,Hampton Ortho,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0020,BF-P029,Hampton Ortho,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0021,BF-P029,Hampton Ortho,Linen,Single,0,Additional charge versus base/default material
+BF-MA0022,BF-P029,Hampton Ortho,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0023,BF-P029,Hampton Ortho,Linen,Double,0,Additional charge versus base/default material
+BF-MA0024,BF-P029,Hampton Ortho,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0025,BF-P030,Ella 3000,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0026,BF-P030,Ella 3000,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0027,BF-P030,Ella 3000,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0028,BF-P030,Ella 3000,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0029,BF-P030,Ella 3000,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0030,BF-P030,Ella 3000,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0031,BF-P030,Ella 3000,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0032,BF-P030,Ella 3000,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0033,BF-P030,Ella 3000,Linen,Single,0,Additional charge versus base/default material
+BF-MA0034,BF-P030,Ella 3000,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0035,BF-P030,Ella 3000,Linen,Double,0,Additional charge versus base/default material
+BF-MA0036,BF-P030,Ella 3000,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0037,BF-P031,Newby,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0038,BF-P031,Newby,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0039,BF-P031,Newby,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0040,BF-P031,Newby,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0041,BF-P031,Newby,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0042,BF-P031,Newby,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0043,BF-P031,Newby,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0044,BF-P031,Newby,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0045,BF-P031,Newby,Linen,Single,0,Additional charge versus base/default material
+BF-MA0046,BF-P031,Newby,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0047,BF-P031,Newby,Linen,Double,0,Additional charge versus base/default material
+BF-MA0048,BF-P031,Newby,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0049,BF-P032,Harmony,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0050,BF-P032,Harmony,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0051,BF-P032,Harmony,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0052,BF-P032,Harmony,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0053,BF-P032,Harmony,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0054,BF-P032,Harmony,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0055,BF-P032,Harmony,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0056,BF-P032,Harmony,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0057,BF-P032,Harmony,Linen,Single,0,Additional charge versus base/default material
+BF-MA0058,BF-P032,Harmony,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0059,BF-P032,Harmony,Linen,Double,0,Additional charge versus base/default material
+BF-MA0060,BF-P032,Harmony,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0061,BF-P033,Mirage,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0062,BF-P033,Mirage,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0063,BF-P033,Mirage,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0064,BF-P033,Mirage,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0065,BF-P033,Mirage,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0066,BF-P033,Mirage,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0067,BF-P033,Mirage,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0068,BF-P033,Mirage,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0069,BF-P033,Mirage,Linen,Single,0,Additional charge versus base/default material
+BF-MA0070,BF-P033,Mirage,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0071,BF-P033,Mirage,Linen,Double,0,Additional charge versus base/default material
+BF-MA0072,BF-P033,Mirage,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0073,BF-P034,Air Flow 2000,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0074,BF-P034,Air Flow 2000,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0075,BF-P034,Air Flow 2000,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0076,BF-P034,Air Flow 2000,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0077,BF-P034,Air Flow 2000,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0078,BF-P034,Air Flow 2000,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0079,BF-P034,Air Flow 2000,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0080,BF-P034,Air Flow 2000,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0081,BF-P034,Air Flow 2000,Linen,Single,0,Additional charge versus base/default material
+BF-MA0082,BF-P034,Air Flow 2000,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0083,BF-P034,Air Flow 2000,Linen,Double,0,Additional charge versus base/default material
+BF-MA0084,BF-P034,Air Flow 2000,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0085,BF-P035,Divan End Lift Ottoman Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0086,BF-P035,Divan End Lift Ottoman Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0087,BF-P035,Divan End Lift Ottoman Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0088,BF-P035,Divan End Lift Ottoman Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0089,BF-P035,Divan End Lift Ottoman Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0090,BF-P035,Divan End Lift Ottoman Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0091,BF-P035,Divan End Lift Ottoman Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0092,BF-P035,Divan End Lift Ottoman Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0093,BF-P035,Divan End Lift Ottoman Bed,Linen,Single,0,Additional charge versus base/default material
+BF-MA0094,BF-P035,Divan End Lift Ottoman Bed,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0095,BF-P035,Divan End Lift Ottoman Bed,Linen,Double,0,Additional charge versus base/default material
+BF-MA0096,BF-P035,Divan End Lift Ottoman Bed,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0097,BF-P035,Divan End Lift Ottoman Bed,Suede,Single,20,Additional charge versus base/default material
+BF-MA0098,BF-P035,Divan End Lift Ottoman Bed,Suede,Small Double,20,Additional charge versus base/default material
+BF-MA0099,BF-P035,Divan End Lift Ottoman Bed,Suede,Double,20,Additional charge versus base/default material
+BF-MA0100,BF-P035,Divan End Lift Ottoman Bed,Suede,King Size,20,Additional charge versus base/default material
+BF-MA0101,BF-P036,Divan Side Lift Ottoman Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0102,BF-P036,Divan Side Lift Ottoman Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0103,BF-P036,Divan Side Lift Ottoman Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0104,BF-P036,Divan Side Lift Ottoman Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0105,BF-P036,Divan Side Lift Ottoman Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0106,BF-P036,Divan Side Lift Ottoman Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0107,BF-P036,Divan Side Lift Ottoman Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0108,BF-P036,Divan Side Lift Ottoman Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0109,BF-P036,Divan Side Lift Ottoman Bed,Linen,Single,0,Additional charge versus base/default material
+BF-MA0110,BF-P036,Divan Side Lift Ottoman Bed,Linen,Small Double,0,Additional charge versus base/default material
+BF-MA0111,BF-P036,Divan Side Lift Ottoman Bed,Linen,Double,0,Additional charge versus base/default material
+BF-MA0112,BF-P036,Divan Side Lift Ottoman Bed,Linen,King Size,0,Additional charge versus base/default material
+BF-MA0113,BF-P036,Divan Side Lift Ottoman Bed,Suede,Single,20,Additional charge versus base/default material
+BF-MA0114,BF-P036,Divan Side Lift Ottoman Bed,Suede,Small Double,20,Additional charge versus base/default material
+BF-MA0115,BF-P036,Divan Side Lift Ottoman Bed,Suede,Double,20,Additional charge versus base/default material
+BF-MA0116,BF-P036,Divan Side Lift Ottoman Bed,Suede,King Size,20,Additional charge versus base/default material
+BF-MA0117,BF-P058,Cloud Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0118,BF-P058,Cloud Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0119,BF-P058,Cloud Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0120,BF-P058,Cloud Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0121,BF-P058,Cloud Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0122,BF-P058,Cloud Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0123,BF-P058,Cloud Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0124,BF-P058,Cloud Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0125,BF-P058,Cloud Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0126,BF-P058,Cloud Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0127,BF-P058,Cloud Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0128,BF-P058,Cloud Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0129,BF-P059,Lopez Wing Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0130,BF-P059,Lopez Wing Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0131,BF-P059,Lopez Wing Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0132,BF-P059,Lopez Wing Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0133,BF-P059,Lopez Wing Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0134,BF-P059,Lopez Wing Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0135,BF-P059,Lopez Wing Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0136,BF-P059,Lopez Wing Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0137,BF-P059,Lopez Wing Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0138,BF-P059,Lopez Wing Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0139,BF-P059,Lopez Wing Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0140,BF-P059,Lopez Wing Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0141,BF-P060,Windsor Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0142,BF-P060,Windsor Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0143,BF-P060,Windsor Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0144,BF-P060,Windsor Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0145,BF-P060,Windsor Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0146,BF-P060,Windsor Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0147,BF-P060,Windsor Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0148,BF-P060,Windsor Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0149,BF-P060,Windsor Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0150,BF-P060,Windsor Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0151,BF-P060,Windsor Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0152,BF-P060,Windsor Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0153,BF-P061,Bexley Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0154,BF-P061,Bexley Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0155,BF-P061,Bexley Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0156,BF-P061,Bexley Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0157,BF-P061,Bexley Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0158,BF-P061,Bexley Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0159,BF-P061,Bexley Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0160,BF-P061,Bexley Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0161,BF-P061,Bexley Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0162,BF-P061,Bexley Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0163,BF-P061,Bexley Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0164,BF-P061,Bexley Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0165,BF-P062,Cleo Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0166,BF-P062,Cleo Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0167,BF-P062,Cleo Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0168,BF-P062,Cleo Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0169,BF-P062,Cleo Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0170,BF-P062,Cleo Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0171,BF-P062,Cleo Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0172,BF-P062,Cleo Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0173,BF-P062,Cleo Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0174,BF-P062,Cleo Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0175,BF-P062,Cleo Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0176,BF-P062,Cleo Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0177,BF-P063,Athens Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0178,BF-P063,Athens Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0179,BF-P063,Athens Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0180,BF-P063,Athens Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0181,BF-P063,Athens Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0182,BF-P063,Athens Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0183,BF-P063,Athens Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0184,BF-P063,Athens Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0185,BF-P063,Athens Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0186,BF-P063,Athens Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0187,BF-P063,Athens Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0188,BF-P063,Athens Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0189,BF-P064,Sydney Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0190,BF-P064,Sydney Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0191,BF-P064,Sydney Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0192,BF-P064,Sydney Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0193,BF-P064,Sydney Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0194,BF-P064,Sydney Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0195,BF-P064,Sydney Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0196,BF-P064,Sydney Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0197,BF-P064,Sydney Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0198,BF-P064,Sydney Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0199,BF-P064,Sydney Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0200,BF-P064,Sydney Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0201,BF-P065,Montreal Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0202,BF-P065,Montreal Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0203,BF-P065,Montreal Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0204,BF-P065,Montreal Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0205,BF-P065,Montreal Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0206,BF-P065,Montreal Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0207,BF-P065,Montreal Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0208,BF-P065,Montreal Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0209,BF-P065,Montreal Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0210,BF-P065,Montreal Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0211,BF-P065,Montreal Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0212,BF-P065,Montreal Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0213,BF-P066,Cordoba Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0214,BF-P066,Cordoba Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0215,BF-P066,Cordoba Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0216,BF-P066,Cordoba Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0217,BF-P066,Cordoba Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0218,BF-P066,Cordoba Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0219,BF-P066,Cordoba Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0220,BF-P066,Cordoba Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0221,BF-P066,Cordoba Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0222,BF-P066,Cordoba Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0223,BF-P066,Cordoba Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0224,BF-P066,Cordoba Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0225,BF-P067,Chesterfield Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0226,BF-P067,Chesterfield Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0227,BF-P067,Chesterfield Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0228,BF-P067,Chesterfield Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0229,BF-P067,Chesterfield Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0230,BF-P067,Chesterfield Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0231,BF-P067,Chesterfield Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0232,BF-P067,Chesterfield Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0233,BF-P067,Chesterfield Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0234,BF-P067,Chesterfield Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0235,BF-P067,Chesterfield Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0236,BF-P067,Chesterfield Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0237,BF-P068,Sterling Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0238,BF-P068,Sterling Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0239,BF-P068,Sterling Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0240,BF-P068,Sterling Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0241,BF-P068,Sterling Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0242,BF-P068,Sterling Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0243,BF-P068,Sterling Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0244,BF-P068,Sterling Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0245,BF-P068,Sterling Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0246,BF-P068,Sterling Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0247,BF-P068,Sterling Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0248,BF-P068,Sterling Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0249,BF-P069,Perth Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0250,BF-P069,Perth Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0251,BF-P069,Perth Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0252,BF-P069,Perth Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0253,BF-P069,Perth Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0254,BF-P069,Perth Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0255,BF-P069,Perth Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0256,BF-P069,Perth Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0257,BF-P069,Perth Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0258,BF-P069,Perth Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0259,BF-P069,Perth Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0260,BF-P069,Perth Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0261,BF-P070,Rio Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0262,BF-P070,Rio Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0263,BF-P070,Rio Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0264,BF-P070,Rio Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0265,BF-P070,Rio Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0266,BF-P070,Rio Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0267,BF-P070,Rio Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0268,BF-P070,Rio Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0269,BF-P070,Rio Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0270,BF-P070,Rio Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0271,BF-P070,Rio Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0272,BF-P070,Rio Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
+BF-MA0273,BF-P071,Peru Bed,Crush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0274,BF-P071,Peru Bed,Crush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0275,BF-P071,Peru Bed,Crush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0276,BF-P071,Peru Bed,Crush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0277,BF-P071,Peru Bed,Plush Velvet,Single,20,Additional charge versus base/default material
+BF-MA0278,BF-P071,Peru Bed,Plush Velvet,Small Double,20,Additional charge versus base/default material
+BF-MA0279,BF-P071,Peru Bed,Plush Velvet,Double,20,Additional charge versus base/default material
+BF-MA0280,BF-P071,Peru Bed,Plush Velvet,King Size,20,Additional charge versus base/default material
+BF-MA0281,BF-P071,Peru Bed,Linen Fabric,Single,0,Additional charge versus base/default material
+BF-MA0282,BF-P071,Peru Bed,Linen Fabric,Small Double,0,Additional charge versus base/default material
+BF-MA0283,BF-P071,Peru Bed,Linen Fabric,Double,0,Additional charge versus base/default material
+BF-MA0284,BF-P071,Peru Bed,Linen Fabric,King Size,0,Additional charge versus base/default material
