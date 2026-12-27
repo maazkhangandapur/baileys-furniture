@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { Suspense } from "react";
 
 import { Breadcrumbs } from "@/components/catalogue/breadcrumbs";
@@ -21,15 +22,17 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-async function CheckoutContent({
-  orderPlacementEnabled,
-  orderProtection,
-  turnstileBypass,
-}: Readonly<{
-  orderPlacementEnabled: boolean;
-  orderProtection: PublicOrderProtectionConfig | null;
-  turnstileBypass: boolean;
-}>) {
+async function CheckoutContent() {
+  await connection();
+
+  const orderPlacementEnabled = isOrderPlacementEnabled();
+  const orderProtection: PublicOrderProtectionConfig | null =
+    orderPlacementEnabled ? getPublicOrderProtectionConfig() : null;
+  const turnstileBypass =
+    process.env.NODE_ENV === "development" ||
+    process.env.TURNSTILE_BYPASS_DEV === "true" ||
+    process.env.NEXT_PUBLIC_TURNSTILE_BYPASS_DEV === "true";
+
   let initialGuest: Partial<GuestCheckoutDetails> | undefined;
   let isAuthenticated = false;
 
@@ -59,15 +62,6 @@ async function CheckoutContent({
 }
 
 export default function CheckoutPage() {
-  const orderPlacementEnabled = isOrderPlacementEnabled();
-  const orderProtection = orderPlacementEnabled
-    ? getPublicOrderProtectionConfig()
-    : null;
-  const turnstileBypass =
-    process.env.NODE_ENV === "development" ||
-    process.env.TURNSTILE_BYPASS_DEV === "true" ||
-    process.env.NEXT_PUBLIC_TURNSTILE_BYPASS_DEV === "true";
-
   return (
     <main className="min-h-[80vh] bg-[#FAF7F2]">
       {/* British Heritage Green Top Header Band */}
@@ -105,11 +99,7 @@ export default function CheckoutPage() {
               </p>
             }
           >
-            <CheckoutContent
-              orderPlacementEnabled={orderPlacementEnabled}
-              orderProtection={orderProtection}
-              turnstileBypass={turnstileBypass}
-            />
+            <CheckoutContent />
           </Suspense>
         </Container>
       </section>
