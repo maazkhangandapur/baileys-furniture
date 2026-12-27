@@ -1,0 +1,88 @@
+import "server-only";
+
+import type { Json } from "@/types/database";
+import { OrderPersistenceError } from "./errors";
+import { toSafeOrderConfirmation } from "./foundation";
+import type {
+  AtomicOrderCreateResult,
+  AtomicOrderRepository,
+  PreparedOrderTransaction,
+} from "./server";
+import { createOrderBackendClient } from "./database.server";
+
+type RpcFailure = Readonly<{ code?: string; message?: string }>;
+
+function persistenceFailure(error: RpcFailure | null): never {
+  if (
+    error?.code === "PT409" &&
+    error.message?.includes("ORDER_IDEMPOTENCY_CONFLICT")
+  ) {
+    throw new OrderPersistenceError(
+      "IDEMPOTENCY_CONFLICT",
+      "This request key was already used for different order details.",
+    );
+  }
+  if (
+    error?.code === "PT409" &&
+    (error.message?.includes("ORDER_CATALOGUE_CHANGED") ||
+      error.message?.includes("ORDER_DELIVERY_CHANGED"))
+  ) {
+    throw new OrderPersistenceError(
+      "CATALOGUE_CHANGED",
+      "The basket changed while the order was being placed.",
+    );
+  }
+  throw new OrderPersistenceError(
+    "PERSISTENCE_UNAVAILABLE",
+    "Order storage is temporarily unavailable.",
+  );
+}
+
+export class SupabaseAtomicOrderRepository implements AtomicOrderRepository {
+  async createAtomically(
+    prepared: PreparedOrderTransaction,
+  ): Promise<AtomicOrderCreateResult> {
+    let result;
+    try {
+      result = await createOrderBackendClient()
+        .rpc("create_cod_order", {
+          p_idempotency_key_hash: prepared.idempotencyKeyHash,
+          p_request_fingerprint: prepared.requestFingerprint,
+          p_snapshot: prepared.snapshot as unknown as Json,
+        })
+        .single();
+    } catch {
+      return persistenceFailure(null);
+    }
+
+    if (result.error || !result.data) persistenceFailure(result.error);
+    const row = result.data;
+    if (
+      (row.outcome !== "created" && row.outcome !== "replayed") ||
+      !/^BF-[0-9A-F]{4}(?:-[0-9A-F]{4}){3}$/.test(row.order_reference) ||
+      row.status !== "new" ||
+      !Number.isSafeInteger(row.order_payment_total_pence) ||
+      !Number.isSafeInteger(row.assembly_total_pence)
+    ) {
+      return persistenceFailure(null);
+    }
+
+    return {
+      outcome: row.outcome,
+      confirmation: toSafeOrderConfirmation({
+        orderReference: row.order_reference,
+        status: row.status,
+        orderPaymentTotalPence: row.order_payment_total_pence,
+        assemblyTotalPence: row.assembly_total_pence,
+      }),
+    };
+  }
+}
+
+const repository = new SupabaseAtomicOrderRepository();
+
+export function createOrderAtomically(
+  prepared: PreparedOrderTransaction,
+): Promise<AtomicOrderCreateResult> {
+  return repository.createAtomically(prepared);
+}

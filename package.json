@@ -7,16 +7,35 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test \"tests/*.test.mjs\"",
+    "test:catalogue-access": "node --test tests/catalogue-access.contract.test.mjs",
+    "test:storefront-routes": "node --experimental-strip-types --test tests/storefront-routes.test.mjs",
+    "test:pricing": "node --experimental-strip-types --test tests/pricing-engine.test.mjs",
+    "test:addon-applicability": "node --experimental-strip-types --test tests/shared-addon-applicability.test.mjs",
+    "test:product-configurator": "node --experimental-strip-types --test tests/product-configurator.test.mjs",
+    "test:basket": "node --experimental-strip-types --test tests/basket.test.mjs",
+    "test:checkout": "node --experimental-strip-types --test tests/checkout.test.mjs",
+    "test:delivery-zones": "node --experimental-strip-types --test tests/delivery-zones.test.mjs",
+    "test:orders": "node --experimental-strip-types --test tests/orders-foundation.test.mjs tests/order-placement.test.mjs",
+    "smoke:catalogue-live": "node --experimental-strip-types scripts/catalogue-access/live-smoke.mjs",
+    "smoke:storefront-live": "node scripts/catalogue-access/storefront-smoke.mjs",
     "catalogue:dry-run": "node scripts/catalogue-import/dry-run.mjs",
     "catalogue:generate-sql": "node scripts/catalogue-import/generate-initial-sql.mjs",
     "catalogue:validate-sql": "node scripts/catalogue-import/generate-initial-sql.mjs --check"
   },
   "dependencies": {
+    "@react-email/components": "^1.0.12",
+    "@react-email/render": "^2.2.0",
+    "@stripe/react-stripe-js": "^7.0.1",
+    "@stripe/stripe-js": "^10.2.1",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.117.3",
-    "next": "16.4.0",
+    "next": "16.5.0",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "resend": "^6.37.0",
+    "stripe": "^23.1.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4",
@@ -25,7 +44,7 @@
     "@types/react-dom": "^19",
     "csv-parse": "^7.0.3",
     "eslint": "^9",
-    "eslint-config-next": "16.4.0",
+    "eslint-config-next": "16.5.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
