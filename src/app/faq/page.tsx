@@ -10,7 +10,7 @@ import { buildFaqPageJsonLd, serializeJsonLd } from "@/lib/seo/json-ld";
 export const metadata: Metadata = buildInfoPageMetadata({
   title: "Frequently Asked Questions | Baileys Furniture",
   description:
-    "Answers on UK furniture delivery from £10, 1:00 PM – 11:00 PM delivery windows, Stripe card & COD payments, UK bed dimensions, warranties, and returns.",
+    "Answers on UK furniture delivery from £10, 1:00 PM – 11:00 PM delivery windows, Stripe card & digital wallet payments, UK bed dimensions, warranties, and returns.",
   path: "/faq/",
 });
 
@@ -88,13 +88,13 @@ const FAQ_GROUPS: readonly FaqGroup[] = [
     ],
   },
   {
-    id: "ordering-payments-cod",
-    title: "Ordering, Payments & Cash on Delivery",
+    id: "ordering-payments",
+    title: "Ordering & Online Payments",
     items: [
       {
         question: "How do I place an order and which payment methods are accepted?",
         schemaAnswer:
-          "You can order online via baileysfurniture.co.uk checkout using Visa/Mastercard card payments processed securely by Stripe (with 3D Secure), or Cash on Delivery (COD) on eligible products and UK postcodes.",
+          "You can order online via baileysfurniture.co.uk checkout using Visa, Mastercard, Apple Pay, or Google Pay processed securely by Stripe (with 3D Secure).",
         renderAnswer: () => (
           <>
             Order directly through our{" "}
@@ -104,9 +104,8 @@ const FAQ_GROUPS: readonly FaqGroup[] = [
             >
               online checkout
             </Link>{" "}
-            using Visa or Mastercard securely via Stripe (with 3D Secure), or{" "}
-            <strong>Cash on Delivery (COD)</strong> on eligible items and UK
-            postcodes.
+            using Visa, Mastercard, Apple Pay, or Google Pay processed securely
+            via Stripe (with full 3D Secure authentication).
           </>
         ),
       },
@@ -282,7 +281,7 @@ export default function FAQPage() {
       <div className="space-y-10 text-sm leading-7 text-[#2C2926]/90">
         <p>
           Answers covering UK delivery from &pound;10, arrival time windows,
-          online Card &amp; Cash on Delivery checkout, UK bed dimensions,
+          online Card &amp; Digital Wallet checkout, UK bed dimensions,
           warranties, and returns. Need help right away? Call{" "}
           <a
             href={UK_LEGAL_CONFIG.supportPhoneHref}

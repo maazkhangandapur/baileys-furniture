@@ -458,7 +458,9 @@ export function validateProductDetailsInput(
     );
   }
 
-  if (typeof raw.cod_eligible !== "boolean") {
+  const cod_eligible =
+    raw.cod_eligible === undefined ? false : raw.cod_eligible;
+  if (typeof cod_eligible !== "boolean") {
     throw new Error("COD eligibility must be a boolean.");
   }
 
@@ -484,6 +486,6 @@ export function validateProductDetailsInput(
     faq_prompts,
     technical_notes,
     availability,
-    cod_eligible: raw.cod_eligible,
+    cod_eligible,
   };
 }

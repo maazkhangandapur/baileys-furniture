@@ -369,16 +369,14 @@ export function BasketPage() {
 
         {validation ? (
           <div className="mt-5 rounded-2xl border border-[#D5CEC2] bg-[#EFEAE0]/70 p-4 text-sm leading-6 text-[#3D3832]">
-            {validation.paymentState === "cod_eligible" ? (
-              <p>All current basket items are eligible for Cash on Delivery.</p>
-            ) : validation.paymentState === "advance_payment_only" ? (
+            {validation.readyForCheckout ? (
               <p>
-                Cash on Delivery is not available because at least one item requires
-                advance payment. This basket will not be split automatically.
+                Ready for secure online checkout via Visa, Mastercard, Apple Pay,
+                or Google Pay (Stripe).
               </p>
-            ) : validation.paymentState === "not_ready" ? (
+            ) : (
               <p>Resolve or remove invalid items before this basket can proceed.</p>
-            ) : null}
+            )}
           </div>
         ) : null}
 
@@ -401,8 +399,8 @@ export function BasketPage() {
           </button>
         )}
         <p id="checkout-boundary-note" className="mt-3 text-xs leading-5 text-[#5C5751]">
-          Review your delivery eligibility, floor handling, and payment options
-          (Card or Cash on Delivery where eligible) on the next step.
+          Review your delivery eligibility, floor handling, and secure Card /
+          Digital Wallet payment on the next step.
         </p>
       </aside>
     </div>

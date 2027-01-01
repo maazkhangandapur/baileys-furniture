@@ -32,7 +32,7 @@ export function HomeFeaturedSection({ items }: HomeFeaturedSectionProps) {
             </h2>
             <p className="mt-2 max-w-xl text-xs sm:text-sm leading-relaxed text-[#3D3832]">
               Configure sizes, fabrics, and optional room assembly with
-              transparent GBP pricing and Cash on Delivery options.
+              transparent GBP pricing and secure online checkout.
             </p>
           </div>
 

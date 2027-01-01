@@ -149,22 +149,10 @@ function requireOrderablePayment(
       "The basket, customer details, or delivery address is not ready for an order.",
     );
   }
-  if (request.paymentMethod === "card") {
-    return;
-  }
-  if (preview.payment.method === "advance_payment_required") {
-    preparationError(
-      "PAYMENT_INTEGRATION_UNAVAILABLE",
-      "Advance-payment orders cannot be accepted until payment integration is available.",
-    );
-  }
-  if (
-    preview.payment.method !== "cod_available" ||
-    request.paymentMethod !== "cash_on_delivery"
-  ) {
+  if (request.paymentMethod !== "card") {
     preparationError(
       "CASH_ON_DELIVERY_NOT_AVAILABLE",
-      "The requested payment method is not available for this order.",
+      "Cash on Delivery is not available. Please complete card payment at checkout.",
     );
   }
 }
@@ -298,14 +286,13 @@ export function buildOrderSnapshotDraft(
 
   return {
     order: {
-      status: request.paymentMethod === "card" ? "confirmed" : "new",
+      status: "confirmed",
       paymentRequirement:
         preview.payment.method === "advance_payment_required"
           ? "advance_payment_required"
           : "cod_eligible",
-      paymentMethod: request.paymentMethod,
-      paymentState:
-        request.paymentMethod === "card" ? "paid" : "pending_collection",
+      paymentMethod: "card",
+      paymentState: "paid",
       currencyCode: "GBP",
       customerFullName: request.guest.fullName.trim(),
       customerEmail: request.guest.email.trim().toLowerCase(),

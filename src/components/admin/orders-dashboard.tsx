@@ -436,8 +436,10 @@ export function OrdersDashboard({
             {formatPence(metrics.totalOrderRevenue)}
           </p>
           <p className="mt-1 text-xs text-neutral-600">
-            Card: {formatPence(metrics.totalCardRevenue)} • COD:{" "}
-            {formatPence(metrics.totalCodRevenue)}
+            Stripe Card &amp; Wallets: {formatPence(metrics.totalCardRevenue)}
+            {metrics.totalCodRevenue > 0
+              ? ` • Legacy COD: ${formatPence(metrics.totalCodRevenue)}`
+              : ""}
           </p>
         </div>
 

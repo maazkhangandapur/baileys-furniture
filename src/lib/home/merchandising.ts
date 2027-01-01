@@ -238,7 +238,6 @@ export function selectFeaturedHomeProducts(
       const aHasImage = a.primaryImageUrl ? 1 : 0;
       const bHasImage = b.primaryImageUrl ? 1 : 0;
       if (aHasImage !== bHasImage) return bHasImage - aHasImage;
-      if (a.cod_eligible !== b.cod_eligible) return a.cod_eligible ? -1 : 1;
       return a.name.localeCompare(b.name);
     });
   }

@@ -10,31 +10,19 @@ const IDEMPOTENCY_KEY_PATTERN =
 
 export const MAX_ORDER_REQUEST_BODY_CHARACTERS = 100_000;
 
-export type RequestedOrderPaymentMethod = "cash_on_delivery" | "card";
+export type RequestedOrderPaymentMethod = "card";
 
 export type OrderCreationRequest = CheckoutPreviewRequest &
   Readonly<{
     idempotencyKey: string;
     paymentMethod: RequestedOrderPaymentMethod;
-    paymentIntentId?: string;
+    paymentIntentId: string;
   }>;
-
-export type OrderSubmissionRequest = Readonly<{
-  order: OrderCreationRequest;
-  turnstileToken: string;
-}>;
 
 export class InvalidOrderCreationRequestError extends Error {
   constructor(message: string) {
     super(message);
     this.name = "InvalidOrderCreationRequestError";
-  }
-}
-
-export class InvalidTurnstileTokenError extends Error {
-  constructor(message: string) {
-    super(message);
-    this.name = "InvalidTurnstileTokenError";
   }
 }
 
@@ -75,16 +63,12 @@ export function parseOrderCreationRequest(value: unknown): OrderCreationRequest 
   ) {
     invalid("A version 4 UUID idempotency key is required.");
   }
-  if (
-    value.paymentMethod !== "cash_on_delivery" &&
-    value.paymentMethod !== "card"
-  ) {
-    invalid("Only Cash on Delivery and Card orders are supported.");
+  if (value.paymentMethod !== "card") {
+    invalid("Only Card / Online orders are supported.");
   }
   if (
-    value.paymentMethod === "card" &&
-    (typeof value.paymentIntentId !== "string" ||
-      !/^pi_[a-zA-Z0-9]+$/.test(value.paymentIntentId))
+    typeof value.paymentIntentId !== "string" ||
+    !/^pi_[a-zA-Z0-9]+$/.test(value.paymentIntentId)
   ) {
     invalid("A valid paymentIntentId is required for card orders.");
   }
@@ -108,32 +92,7 @@ export function parseOrderCreationRequest(value: unknown): OrderCreationRequest 
   return {
     ...checkout,
     idempotencyKey: value.idempotencyKey.toLowerCase(),
-    paymentMethod: value.paymentMethod,
-    ...(typeof value.paymentIntentId === "string"
-      ? { paymentIntentId: value.paymentIntentId.trim() }
-      : {}),
-  };
-}
-
-export function parseOrderSubmissionRequest(value: unknown): OrderSubmissionRequest {
-  if (!isRecord(value)) invalid("The order request must be a JSON object.");
-
-  const token = value.turnstileToken;
-  if (typeof token !== "string" || token.length === 0) {
-    throw new InvalidTurnstileTokenError(
-      "Complete the anti-bot verification before placing the order.",
-    );
-  }
-  if (token.length > 2048 || /[\u0000-\u0020\u007f]/.test(token)) {
-    throw new InvalidTurnstileTokenError(
-      "The anti-bot verification response is invalid.",
-    );
-  }
-
-  const orderValue = { ...value };
-  delete orderValue.turnstileToken;
-  return {
-    order: parseOrderCreationRequest(orderValue),
-    turnstileToken: token,
+    paymentMethod: "card",
+    paymentIntentId: value.paymentIntentId.trim(),
   };
 }

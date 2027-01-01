@@ -96,7 +96,6 @@ function serializeDetailsDraft(params: {
   slug: string;
   subcategoryCollection: string;
   availability: ProductAvailability;
-  codEligible: boolean;
   robotsDirective: RobotsDirective;
   shortDescription: string;
   fullDescription: string;
@@ -174,7 +173,6 @@ export function ProductEditorForm({
   const [availability, setAvailability] = useState<ProductAvailability>(
     initialProduct.availability,
   );
-  const [codEligible, setCodEligible] = useState(initialProduct.cod_eligible);
   const [robotsDirective, setRobotsDirective] = useState<RobotsDirective>(
     initialProduct.robots_directive === "noindex,follow"
       ? "noindex,follow"
@@ -229,7 +227,6 @@ export function ProductEditorForm({
     slug,
     subcategoryCollection,
     availability,
-    codEligible,
     robotsDirective,
     shortDescription,
     fullDescription,
@@ -447,7 +444,7 @@ export function ProductEditorForm({
         faq_prompts: serializeProductFaqEntries(faqRows),
         technical_notes: technicalNotes.trim() || null,
         availability,
-        cod_eligible: codEligible,
+        cod_eligible: initialProduct.cod_eligible,
       });
 
       if (!result.success) {
@@ -469,7 +466,6 @@ export function ProductEditorForm({
           slug: nextSlug,
           subcategoryCollection,
           availability,
-          codEligible,
           robotsDirective,
           shortDescription,
           fullDescription,
@@ -523,7 +519,6 @@ export function ProductEditorForm({
           slug,
           subcategoryCollection,
           availability,
-          codEligible,
           robotsDirective: nextRobots,
           shortDescription,
           fullDescription,
@@ -1630,22 +1625,6 @@ export function ProductEditorForm({
                 <option value="out_of_stock">Out of Stock</option>
               </select>
             </div>
-
-            <label
-              htmlFor="product-cod-eligible"
-              className="flex cursor-pointer items-center gap-2.5 rounded-xl border border-[#EFEAE0] bg-[#FAF7F2] px-3.5 py-2.5 text-sm font-medium text-[#141F1A]"
-            >
-              <input
-                id="product-cod-eligible"
-                form="product-editor-form"
-                name="cod_eligible"
-                type="checkbox"
-                checked={codEligible}
-                onChange={(e) => setCodEligible(e.target.checked)}
-                className="h-4 w-4 rounded border-[#D5CEC2] text-[#192721] focus:ring-[#192721]"
-              />
-              <span>Cash on Delivery (COD) Eligible</span>
-            </label>
 
             {/* Dirty summary + Save triggers */}
             <div className="space-y-2.5 border-t border-[#EFEAE0] pt-3">

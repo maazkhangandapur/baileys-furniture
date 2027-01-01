@@ -120,16 +120,11 @@ export function ProductGallery({
 
         {/* Trust Badges Overlay */}
         <div className="absolute top-3 left-3 z-10 flex flex-wrap gap-2">
-          {codEligible ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2B4336] px-3 py-1 text-xs font-medium text-white shadow-sm">
-              <span className="size-1.5 rounded-full bg-emerald-300 animate-pulse" />
-              Cash on Delivery Available
-            </span>
-          ) : (
+          {!codEligible ? (
             <span className="inline-flex items-center rounded-full bg-[#8C5E35] px-3 py-1 text-xs font-medium text-white shadow-sm">
               Made to Order
             </span>
-          )}
+          ) : null}
           {availability === "out_of_stock" ? (
             <span className="inline-flex items-center rounded-full bg-neutral-900/80 px-3 py-1 text-xs font-medium text-white backdrop-blur-xs">
               Currently Unavailable

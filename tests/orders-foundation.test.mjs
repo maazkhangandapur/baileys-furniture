@@ -29,7 +29,8 @@ const productId = "30000000-0000-4000-8000-000000000001";
 function orderRequest(overrides = {}) {
   return {
     idempotencyKey: "40000000-0000-4000-8000-000000000001",
-    paymentMethod: "cash_on_delivery",
+    paymentMethod: "card",
+    paymentIntentId: "pi_3Lxxxx1234567890abcdef",
     lines: [
       {
         productCode: "BF-P020",
@@ -188,11 +189,19 @@ test("future order input is bounded to identifiers, customer data, and a v4 idem
     idempotencyKey: request.idempotencyKey.toLowerCase(),
   });
   assert.throws(
+    () => parseOrderCreationRequest({ ...request, paymentMethod: "cash_on_delivery" }),
+    InvalidOrderCreationRequestError,
+  );
+  assert.throws(
     () => parseOrderCreationRequest({ ...request, paymentMethod: "crypto" }),
     InvalidOrderCreationRequestError,
   );
   assert.throws(
     () => parseOrderCreationRequest({ ...request, paymentMethod: "online" }),
+    InvalidOrderCreationRequestError,
+  );
+  assert.throws(
+    () => parseOrderCreationRequest({ ...request, paymentIntentId: "invalid" }),
     InvalidOrderCreationRequestError,
   );
   assert.throws(
@@ -203,6 +212,9 @@ test("future order input is bounded to identifiers, customer data, and a v4 idem
 
 test("authoritative snapshots retain identifiers and exclude assembly from website payment", () => {
   const snapshot = buildOrderSnapshotDraft(orderRequest(), checkoutPreview());
+  assert.equal(snapshot.order.status, "confirmed");
+  assert.equal(snapshot.order.paymentMethod, "card");
+  assert.equal(snapshot.order.paymentState, "paid");
   assert.equal(snapshot.order.merchandiseSubtotalPence, 29_000);
   assert.equal(snapshot.order.floorHandlingChargePence, 3_000);
   assert.equal(snapshot.order.orderPaymentTotalPence, 32_000);
@@ -227,36 +239,36 @@ test("authoritative snapshots retain identifiers and exclude assembly from websi
   assert.equal(snapshot.items[0].assembly.totalChargePence, 4_000);
 });
 
-test("COD is accepted only for an all-COD basket and advance payment stays disabled", () => {
-  assert.doesNotThrow(() =>
-    buildOrderSnapshotDraft(orderRequest(), checkoutPreview()),
+test("Card payment is accepted across valid checkout previews and non-card methods are rejected", () => {
+  const standardDraft = buildOrderSnapshotDraft(orderRequest(), checkoutPreview());
+  assert.equal(standardDraft.order.paymentMethod, "card");
+  assert.equal(standardDraft.order.paymentRequirement, "cod_eligible");
+
+  const advanceDraft = buildOrderSnapshotDraft(
+    orderRequest(),
+    checkoutPreview({
+      payment: {
+        ...checkoutPreview().payment,
+        basketState: "advance_payment_only",
+        method: "advance_payment_required",
+      },
+    }),
   );
-  assert.throws(
-    () =>
-      buildOrderSnapshotDraft(
-        orderRequest(),
-        checkoutPreview({
-          payment: {
-            ...checkoutPreview().payment,
-            basketState: "advance_payment_only",
-            method: "advance_payment_required",
-          },
-        }),
-      ),
-    (error) =>
-      error instanceof OrderPreparationError &&
-      error.code === "PAYMENT_INTEGRATION_UNAVAILABLE",
-  );
-  assert.throws(
-    () =>
-      buildOrderSnapshotDraft(
-        orderRequest({ paymentMethod: "online" }),
-        checkoutPreview(),
-      ),
-    (error) =>
-      error instanceof OrderPreparationError &&
-      error.code === "CASH_ON_DELIVERY_NOT_AVAILABLE",
-  );
+  assert.equal(advanceDraft.order.paymentMethod, "card");
+  assert.equal(advanceDraft.order.paymentRequirement, "advance_payment_required");
+
+  for (const rejectedMethod of ["cash_on_delivery", "online"]) {
+    assert.throws(
+      () =>
+        buildOrderSnapshotDraft(
+          orderRequest({ paymentMethod: rejectedMethod }),
+          checkoutPreview(),
+        ),
+      (error) =>
+        error instanceof OrderPreparationError &&
+        error.code === "CASH_ON_DELIVERY_NOT_AVAILABLE",
+    );
+  }
 });
 
 test("invalid configuration, stock, delivery, and totals cannot produce a draft", () => {

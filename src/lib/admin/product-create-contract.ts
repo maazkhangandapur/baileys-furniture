@@ -346,7 +346,9 @@ export function validateCreateProductInput(
     );
   }
 
-  if (typeof raw.cod_eligible !== "boolean") {
+  const cod_eligible =
+    raw.cod_eligible === undefined ? false : raw.cod_eligible;
+  if (typeof cod_eligible !== "boolean") {
     throw new Error("COD eligibility must be a boolean.");
   }
 
@@ -463,7 +465,7 @@ export function validateCreateProductInput(
     from_price_pence,
     initialPrices,
     availability: rawAvailability,
-    cod_eligible: raw.cod_eligible,
+    cod_eligible,
     short_description,
     full_description,
     dimensions,

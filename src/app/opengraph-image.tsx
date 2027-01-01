@@ -169,7 +169,7 @@ export default function OpenGraphImage() {
                 marginRight: 16,
               }}
             >
-              Cash on Delivery Available
+              Secure Stripe Checkout
             </div>
             <div
               style={{

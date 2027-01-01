@@ -212,7 +212,7 @@ test("Home page exports metadata, uses cached storefront loaders, renders luxury
   assert.match(homeSource, /buildWebsiteJsonLd/);
 
   assert.match(headerSource, /UK Delivery from £10/);
-  assert.match(headerSource, /Cash on Delivery &amp; Card Accepted/);
+  assert.match(headerSource, /Card &amp; Digital Wallets Accepted/);
   assert.doesNotMatch(headerSource, /Free Delivery on Eligible UK Postcodes/);
 });
 
@@ -240,7 +240,8 @@ test("RootLayout and globals.css configure Cormorant_Garamond + Plus_Jakarta_San
   assert.match(globalsSrc, /--font-sans/);
 
   assert.match(assuranceSrc, /01 · Nationwide Dispatch/);
-  assert.match(assuranceSrc, /02 · Flexible Checkout/);
+  assert.match(assuranceSrc, /02 · Protected Checkout/);
+  assert.match(assuranceSrc, /Card &amp; Digital Wallets/);
   assert.match(assuranceSrc, /03 · Craftsmanship Cover/);
   assert.match(assuranceSrc, /04 · UK Care &amp; Returns/);
   assert.match(assuranceSrc, /\/track-order\//);

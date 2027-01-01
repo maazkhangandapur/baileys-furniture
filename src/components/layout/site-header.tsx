@@ -220,7 +220,7 @@ export function SiteHeader() {
               aria-hidden="true"
             />
             <span className="font-medium text-[#E8E4DC]">
-              UK Delivery from £10 · Cash on Delivery &amp; Card Accepted
+              UK Delivery from £10 · Card &amp; Digital Wallets Accepted
             </span>
             <span
               className="hidden text-[#E8E4DC]/40 sm:inline"

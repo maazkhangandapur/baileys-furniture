@@ -530,7 +530,7 @@ export function CategoryFilterSidebar({
         </div>
       )}
 
-      {/* 7. Availability & Cash On Delivery */}
+      {/* 7. Availability */}
       <div className="space-y-2.5">
         <label className="flex cursor-pointer items-center justify-between rounded-lg border border-[#D5CEC2] bg-[#FAF7F2] px-3 py-2 text-xs transition-colors hover:border-[#192721]">
           <span className="font-medium text-[#141F1A]">In Stock Only</span>
@@ -543,23 +543,6 @@ export function CategoryFilterSidebar({
               checked={Boolean(activeFilters.inStock)}
               onChange={(e) =>
                 navigateFilters({ inStock: e.target.checked ? true : undefined })
-              }
-              className="h-4 w-4 rounded-sm border-[#D5CEC2] text-[#192721] accent-[#192721] focus:ring-[#192721]"
-            />
-          </div>
-        </label>
-
-        <label className="flex cursor-pointer items-center justify-between rounded-lg border border-[#D5CEC2] bg-[#FAF7F2] px-3 py-2 text-xs transition-colors hover:border-[#192721]">
-          <span className="font-medium text-[#141F1A]">Cash on Delivery</span>
-          <div className="flex items-center gap-2">
-            <span className="text-[10px] text-[#5C5751]">
-              ({facets.codCount})
-            </span>
-            <input
-              type="checkbox"
-              checked={Boolean(activeFilters.cod)}
-              onChange={(e) =>
-                navigateFilters({ cod: e.target.checked ? true : undefined })
               }
               className="h-4 w-4 rounded-sm border-[#D5CEC2] text-[#192721] accent-[#192721] focus:ring-[#192721]"
             />
@@ -890,20 +873,6 @@ export function ActiveFilterChips({
         </span>
       )}
 
-      {activeFilters.cod && (
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D5CEC2] bg-[#EFEAE0] px-3 py-1 text-xs font-medium text-[#141F1A] shadow-2xs">
-          <span>Cash on Delivery</span>
-          <button
-            type="button"
-            onClick={() => removeFilter("cod")}
-            className="text-[#5C5751] hover:text-[#141F1A]"
-            aria-label="Remove cash on delivery filter"
-          >
-            ✕
-          </button>
-        </span>
-      )}
-
       <button
         type="button"
         onClick={clearAll}
@@ -925,6 +894,5 @@ function countActiveFilters(filters: CategoryFilterState): number {
   if (filters.minPrice !== undefined) count++;
   if (filters.maxPrice !== undefined) count++;
   if (filters.inStock) count++;
-  if (filters.cod) count++;
   return count;
 }

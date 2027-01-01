@@ -298,10 +298,8 @@ test("checkout UI and endpoint keep PII ephemeral and have no order/payment side
   assert.match(component, /AbortController/);
   assert.match(component, /Online ordering temporarily paused/);
   assert.match(component, /<button type="button" disabled/);
-  assert.match(
-    component,
-    /Cash on Delivery, so payment would be made when the order is delivered/,
-  );
+  assert.match(component, /Card \/ Online Payment/);
+  assert.doesNotMatch(component, /Place Cash on Delivery order/);
   assert.doesNotMatch(component, /Phase 5A|payment-provider integration|gateway/i);
   assert.doesNotMatch(component, /[ÂÃâ]/);
   assert.doesNotMatch(component, /localStorage/);

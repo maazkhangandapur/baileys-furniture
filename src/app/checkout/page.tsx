@@ -7,9 +7,7 @@ import { GuestCheckout } from "@/components/checkout/guest-checkout";
 import { Container } from "@/components/ui/container";
 import type { GuestCheckoutDetails } from "@/lib/checkout/contract";
 import {
-  getPublicOrderProtectionConfig,
   isOrderPlacementEnabled,
-  type PublicOrderProtectionConfig,
 } from "@/lib/orders/config.server";
 import { getCustomerCheckoutDefaults } from "@/lib/orders/customer-orders.server";
 import { absoluteSiteUrl } from "@/lib/site-url";
@@ -26,12 +24,6 @@ async function CheckoutContent() {
   await connection();
 
   const orderPlacementEnabled = isOrderPlacementEnabled();
-  const orderProtection: PublicOrderProtectionConfig | null =
-    orderPlacementEnabled ? getPublicOrderProtectionConfig() : null;
-  const turnstileBypass =
-    process.env.NODE_ENV === "development" ||
-    process.env.TURNSTILE_BYPASS_DEV === "true" ||
-    process.env.NEXT_PUBLIC_TURNSTILE_BYPASS_DEV === "true";
 
   let initialGuest: Partial<GuestCheckoutDetails> | undefined;
   let isAuthenticated = false;
@@ -53,8 +45,6 @@ async function CheckoutContent() {
   return (
     <GuestCheckout
       orderPlacementEnabled={orderPlacementEnabled}
-      orderProtection={orderProtection}
-      turnstileBypass={turnstileBypass}
       initialGuest={initialGuest}
       isAuthenticated={isAuthenticated}
     />
@@ -85,7 +75,8 @@ export default function CheckoutPage() {
           </h1>
           <p className="mt-2 max-w-xl text-sm text-[#DCD6CA]">
             Enter your delivery details for instant postcode eligibility,
-            authoritative server totals, and Card or Cash on Delivery payment.
+            authoritative server totals, and secure Card or Digital Wallet
+            payment.
           </p>
         </Container>
       </header>

@@ -8,7 +8,7 @@ import { buildInfoPageMetadata } from "@/lib/seo/info-page-metadata";
 export const metadata: Metadata = buildInfoPageMetadata({
   title: "Terms & Conditions | Baileys Furniture",
   description:
-    "UK Terms & Conditions for Baileys Furniture Ltd (Company No. 13690145): online orders, Stripe & Cash on Delivery, UK delivery windows, and 2-year pocket sprung mattress warranty.",
+    "UK Terms & Conditions for Baileys Furniture Ltd (Company No. 13690145): online orders, Stripe Card & Wallet payments, UK delivery windows, and 2-year pocket sprung mattress warranty.",
   path: "/terms/",
 });
 
@@ -97,7 +97,7 @@ export default function TermsPage() {
               Track Your Order
             </Link>
             . Your order constitutes an offer to purchase subject to stock
-            availability, postcode delivery zone validation, and payment or COD
+            availability, postcode delivery zone validation, and online payment
             verification. A binding contract forms once we confirm dispatch or
             accept your order for fulfilment.
           </p>
@@ -106,7 +106,7 @@ export default function TermsPage() {
             an item is unexpectedly out of stock, your UK postcode falls outside
             our serviceable delivery network, verification checks fail, or an
             obvious pricing/specification error occurs (with any pre-paid Stripe
-            card charge refunded in full promptly).
+            card or wallet charge refunded in full promptly).
           </p>
         </section>
 
@@ -115,7 +115,7 @@ export default function TermsPage() {
             id="terms-pricing-payment"
             className="font-serif text-lg sm:text-xl font-bold text-[#1A1816]"
           >
-            3. GBP Pricing &amp; Payment (Stripe Card &amp; Cash on Delivery)
+            3. GBP Pricing &amp; Payment (Stripe Card &amp; Digital Wallets)
           </h2>
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li>
@@ -125,15 +125,10 @@ export default function TermsPage() {
               order submission.
             </li>
             <li>
-              <strong>Online Card Payments (Stripe):</strong> Card transactions
-              are processed securely in GBP via Stripe (including 3D Secure / SCA
+              <strong>Online Card &amp; Wallet Payments (Stripe):</strong> All
+              transactions are processed securely in GBP via Stripe using Visa,
+              Mastercard, Apple Pay, or Google Pay (including 3D Secure / SCA
               bank verification) at the point you place your order.
-            </li>
-            <li>
-              <strong>Cash on Delivery (COD):</strong> Where your basket items
-              and UK postcode qualify for Cash on Delivery, payment is due in
-              full in cash directly to the delivery driver on arrival before
-              goods are handed over.
             </li>
           </ul>
         </section>

@@ -25,7 +25,7 @@ export const metadata: Metadata = buildInfoPageMetadata({
   title:
     "Baileys Furniture | Handcrafted British Beds, Sofas, Mattresses & Wardrobes",
   description:
-    "Shop handcrafted British beds, pocket sprung mattresses, corner sofas, sofa beds, dining sets, and wardrobes. UK delivery from £10 with Cash on Delivery & Stripe card checkout.",
+    "Shop handcrafted British beds, pocket sprung mattresses, corner sofas, sofa beds, dining sets, and wardrobes. UK delivery from £10 with secure Stripe card & digital wallet checkout.",
   path: "/",
 });
 

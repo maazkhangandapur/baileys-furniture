@@ -1,9 +1,8 @@
 import {
   InvalidOrderCreationRequestError,
-  InvalidTurnstileTokenError,
   MAX_ORDER_REQUEST_BODY_CHARACTERS,
   isOrderRequestBodyTooLarge,
-  parseOrderSubmissionRequest,
+  parseOrderCreationRequest,
   type OrderCreationRequest,
 } from "./contract.ts";
 import {
@@ -16,7 +15,6 @@ import {
   type SafeOrderConfirmation,
 } from "./foundation.ts";
 import type { AtomicOrderCreateResult } from "./server.ts";
-import type { TurnstileVerificationResult } from "./turnstile-verification.ts";
 
 class OrderBodyTooLargeError extends Error {}
 
@@ -33,7 +31,6 @@ export type OrderPostDependencies = Readonly<{
     sessionId: string,
     idempotencyKey: string,
   ) => Promise<OrderPostRateLimitResult>;
-  verifyTurnstile: (token: string) => Promise<TurnstileVerificationResult>;
   consumeCustomerRateLimit: (email: string) => Promise<OrderPostRateLimitResult>;
   placeOrder: (
     request: OrderCreationRequest,
@@ -177,7 +174,7 @@ export async function handleOrderPost(
     if (isOrderRequestBodyTooLarge(rawBody)) {
       return failure("INVALID_REQUEST", "The request is too large.", 413);
     }
-    const submission = parseOrderSubmissionRequest(JSON.parse(rawBody));
+    const order = parseOrderCreationRequest(JSON.parse(rawBody));
     const sessionId = await dependencies.verifySession(request);
     if (!sessionId) {
       return failure(
@@ -190,38 +187,20 @@ export async function handleOrderPost(
     const preVerificationLimit =
       await dependencies.consumePreVerificationRateLimits(
         sessionId,
-        submission.order.idempotencyKey,
+        order.idempotencyKey,
       );
     if (!preVerificationLimit.allowed) {
       return rateLimited(preVerificationLimit.retryAfterSeconds);
     }
 
-    const turnstile = await dependencies.verifyTurnstile(
-      submission.turnstileToken,
-    );
-    if (turnstile.status === "unavailable") {
-      return failure(
-        "ORDER_PROTECTION_UNAVAILABLE",
-        "Order verification is temporarily unavailable. Please try again later.",
-        503,
-      );
-    }
-    if (turnstile.status !== "valid") {
-      return failure(
-        "HUMAN_VERIFICATION_FAILED",
-        "The anti-bot verification was not accepted. Complete a new challenge and try again.",
-        403,
-      );
-    }
-
     const customerLimit = await dependencies.consumeCustomerRateLimit(
-      submission.order.guest.email,
+      order.guest.email,
     );
     if (!customerLimit.allowed) {
       return rateLimited(customerLimit.retryAfterSeconds);
     }
 
-    const result = await dependencies.placeOrder(submission.order, sessionId);
+    const result = await dependencies.placeOrder(order, sessionId);
     return success(result.confirmation, result.outcome);
   } catch (error) {
     if (error instanceof OrderBodyTooLargeError) {
@@ -233,9 +212,6 @@ export async function handleOrderPost(
         "The request body is not valid JSON.",
         400,
       );
-    }
-    if (error instanceof InvalidTurnstileTokenError) {
-      return failure("HUMAN_VERIFICATION_REQUIRED", error.message, 403);
     }
     if (error instanceof InvalidOrderCreationRequestError) {
       return failure("INVALID_REQUEST", error.message, 400);

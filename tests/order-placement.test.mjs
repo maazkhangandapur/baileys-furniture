@@ -14,9 +14,9 @@ const optionValueId = "20000000-0000-4000-8000-000000000001";
 
 function validBody(overrides = {}) {
   return {
-    turnstileToken: "valid-turnstile-token",
     idempotencyKey: "40000000-0000-4000-8000-000000000001",
-    paymentMethod: "cash_on_delivery",
+    paymentMethod: "card",
+    paymentIntentId: "pi_3Lxxxx1234567890abcdef",
     lines: [
       {
         productCode: "BF-P020",
@@ -60,13 +60,12 @@ function dependencies(overrides = {}) {
     expectedOrigin,
     verifySession: async () => "signed-session-id",
     consumePreVerificationRateLimits: async () => ({ allowed: true, retryAfterSeconds: 60 }),
-    verifyTurnstile: async () => ({ status: "valid" }),
     consumeCustomerRateLimit: async () => ({ allowed: true, retryAfterSeconds: 60 }),
     placeOrder: async () => ({
       outcome: "created",
       confirmation: {
         orderReference: "BF-A1B2-C3D4-E5F6-0123",
-        status: "new",
+        status: "confirmed",
         orderPaymentTotalPence: 32_000,
         assemblyTotalPence: 4_000,
       },
@@ -91,7 +90,7 @@ test("feature gate defaults to a non-revealing disabled endpoint", async () => {
   assert.equal(touched, false);
 });
 
-test("successful COD placement returns only the safe committed confirmation", async () => {
+test("successful card order placement returns only the safe committed confirmation", async () => {
   let received;
   const response = await handleOrderPost(
     post(),
@@ -104,7 +103,8 @@ test("successful COD placement returns only the safe committed confirmation", as
   );
   assert.equal(response.status, 201);
   const payload = await response.json();
-  assert.equal(received.paymentMethod, "cash_on_delivery");
+  assert.equal(received.paymentMethod, "card");
+  assert.equal(received.paymentIntentId, "pi_3Lxxxx1234567890abcdef");
   assert.deepEqual(Object.keys(payload.confirmation).sort(), [
     "assemblyTotalPence",
     "orderPaymentTotalPence",
@@ -113,14 +113,20 @@ test("successful COD placement returns only the safe committed confirmation", as
   ]);
   assert.doesNotMatch(
     JSON.stringify(payload),
-    /Alex|example\.test|Example Street|07123|40000000|valid-turnstile-token/,
+    /Alex|example\.test|Example Street|07123|40000000|pi_3Lxxxx/,
   );
 });
 
-test("invalid customer shapes and non-COD payment input never reach persistence", async () => {
+test("invalid customer shapes and non-card payment input never reach persistence", async () => {
+  const withoutPaymentIntent = validBody();
+  delete withoutPaymentIntent.paymentIntentId;
+
   for (const body of [
     validBody({ guest: { ...validBody().guest, unexpected: "field" } }),
+    validBody({ paymentMethod: "cash_on_delivery" }),
     validBody({ paymentMethod: "online" }),
+    withoutPaymentIntent,
+    validBody({ turnstileToken: "legacy-field" }),
     validBody({ clientTotalPence: 1 }),
   ]) {
     let placed = false;
@@ -138,59 +144,21 @@ test("invalid customer shapes and non-COD payment input never reach persistence"
   }
 });
 
-test("missing, invalid and unavailable human verification fails closed", async () => {
-  let placed = false;
-  const withoutToken = validBody();
-  delete withoutToken.turnstileToken;
-  const missing = await handleOrderPost(
-    post(withoutToken),
-    dependencies({
-      placeOrder: async () => {
-        placed = true;
-        return dependencies().placeOrder();
-      },
-    }),
-  );
-  assert.equal(missing.status, 403);
-  assert.equal((await missing.json()).error.code, "HUMAN_VERIFICATION_REQUIRED");
-
-  const forged = await handleOrderPost(
-    post(),
-    dependencies({
-      verifyTurnstile: async () => ({ status: "invalid" }),
-      placeOrder: async () => {
-        placed = true;
-        return dependencies().placeOrder();
-      },
-    }),
-  );
-  assert.equal(forged.status, 403);
-  assert.equal((await forged.json()).error.code, "HUMAN_VERIFICATION_FAILED");
-
-  const unavailable = await handleOrderPost(
-    post(),
-    dependencies({ verifyTurnstile: async () => ({ status: "unavailable" }) }),
-  );
-  assert.equal(unavailable.status, 503);
-  assert.equal((await unavailable.json()).error.code, "ORDER_PROTECTION_UNAVAILABLE");
-  assert.equal(placed, false);
-});
-
 test("signed session and post-verification email limits are mandatory", async () => {
-  let verified = false;
+  let rateChecked = false;
   const noSession = await handleOrderPost(
     post(),
     dependencies({
       verifySession: async () => null,
-      verifyTurnstile: async () => {
-        verified = true;
-        return { status: "valid" };
+      consumePreVerificationRateLimits: async () => {
+        rateChecked = true;
+        return { allowed: true, retryAfterSeconds: 60 };
       },
     }),
   );
   assert.equal(noSession.status, 403);
   assert.equal((await noSession.json()).error.code, "ORDER_SESSION_REQUIRED");
-  assert.equal(verified, false);
+  assert.equal(rateChecked, false);
 
   const emailDenied = await handleOrderPost(
     post(),
@@ -273,11 +241,6 @@ test("origin and byte-size checks reject abusive requests before persistence", a
 test("same-key concurrent submissions can return one creation and safe replays", async () => {
   let inserts = 0;
   let committed;
-  const verifiedTokens = [];
-  const verifyTurnstile = async (token) => {
-    verifiedTokens.push(token);
-    return { status: "valid" };
-  };
   const placeOrder = async () => {
     if (!committed) {
       committed = (async () => {
@@ -292,24 +255,19 @@ test("same-key concurrent submissions can return one creation and safe replays",
   };
   const responses = await Promise.all([
     handleOrderPost(
-      post(validBody({ turnstileToken: "concurrent-token-1" })),
-      dependencies({ placeOrder, verifyTurnstile }),
+      post(),
+      dependencies({ placeOrder }),
     ),
     handleOrderPost(
-      post(validBody({ turnstileToken: "concurrent-token-2" })),
-      dependencies({ placeOrder, verifyTurnstile }),
+      post(),
+      dependencies({ placeOrder }),
     ),
     handleOrderPost(
-      post(validBody({ turnstileToken: "concurrent-token-3" })),
-      dependencies({ placeOrder, verifyTurnstile }),
+      post(),
+      dependencies({ placeOrder }),
     ),
   ]);
   assert.equal(inserts, 1);
-  assert.deepEqual(verifiedTokens.sort(), [
-    "concurrent-token-1",
-    "concurrent-token-2",
-    "concurrent-token-3",
-  ]);
   assert.deepEqual(responses.map((response) => response.status).sort(), [200, 200, 201]);
 });
 

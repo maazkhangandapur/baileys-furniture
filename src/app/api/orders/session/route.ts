@@ -12,9 +12,7 @@ const SESSION_RATE_WINDOW_MS = 60_000;
 
 function resolveExpectedOrigin(request: Request): string {
   const origin = request.headers.get("origin");
-  const isDev =
-    process.env.NODE_ENV === "development" ||
-    process.env.TURNSTILE_BYPASS_DEV === "true";
+  const isDev = process.env.NODE_ENV === "development";
   if (
     isDev &&
     origin &&

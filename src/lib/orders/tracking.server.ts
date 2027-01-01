@@ -110,7 +110,7 @@ export async function getPublicOrderTracking(
   return {
     orderReference: data.order_reference,
     status: data.status as OrderStatus,
-    paymentMethod: (data.payment_method as OrderPaymentMethod) ?? "cash_on_delivery",
+    paymentMethod: (data.payment_method as OrderPaymentMethod) ?? "card",
     paymentState: (data.payment_state as OrderPaymentState) ?? "pending_collection",
     customerFirstName: firstName,
     deliveryTownCity: data.delivery_town_city,

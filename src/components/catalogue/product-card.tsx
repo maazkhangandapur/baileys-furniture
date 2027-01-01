@@ -61,16 +61,11 @@ export function ProductCard({ item, activeFilters }: ProductCardProps) {
 
           {/* Badges Overlay */}
           <div className="absolute top-2.5 left-2.5 z-10 flex flex-wrap gap-1 sm:top-3 sm:left-3">
-            {product.cod_eligible ? (
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#2B4336] px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium tracking-wide text-white shadow-xs">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" />
-                COD Available
-              </span>
-            ) : (
+            {!product.cod_eligible ? (
               <span className="inline-flex items-center rounded-full bg-[#8C5E35] px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium tracking-wide text-white shadow-xs">
                 Made to Order
               </span>
-            )}
+            ) : null}
             {product.availability === "out_of_stock" ? (
               <span className="inline-flex items-center rounded-full bg-neutral-900/80 px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium tracking-wide text-white backdrop-blur-xs">
                 Out of Stock

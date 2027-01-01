@@ -27,13 +27,17 @@ function formatPence(pence: number): string {
 function formatPaymentMethod(
   method: OrderSnapshotDraft["order"]["paymentMethod"],
 ): string {
-  return method === "card" ? "Card (Stripe)" : "Cash on Delivery (COD)";
+  return (method as string) === "cash_on_delivery"
+    ? "Cash on Delivery (COD)"
+    : "Card / Wallet (Stripe)";
 }
 
 function formatPaymentState(
   state: OrderSnapshotDraft["order"]["paymentState"],
 ): string {
-  return state === "paid" ? "Paid" : "Pending Collection";
+  return (state as string) === "pending_collection"
+    ? "Pending Collection"
+    : "Paid";
 }
 
 export function AdminOrderAlertEmail({

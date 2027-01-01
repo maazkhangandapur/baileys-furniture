@@ -69,7 +69,7 @@ export default async function AdminOrdersPage() {
               Customer Orders
             </h1>
             <p className="mt-2 text-sm text-neutral-600">
-              Inspect incoming Card and Cash on Delivery orders, delivery addresses, floor handling logistics, and line items.
+              Inspect incoming Stripe card &amp; digital wallet orders, delivery addresses, floor handling logistics, and line items.
             </p>
           </div>
 

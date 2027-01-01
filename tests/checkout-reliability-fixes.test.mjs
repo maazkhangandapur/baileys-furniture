@@ -120,22 +120,16 @@ test("next.config.ts CSP allows Stripe telemetry origins m.stripe.network and r.
   }
 });
 
-test("checkout UI and Turnstile handle post-charge retry, redirect_status=processing, expiry reset, and tracking links", () => {
+test("checkout UI handles post-charge retry, redirect_status=processing, orderSessionReady, and tracking links", () => {
   const checkout = readFile("src/components/checkout/guest-checkout.tsx");
   assert.match(checkout, /succeededPaymentIntentId/);
   assert.match(checkout, /paidOrderRecovery/);
   assert.match(checkout, /Retry Order Confirmation \(No Additional Charge\)/);
   assert.match(checkout, /redirectParams\.redirectStatus === "processing"/);
   assert.match(checkout, /Payment processing — Ref:/);
-  assert.match(checkout, /disabled=\{placing \|\| loading \|\| !orderSessionReady \|\| !turnstileToken\}/);
+  assert.match(checkout, /disabled=\{placing \|\| loading \|\| !orderSessionReady\}/);
   assert.match(checkout, /href=\{`\/track-order\/\?ref=\$\{encodeURIComponent\(confirmation\.orderReference\)\}`\}/);
   assert.match(checkout, /pendingRedirect \|\|[\s\S]*processingRedirect \|\|[\s\S]*paidOrderRecovery/);
-
-  const turnstile = readFile("src/components/checkout/turnstile-widget.tsx");
-  assert.match(turnstile, /refreshExpiredToken/);
-  assert.match(turnstile, /"expired-callback":\s*refreshExpiredToken/);
-  assert.match(turnstile, /"timeout-callback":\s*refreshExpiredToken/);
-  assert.match(turnstile, /window\.turnstile\.reset\(widgetId\.current\)/);
 
   const statusEmail = readFile("src/lib/email/templates/order-status-update.tsx");
   const confirmEmail = readFile("src/lib/email/templates/order-confirmation.tsx");

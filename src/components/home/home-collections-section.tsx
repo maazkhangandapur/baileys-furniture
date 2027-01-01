@@ -156,8 +156,8 @@ export function HomeCollectionsSection({
                 Looking for a Specific Size or Finish?
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-[#DCD6CA]">
-                Filter by UK bed size, upholstery colour, or Cash on Delivery
-                eligibility across every handcrafted range.
+                Filter by UK bed size, upholstery colour, material, or stock
+                availability across every handcrafted range.
               </p>
             </div>
 

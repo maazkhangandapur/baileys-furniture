@@ -118,7 +118,7 @@ test("all 4 UK legal & info pages exist with canonical metadata, compliance copy
 
   // UK Terms & Conditions coverage
   assert.match(termsSrc, /Consumer Rights Act 2015/);
-  assert.match(termsSrc, /Cash on Delivery/);
+  assert.match(termsSrc, /Stripe Card &amp; Digital Wallets/);
   assert.match(termsSrc, /1:00 PM/);
   assert.match(termsSrc, /11:00 PM/);
   assert.match(termsSrc, /1-hour same-day ETA/);

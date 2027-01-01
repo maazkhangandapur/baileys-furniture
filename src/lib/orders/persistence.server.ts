@@ -44,28 +44,21 @@ export class SupabaseAtomicOrderRepository implements AtomicOrderRepository {
     paymentIntentId?: string,
     userId?: string | null,
   ): Promise<AtomicOrderCreateResult> {
+    if (!paymentIntentId) {
+      return persistenceFailure(null);
+    }
+
     let result;
     try {
-      if (paymentIntentId) {
-        result = await createOrderBackendClient()
-          .rpc("create_card_order", {
-            p_idempotency_key_hash: prepared.idempotencyKeyHash,
-            p_request_fingerprint: prepared.requestFingerprint,
-            p_snapshot: prepared.snapshot as unknown as Json,
-            p_payment_intent_id: paymentIntentId,
-            p_user_id: userId ?? null,
-          })
-          .single();
-      } else {
-        result = await createOrderBackendClient()
-          .rpc("create_cod_order", {
-            p_idempotency_key_hash: prepared.idempotencyKeyHash,
-            p_request_fingerprint: prepared.requestFingerprint,
-            p_snapshot: prepared.snapshot as unknown as Json,
-            p_user_id: userId ?? null,
-          })
-          .single();
-      }
+      result = await createOrderBackendClient()
+        .rpc("create_card_order", {
+          p_idempotency_key_hash: prepared.idempotencyKeyHash,
+          p_request_fingerprint: prepared.requestFingerprint,
+          p_snapshot: prepared.snapshot as unknown as Json,
+          p_payment_intent_id: paymentIntentId,
+          p_user_id: userId ?? null,
+        })
+        .single();
     } catch {
       return persistenceFailure(null);
     }

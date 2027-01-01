@@ -77,7 +77,6 @@ export function NewProductForm({ categories }: NewProductFormProps) {
 
   const [availability, setAvailability] =
     useState<ProductAvailability>("available");
-  const [codEligible, setCodEligible] = useState(true);
   const [robotsDirective, setRobotsDirective] =
     useState<RobotsDirective>("index,follow");
 
@@ -188,7 +187,7 @@ export function NewProductForm({ categories }: NewProductFormProps) {
         pricing_basis: pricingBasis,
         initialPrices,
         availability,
-        cod_eligible: codEligible,
+        cod_eligible: false,
         robots_directive: robotsDirective,
         short_description: shortDescription,
         full_description: fullDescription,
@@ -546,21 +545,6 @@ export function NewProductForm({ categories }: NewProductFormProps) {
                 <option value="noindex,follow">noindex,follow</option>
               </select>
             </div>
-
-            <label
-              htmlFor="new-product-cod"
-              className="flex cursor-pointer items-center gap-2.5 rounded-xl border border-[#EFEAE0] bg-[#FAF7F2] px-3.5 py-2.5 text-sm font-medium text-[#141F1A]"
-            >
-              <input
-                id="new-product-cod"
-                name="cod_eligible"
-                type="checkbox"
-                checked={codEligible}
-                onChange={(e) => setCodEligible(e.target.checked)}
-                className="h-4 w-4 rounded border-[#D5CEC2] text-[#192721] focus:ring-[#192721]"
-              />
-              <span>Cash on Delivery (COD) Eligible</span>
-            </label>
 
             <div className="space-y-3 border-t border-[#EFEAE0] pt-3">
               <button

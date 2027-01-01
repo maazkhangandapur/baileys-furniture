@@ -42,8 +42,9 @@ const legalPolicyLinks = [
 const paymentMethods = [
   "Visa",
   "Mastercard",
+  "Apple Pay",
+  "Google Pay",
   "Stripe",
-  "Cash on Delivery",
 ];
 
 export function SiteFooter() {
@@ -106,7 +107,7 @@ export function SiteFooter() {
               </div>
             </div>
 
-            {/* Value 2: Cash on Delivery */}
+            {/* Value 2: Secure Card & Wallet Checkout */}
             <div className="flex items-start gap-3.5">
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#253930] bg-[#14201B] shadow-inner">
                 <svg
@@ -120,17 +121,17 @@ export function SiteFooter() {
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6H2.25m0 0v10.5m0-10.5h19.5m0 0v10.5m0-10.5c0-.414-.336-.75-.75-.75H3.75m16.5 0V3.75A1.5 1.5 0 0018.75 2.25H5.25A1.5 1.5 0 003.75 3.75V4.5m16.5 12a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6.75A2.25 2.25 0 016 4.5h12a2.25 2.25 0 012.25 2.25v9.75z"
+                    d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z"
                   />
-                  <circle cx="12" cy="11.5" r="2.5" />
                 </svg>
               </div>
               <div>
                 <h3 className="font-serif text-xs sm:text-sm font-semibold text-[#FAF7F2]">
-                  Cash on Delivery Available
+                  Secure Card &amp; Wallet Checkout
                 </h3>
                 <p className="mt-1 text-[11px] sm:text-xs text-[#FAF7F2]/65 leading-relaxed">
-                  Flexible payment options on all eligible handcrafted ranges.
+                  Protected Stripe payments with Visa, Mastercard, Apple Pay
+                  &amp; Google Pay.
                 </p>
               </div>
             </div>

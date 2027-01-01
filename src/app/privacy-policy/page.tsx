@@ -105,7 +105,7 @@ export default function PrivacyPolicyPage() {
               1-hour ETA notifications and the 30-minute driver arrival call),
               delivery address, postcode, property access details (floor level
               and lift access), selected product configurations, payment method
-              (Card or Cash on Delivery), and order reference.
+              (Card or Digital Wallet), and order reference.
             </li>
             <li>
               <strong>Customer Account Details:</strong> If you sign up for an
@@ -149,7 +149,7 @@ export default function PrivacyPolicyPage() {
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li>
               <strong>Performance of a Contract:</strong> To calculate postcode
-              delivery fees, process Stripe Card or Cash on Delivery orders,
+              delivery fees, process Stripe Card &amp; Digital Wallet orders,
               coordinate arrival calls and delivery, and handle returns or
               warranty claims.
             </li>

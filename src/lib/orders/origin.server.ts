@@ -4,10 +4,7 @@ import { getSiteUrl } from "@/lib/site-url";
 import { verifyOrderSession } from "./session.server";
 
 export function isOrderDevBypassEnabled(): boolean {
-  return (
-    process.env.NODE_ENV === "development" ||
-    process.env.TURNSTILE_BYPASS_DEV === "true"
-  );
+  return process.env.NODE_ENV === "development";
 }
 
 export function resolveOrderExpectedOrigin(

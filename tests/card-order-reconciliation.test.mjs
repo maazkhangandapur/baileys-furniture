@@ -344,9 +344,8 @@ test("handleCreatePaymentIntentPost derives totalPence server-side and enforces 
   assert.doesNotMatch(errJson.error, /sk_live|internal_stripe/);
 });
 
-test("card orders flow through handleOrderPost enforcing Turnstile, session, and payment errors", async () => {
+test("card orders flow through handleOrderPost enforcing origin, session, and payment errors", async () => {
   const cardOrderBody = {
-    turnstileToken: "valid-turnstile-token",
     idempotencyKey: "40000000-0000-4000-8000-000000000001",
     paymentMethod: "card",
     paymentIntentId: "pi_3Lxxxx1234567890abcdef",
@@ -374,7 +373,6 @@ test("card orders flow through handleOrderPost enforcing Turnstile, session, and
         allowed: true,
         retryAfterSeconds: 60,
       }),
-      verifyTurnstile: async () => ({ status: "valid" }),
       consumeCustomerRateLimit: async () => ({
         allowed: true,
         retryAfterSeconds: 60,
@@ -403,14 +401,12 @@ test("card orders flow through handleOrderPost enforcing Turnstile, session, and
   );
   assert.equal(missingOriginResp.status, 403);
 
-  // Missing Turnstile fails closed (403)
-  const noTurnstile = { ...cardOrderBody };
-  delete noTurnstile.turnstileToken;
-  const noTurnstileResp = await handleOrderPost(
-    postOrder(noTurnstile),
-    orderDeps(),
+  // Missing session fails closed (403)
+  const noSessionResp = await handleOrderPost(
+    postOrder(),
+    orderDeps({ verifySession: async () => null }),
   );
-  assert.equal(noTurnstileResp.status, 403);
+  assert.equal(noSessionResp.status, 403);
 
   // Payment mismatch maps to HTTP 400 (not 503)
   const mismatchResp = await handleOrderPost(

@@ -12,10 +12,6 @@ import {
 } from "react";
 
 import { useBasket } from "@/components/basket/basket-provider";
-import {
-  TurnstileWidget,
-  type TurnstileWidgetHandle,
-} from "@/components/checkout/turnstile-widget";
 import type { GuestCheckoutDetails } from "@/lib/checkout/contract";
 import type { CheckoutPreviewResult } from "@/lib/checkout/engine";
 import {
@@ -71,19 +67,14 @@ function formatPence(value: number): string {
 
 export function GuestCheckout({
   orderPlacementEnabled,
-  orderProtection,
-  turnstileBypass = process.env.NODE_ENV === "development" ||
-    process.env.NEXT_PUBLIC_TURNSTILE_BYPASS_DEV === "true",
   initialGuest,
   isAuthenticated = false,
 }: Readonly<{
   orderPlacementEnabled: boolean;
-  orderProtection: Readonly<{ siteKey: string; action: string }> | null;
-  turnstileBypass?: boolean;
   initialGuest?: Partial<GuestCheckoutDetails>;
   isAuthenticated?: boolean;
 }>) {
-  const isDevBypass = Boolean(turnstileBypass);
+  const isLocalDev = process.env.NODE_ENV === "development";
   const { basket, hydrated, clear } = useBasket();
   const [guest, setGuest] = useState<GuestCheckoutDetails>(() => ({
     ...emptyGuest,
@@ -103,9 +94,6 @@ export function GuestCheckout({
   const [requestError, setRequestError] = useState<string | null>(null);
   const [confirmation, setConfirmation] =
     useState<SafeOrderConfirmation | null>(null);
-  const [selectedPaymentMethod, setSelectedPaymentMethod] = useState<
-    "cash_on_delivery" | "online"
-  >("cash_on_delivery");
   const [clientSecret, setClientSecret] = useState<string | null>(null);
   const [clientSecretLinesSignature, setClientSecretLinesSignature] = useState<
     string | null
@@ -134,16 +122,11 @@ export function GuestCheckout({
     useState<PaidOrderRecovery | null>(null);
   const succeededPaymentIntentId = paidOrderRecovery?.paymentIntentId ?? null;
   const [orderSessionReady, setOrderSessionReady] = useState(
-    !orderPlacementEnabled || isDevBypass,
+    !orderPlacementEnabled || isLocalDev,
   );
-  const [turnstileToken, setTurnstileToken] = useState<string | null>(
-    isDevBypass ? "dev-bypass-turnstile-token" : null,
-  );
-  const [protectionError, setProtectionError] = useState<string | null>(null);
   const requestSequence = useRef(0);
   const activeController = useRef<AbortController | null>(null);
   const orderAttemptKey = useRef<string | null>(null);
-  const turnstileWidget = useRef<TurnstileWidgetHandle | null>(null);
   const redirectRecoveryAttempted = useRef(false);
   const redirectSubmitStarted = useRef(false);
   const previousLinesSignature = useRef<string | null>(null);
@@ -164,7 +147,7 @@ export function GuestCheckout({
 
   const establishOrderSession = useCallback(async () => {
     if (!orderPlacementEnabled) return;
-    if (!isDevBypass) {
+    if (!isLocalDev) {
       setOrderSessionReady(false);
     }
     try {
@@ -175,18 +158,16 @@ export function GuestCheckout({
       });
       if (!response.ok) throw new Error("session unavailable");
       setOrderSessionReady(true);
-      setProtectionError(null);
     } catch {
-      if (isDevBypass) {
+      if (isLocalDev) {
         setOrderSessionReady(true);
-        setProtectionError(null);
       } else {
-        setProtectionError(
+        setRequestError(
           "Secure order verification is unavailable. Refresh checkout and try again later.",
         );
       }
     }
-  }, [isDevBypass, orderPlacementEnabled]);
+  }, [isLocalDev, orderPlacementEnabled]);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -339,69 +320,6 @@ export function GuestCheckout({
     void performReview();
   }
 
-  async function handlePlaceOrder() {
-    if (
-      !orderPlacementEnabled ||
-      placing ||
-      !isReviewCurrent ||
-      !preview?.validationPassed ||
-      preview.payment.method !== "cod_available"
-    ) {
-      setRequestError(
-        "Review the current basket and delivery details before placing the order.",
-      );
-      return;
-    }
-    if (!orderSessionReady || !turnstileToken) {
-      setProtectionError(
-        "Complete the anti-bot verification before placing the order.",
-      );
-      return;
-    }
-
-    const idempotencyKey = orderAttemptKey.current ?? crypto.randomUUID();
-    orderAttemptKey.current = idempotencyKey;
-    setPlacing(true);
-    setRequestError(null);
-    try {
-      const response = await fetch("/api/orders/", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        cache: "no-store",
-        body: JSON.stringify({
-          lines,
-          guest,
-          delivery: { floorNumber, hasSuitableWorkingLift },
-          assemblyLineIndexes,
-          idempotencyKey,
-          paymentMethod: "cash_on_delivery",
-          turnstileToken,
-        }),
-      });
-      const payload = (await response.json()) as OrderApiResponse;
-      if (!response.ok || !payload.ok) {
-        if (!payload.ok && payload.error.code === "ORDER_SESSION_REQUIRED") {
-          void establishOrderSession();
-        }
-        setRequestError(
-          payload.ok ? "The order was not confirmed." : payload.error.message,
-        );
-        return;
-      }
-      setConfirmation(payload.confirmation);
-      clear();
-      orderAttemptKey.current = null;
-    } catch {
-      setRequestError(
-        "The order result could not be confirmed. Your basket is unchanged; retry without changing these details.",
-      );
-    } finally {
-      turnstileWidget.current?.reset();
-      setTurnstileToken(isDevBypass ? "dev-bypass-turnstile-token" : null);
-      setPlacing(false);
-    }
-  }
-
   function updateGuest(field: keyof GuestCheckoutDetails, value: string) {
     invalidateCurrentReview();
     setGuest((current) => ({ ...current, [field]: value }));
@@ -413,11 +331,6 @@ export function GuestCheckout({
       ? clientSecret
       : null;
 
-  const isAdvancePaymentOnly =
-    preview?.payment.method === "advance_payment_required";
-  const effectivePaymentMethod = isAdvancePaymentOnly
-    ? "online"
-    : selectedPaymentMethod;
   const websiteTotalPence = preview?.payment.websiteOrderPaymentTotalPence;
 
   const initPaymentIntent = useCallback(
@@ -472,7 +385,6 @@ export function GuestCheckout({
       pendingRedirect ||
       !isReviewCurrent ||
       !preview?.validationPassed ||
-      effectivePaymentMethod !== "online" ||
       !websiteTotalPence ||
       websiteTotalPence <= 0 ||
       !orderSessionReady ||
@@ -498,7 +410,6 @@ export function GuestCheckout({
     pendingRedirect,
     isReviewCurrent,
     preview?.validationPassed,
-    effectivePaymentMethod,
     websiteTotalPence,
     orderSessionReady,
     activeClientSecret,
@@ -520,7 +431,6 @@ export function GuestCheckout({
       orderLift: boolean;
       orderAssembly: readonly number[];
       idempotencyKey: string;
-      token: string;
     }) => {
       setPlacing(true);
       setRequestError(null);
@@ -542,7 +452,6 @@ export function GuestCheckout({
             idempotencyKey: params.idempotencyKey,
             paymentMethod: "card",
             paymentIntentId: params.paymentIntentId,
-            turnstileToken: params.token,
           }),
         });
 
@@ -576,12 +485,10 @@ export function GuestCheckout({
         );
         return false;
       } finally {
-        turnstileWidget.current?.reset();
-        setTurnstileToken(isDevBypass ? "dev-bypass-turnstile-token" : null);
         setPlacing(false);
       }
     },
-    [isDevBypass, establishOrderSession, clear],
+    [establishOrderSession, clear],
   );
 
   const handleBeforeStripeConfirm = useCallback(() => {
@@ -614,9 +521,9 @@ export function GuestCheckout({
       };
       setPaidOrderRecovery(recovery);
 
-      if (!orderSessionReady || !turnstileToken) {
-        setProtectionError(
-          "Complete the anti-bot verification below to confirm your order (you will not be charged again).",
+      if (!orderSessionReady) {
+        setRequestError(
+          "Secure order session is not ready yet. Click retry below to confirm your order (you will not be charged again).",
         );
         return;
       }
@@ -629,7 +536,6 @@ export function GuestCheckout({
         orderLift: hasSuitableWorkingLift,
         orderAssembly: assemblyLineIndexes,
         idempotencyKey,
-        token: turnstileToken,
       });
     },
     [
@@ -639,7 +545,6 @@ export function GuestCheckout({
       hasSuitableWorkingLift,
       assemblyLineIndexes,
       orderSessionReady,
-      turnstileToken,
       submitCardOrder,
     ],
   );
@@ -662,9 +567,9 @@ export function GuestCheckout({
 
     if (!draftSource) return;
 
-    if (!orderSessionReady || !turnstileToken) {
-      setProtectionError(
-        "Complete the anti-bot verification before confirming the order.",
+    if (!orderSessionReady) {
+      setRequestError(
+        "Secure order session is not ready yet. Please refresh or retry in a moment.",
       );
       return;
     }
@@ -677,13 +582,11 @@ export function GuestCheckout({
       orderLift: draftSource.hasSuitableWorkingLift,
       orderAssembly: draftSource.assemblyLineIndexes,
       idempotencyKey: draftSource.idempotencyKey,
-      token: turnstileToken,
     });
   }, [
     paidOrderRecovery,
     processingRedirect,
     orderSessionReady,
-    turnstileToken,
     submitCardOrder,
   ]);
 
@@ -706,7 +609,6 @@ export function GuestCheckout({
         setFloorInput(String(savedDraft.floorNumber));
         setHasSuitableWorkingLift(savedDraft.hasSuitableWorkingLift);
         setAssemblyLineIndexes([...savedDraft.assemblyLineIndexes]);
-        setSelectedPaymentMethod("online");
         orderAttemptKey.current = savedDraft.idempotencyKey;
       }
 
@@ -746,12 +648,11 @@ export function GuestCheckout({
     return () => window.clearTimeout(timer);
   }, [hydrated]);
 
-  // Complete order placement automatically once session & Turnstile are ready after 3DS return
+  // Complete order placement automatically once session is ready after 3DS return
   useEffect(() => {
     if (
       !pendingRedirect ||
       !orderSessionReady ||
-      !turnstileToken ||
       redirectSubmitStarted.current
     ) {
       return;
@@ -767,7 +668,6 @@ export function GuestCheckout({
         orderLift: pendingRedirect.draft.hasSuitableWorkingLift,
         orderAssembly: pendingRedirect.draft.assemblyLineIndexes,
         idempotencyKey: pendingRedirect.draft.idempotencyKey,
-        token: turnstileToken,
       }).finally(() => {
         setPendingRedirect(null);
         redirectSubmitStarted.current = false;
@@ -775,7 +675,7 @@ export function GuestCheckout({
     }, 0);
 
     return () => window.clearTimeout(timer);
-  }, [pendingRedirect, orderSessionReady, turnstileToken, submitCardOrder]);
+  }, [pendingRedirect, orderSessionReady, submitCardOrder]);
 
   if (!hydrated) {
     return (
@@ -801,32 +701,23 @@ export function GuestCheckout({
             </strong>
             .
           </p>
+          <p className="mt-2 text-[#3D3832]">
+            Payment method:{" "}
+            <strong className="text-[#141F1A]">
+              Card / Digital Wallet (Paid Online)
+            </strong>
+          </p>
           {onlinePaymentId ? (
-            <>
-              <p className="mt-2 text-[#3D3832]">
-                Payment method:{" "}
-                <strong className="text-[#141F1A]">
-                  Card / Digital Wallet (Paid Online)
-                </strong>
-              </p>
-              <p className="mt-1 text-xs text-[#5C5751]">
-                Stripe Transaction ID: {onlinePaymentId}
-              </p>
-              <p className="mt-2 text-[#3D3832]">
-                Total paid:{" "}
-                <strong className="text-[#141F1A]">
-                  {formatPence(confirmation.orderPaymentTotalPence)}
-                </strong>
-              </p>
-            </>
-          ) : (
-            <p className="mt-2 text-[#3D3832]">
-              Cash on Delivery total:{" "}
-              <strong className="text-[#141F1A]">
-                {formatPence(confirmation.orderPaymentTotalPence)}
-              </strong>
+            <p className="mt-1 text-xs text-[#5C5751]">
+              Stripe Transaction ID: {onlinePaymentId}
             </p>
-          )}
+          ) : null}
+          <p className="mt-2 text-[#3D3832]">
+            Total paid:{" "}
+            <strong className="text-[#141F1A]">
+              {formatPence(confirmation.orderPaymentTotalPence)}
+            </strong>
+          </p>
           {confirmation.assemblyTotalPence > 0 ? (
             <p className="mt-2 text-sm text-[#3D3832]">
               Assembly payable to the technician after completion:{" "}
@@ -896,30 +787,6 @@ export function GuestCheckout({
             {requestError}
           </p>
         ) : null}
-        {protectionError ? (
-          <p className="mx-auto mt-4 max-w-md rounded-xl bg-red-50 p-3 text-sm text-red-700" role="alert">
-            {protectionError}
-          </p>
-        ) : null}
-        {!isDevBypass && orderProtection && !turnstileToken ? (
-          <div className="mx-auto mt-6 max-w-sm text-left">
-            <TurnstileWidget
-              ref={turnstileWidget}
-              siteKey={orderProtection.siteKey}
-              action={orderProtection.action}
-              onTokenChange={(token) => {
-                setTurnstileToken(token);
-                if (token) setProtectionError(null);
-              }}
-              onUnavailable={() => {
-                setTurnstileToken(null);
-                setProtectionError(
-                  "Secure anti-bot verification is temporarily unavailable.",
-                );
-              }}
-            />
-          </div>
-        ) : null}
       </section>
     );
   }
@@ -947,35 +814,11 @@ export function GuestCheckout({
             {requestError}
           </p>
         ) : null}
-        {protectionError ? (
-          <p className="mx-auto mt-4 max-w-md rounded-xl bg-red-50 p-3 text-sm text-red-700" role="alert">
-            {protectionError}
-          </p>
-        ) : null}
-        {!isDevBypass && orderProtection && !turnstileToken ? (
-          <div className="mx-auto mt-6 max-w-sm text-left">
-            <TurnstileWidget
-              ref={turnstileWidget}
-              siteKey={orderProtection.siteKey}
-              action={orderProtection.action}
-              onTokenChange={(token) => {
-                setTurnstileToken(token);
-                if (token) setProtectionError(null);
-              }}
-              onUnavailable={() => {
-                setTurnstileToken(null);
-                setProtectionError(
-                  "Secure anti-bot verification is temporarily unavailable.",
-                );
-              }}
-            />
-          </div>
-        ) : null}
         {processingRedirect.draft ? (
           <button
             type="button"
             onClick={() => void handleRetryPaidOrderConfirmation()}
-            disabled={placing || !orderSessionReady || !turnstileToken}
+            disabled={placing || !orderSessionReady}
             className="mt-6 inline-flex min-h-12 items-center rounded-xl bg-[#192721] px-6 text-sm font-semibold text-[#FAF7F2] transition hover:bg-[#243830] disabled:cursor-not-allowed disabled:bg-neutral-400"
           >
             {placing ? "Checking order confirmation..." : "Check Order Confirmation"}
@@ -1006,34 +849,10 @@ export function GuestCheckout({
             {requestError}
           </p>
         ) : null}
-        {protectionError ? (
-          <p className="mx-auto mt-4 max-w-md rounded-xl bg-red-50 p-3 text-sm text-red-700" role="alert">
-            {protectionError}
-          </p>
-        ) : null}
-        {!isDevBypass && orderProtection && !turnstileToken ? (
-          <div className="mx-auto mt-6 max-w-sm text-left">
-            <TurnstileWidget
-              ref={turnstileWidget}
-              siteKey={orderProtection.siteKey}
-              action={orderProtection.action}
-              onTokenChange={(token) => {
-                setTurnstileToken(token);
-                if (token) setProtectionError(null);
-              }}
-              onUnavailable={() => {
-                setTurnstileToken(null);
-                setProtectionError(
-                  "Secure anti-bot verification is temporarily unavailable.",
-                );
-              }}
-            />
-          </div>
-        ) : null}
         <button
           type="button"
           onClick={() => void handleRetryPaidOrderConfirmation()}
-          disabled={placing || !orderSessionReady || !turnstileToken}
+          disabled={placing || !orderSessionReady}
           className="mt-6 inline-flex min-h-12 items-center rounded-xl bg-[#192721] px-6 text-sm font-semibold text-[#FAF7F2] transition hover:bg-[#243830] disabled:cursor-not-allowed disabled:bg-neutral-400"
         >
           {placing
@@ -1233,15 +1052,7 @@ export function GuestCheckout({
             {preview.delivery.message}
           </div>
         ) : null}
-        {isReviewCurrent && preview && preview.payment.method !== "not_ready" ? (
-          <p className="mt-4 text-sm leading-6 text-[#3D3832]">
-            {preview.payment.method === "cod_available"
-              ? "This basket is eligible for Cash on Delivery, so payment would be made when the order is delivered."
-              : "This basket contains an advance-payment-only item, so the whole basket requires advance payment. Please select Card / Online Payment below to complete this order."}
-          </p>
-        ) : null}
         {requestError ? <p className="mt-4 rounded-xl bg-red-50 p-3 text-sm text-red-700" role="alert">{requestError}</p> : null}
-        {protectionError ? <p className="mt-4 rounded-xl bg-red-50 p-3 text-sm text-red-700" role="alert">{protectionError}</p> : null}
         {isReviewCurrent && preview && !preview.basket.readyForCheckout ? <p className="mt-4 rounded-xl bg-red-50 p-3 text-sm text-red-700" role="alert">One or more basket items are no longer valid. Return to your basket to review them.</p> : null}
 
         <button type="button" onClick={() => void performReview()} disabled={loading || placing} className="mt-6 min-h-12 w-full rounded-xl bg-[#192721] px-5 text-sm font-semibold text-[#FAF7F2] transition hover:bg-[#243830] disabled:cursor-wait disabled:bg-neutral-400">
@@ -1250,111 +1061,21 @@ export function GuestCheckout({
         {orderPlacementEnabled ? (
           <>
             {isReviewCurrent && preview?.validationPassed ? (
-              <div className="mt-5 rounded-2xl border border-[#D5CEC2] bg-[#EFEAE0]/60 p-4">
-                <h3 className="text-sm font-semibold text-[#141F1A]">
-                  Select payment method
-                </h3>
-                <div className="mt-3 space-y-2.5">
-                  <label
-                    className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3 transition ${
-                      effectivePaymentMethod === "cash_on_delivery"
-                        ? "border-[#192721] bg-white shadow-2xs"
-                        : "border-[#D5CEC2] bg-white/75 hover:bg-white"
-                    } ${
-                      preview.payment.method !== "cod_available"
-                        ? "cursor-not-allowed opacity-60"
-                        : ""
-                    }`}
-                  >
-                    <input
-                      type="radio"
-                      name="paymentMethod"
-                      value="cash_on_delivery"
-                      disabled={preview.payment.method !== "cod_available"}
-                      checked={effectivePaymentMethod === "cash_on_delivery"}
-                      onChange={() => {
-                        setSelectedPaymentMethod("cash_on_delivery");
-                        setRequestError(null);
-                      }}
-                      className="mt-1"
-                    />
-                    <div className="min-w-0 flex-1 text-sm">
-                      <div className="flex items-center justify-between">
-                        <span className="font-semibold text-[#141F1A]">
-                          Cash on Delivery
-                        </span>
-                        <span className="rounded-md bg-[#EFEAE0] px-2 py-0.5 text-xs font-medium text-[#3D3832]">
-                          Pay on arrival
-                        </span>
-                      </div>
-                      <p className="mt-0.5 text-xs text-[#5C5751]">
-                        {preview.payment.method === "cod_available"
-                          ? "Pay cash directly to the delivery team when your order arrives."
-                          : "Not available for this basket (advance payment required)."}
-                      </p>
-                    </div>
-                  </label>
-
-                  <label
-                    className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3 transition ${
-                      effectivePaymentMethod === "online"
-                        ? "border-[#192721] bg-white shadow-2xs"
-                        : "border-[#D5CEC2] bg-white/75 hover:bg-white"
-                    }`}
-                  >
-                    <input
-                      type="radio"
-                      name="paymentMethod"
-                      value="online"
-                      checked={effectivePaymentMethod === "online"}
-                      onChange={() => {
-                        setSelectedPaymentMethod("online");
-                        setRequestError(null);
-                      }}
-                      className="mt-1"
-                    />
-                    <div className="min-w-0 flex-1 text-sm">
-                      <div className="flex items-center justify-between">
-                        <span className="font-semibold text-[#141F1A]">
-                          Card / Online Payment
-                        </span>
-                        <span className="rounded-md bg-[#192721] px-2 py-0.5 text-xs font-semibold text-[#D4AF63]">
-                          Card / Wallets
-                        </span>
-                      </div>
-                      <p className="mt-0.5 text-xs text-[#5C5751]">
-                        Debit/Credit Card, Apple Pay, Google Pay via Stripe.
-                      </p>
-                    </div>
-                  </label>
+              <div className="mt-5 space-y-4">
+                <div className="rounded-2xl border border-[#D5CEC2] bg-[#EFEAE0]/60 p-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <h3 className="text-sm font-semibold text-[#141F1A]">
+                      Card / Online Payment
+                    </h3>
+                    <span className="rounded-md bg-[#192721] px-2 py-0.5 text-xs font-semibold text-[#D4AF63]">
+                      Card / Wallets
+                    </span>
+                  </div>
+                  <p className="mt-1 text-xs text-[#5C5751]">
+                    Debit/Credit Card, Apple Pay, Google Pay via Stripe.
+                  </p>
                 </div>
-              </div>
-            ) : null}
 
-            {isDevBypass ? (
-              <div className="mt-4 rounded-xl border border-dashed border-amber-300 bg-amber-50 p-3 text-xs text-amber-800">
-                <span className="font-semibold">Local Dev Mode:</span> Anti-bot verification is automatically bypassed.
-              </div>
-            ) : orderProtection ? (
-              <TurnstileWidget
-                ref={turnstileWidget}
-                siteKey={orderProtection.siteKey}
-                action={orderProtection.action}
-                onTokenChange={(token) => {
-                  setTurnstileToken(token);
-                  if (token) setProtectionError(null);
-                }}
-                onUnavailable={() => {
-                  setTurnstileToken(null);
-                  setProtectionError(
-                    "Secure anti-bot verification is temporarily unavailable.",
-                  );
-                }}
-              />
-            ) : null}
-
-            {effectivePaymentMethod === "online" && isReviewCurrent && preview?.validationPassed ? (
-              <div className="mt-4">
                 {intentLoading ? (
                   <div className="flex items-center justify-center gap-2.5 rounded-xl border border-[#D5CEC2] bg-white p-6 text-sm text-[#3D3832]">
                     <span className="h-4 w-4 animate-spin rounded-full border-2 border-[#D5CEC2] border-t-[#192721]" />
@@ -1380,41 +1101,17 @@ export function GuestCheckout({
                 ) : null}
 
                 {activeClientSecret && websiteTotalPence && websiteTotalPence > 0 ? (
-                  <>
-                    {!turnstileToken && !isDevBypass ? (
-                      <p className="mb-2 text-xs font-medium text-[#9A7B3E]">
-                        Complete the security check above to enable card payment.
-                      </p>
-                    ) : null}
-                    <StripePaymentForm
-                      clientSecret={activeClientSecret}
-                      amountPence={websiteTotalPence}
-                      onBeforeConfirm={handleBeforeStripeConfirm}
-                      onSuccess={handleOnlinePaymentSuccess}
-                      onError={(err) => setRequestError(err)}
-                      disabled={placing || loading || !orderSessionReady || !turnstileToken}
-                    />
-                  </>
+                  <StripePaymentForm
+                    clientSecret={activeClientSecret}
+                    amountPence={websiteTotalPence}
+                    onBeforeConfirm={handleBeforeStripeConfirm}
+                    onSuccess={handleOnlinePaymentSuccess}
+                    onError={(err) => setRequestError(err)}
+                    disabled={placing || loading || !orderSessionReady}
+                  />
                 ) : null}
               </div>
-            ) : (
-              <button
-                type="button"
-                onClick={() => void handlePlaceOrder()}
-                disabled={
-                  placing ||
-                  loading ||
-                  !isReviewCurrent ||
-                  !preview?.validationPassed ||
-                  preview.payment.method !== "cod_available" ||
-                  !orderSessionReady ||
-                  !turnstileToken
-                }
-                className="mt-3 min-h-12 w-full rounded-xl bg-[#192721] px-5 text-sm font-semibold text-[#FAF7F2] transition hover:bg-[#243830] disabled:cursor-not-allowed disabled:bg-neutral-300 disabled:text-neutral-600"
-              >
-                {placing ? "Placing order securely..." : "Place Cash on Delivery order"}
-              </button>
-            )}
+            ) : null}
           </>
         ) : (
           <button type="button" disabled className="mt-3 min-h-12 w-full cursor-not-allowed rounded-xl bg-neutral-200 px-5 text-sm font-semibold text-neutral-600">

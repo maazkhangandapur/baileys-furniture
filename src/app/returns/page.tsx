@@ -8,7 +8,7 @@ import { buildInfoPageMetadata } from "@/lib/seo/info-page-metadata";
 export const metadata: Metadata = buildInfoPageMetadata({
   title: "Returns & Cancellations | Baileys Furniture",
   description:
-    "UK 14-day right to cancel, original packaging rules, unsealed mattress hygiene exception, bespoke exclusions, and Stripe / COD refund timelines.",
+    "UK 14-day right to cancel, original packaging rules, unsealed mattress hygiene exception, bespoke exclusions, and Stripe refund timelines.",
   path: "/returns/",
 });
 
@@ -221,7 +221,7 @@ export default function ReturnsPage() {
             id="returns-refunds"
             className="font-serif text-lg sm:text-xl font-bold text-[#1A1816]"
           >
-            6. Refund Timelines (Stripe Card &amp; COD Bank Refunds)
+            6. Refund Timelines (Stripe Card &amp; Digital Wallets)
           </h2>
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li>
@@ -230,16 +230,10 @@ export default function ReturnsPage() {
               at our warehouse (or confirming a pre-dispatch cancellation).
             </li>
             <li>
-              <strong>Card Orders (Stripe):</strong> Refunds are returned
-              automatically via Stripe to the original card used at checkout and
-              typically appear within 3&ndash;5 bank working days once issued.
-            </li>
-            <li>
-              <strong>Cash on Delivery (COD) Orders:</strong> Where a COD order
-              is cancelled prior to arrival, no cash has been collected. Once a
-              paid COD order is returned in accordance with this policy, refunds
-              are transferred via UK bank transfer (Faster Payments) once bank
-              account details and item return are verified.
+              <strong>Original Payment Method (Stripe):</strong> Refunds are
+              returned automatically via Stripe to the original card or digital
+              wallet used at checkout and typically appear within 3&ndash;5 bank
+              working days once issued.
             </li>
           </ul>
         </section>

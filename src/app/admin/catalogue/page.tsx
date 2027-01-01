@@ -71,9 +71,9 @@ export default async function AdminCataloguePage() {
               Product Catalogue
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-6 text-neutral-600">
-              Manage live base prices, stock availability, and cash-on-delivery
-              eligibility. Updates take effect immediately on the storefront via
-              instant cache revalidation.
+              Manage live base prices, stock availability, and product details.
+              Updates take effect immediately on the storefront via instant
+              cache revalidation.
             </p>
           </div>
 

@@ -31,7 +31,8 @@ export function OrderConfirmationEmail({
 }: OrderConfirmationEmailProps) {
   const { order, items } = snapshot;
   const isCardOrder =
-    order.paymentMethod === "card" || order.paymentState === "paid";
+    (order.paymentMethod as string) !== "cash_on_delivery" ||
+    order.paymentState === "paid";
   const trackingUrl = `${appUrl}/track-order/?ref=${encodeURIComponent(
     orderReference,
   )}&postcode=${encodeURIComponent(order.deliveryPostcode)}`;
@@ -120,7 +121,9 @@ export function OrderConfirmationEmail({
                 <div style={{ marginTop: "12px" }}>
                   <Text style={detailLabel}>Payment Method</Text>
                   <Text style={highlightPayment}>
-                    {isCardOrder ? "Paid by Card" : "Cash on Delivery (COD)"}
+                    {isCardOrder
+                      ? "Paid by Card / Digital Wallet"
+                      : "Cash on Delivery (COD)"}
                   </Text>
                   <Text style={detailMeta}>
                     {isCardOrder

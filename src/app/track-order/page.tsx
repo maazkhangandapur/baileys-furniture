@@ -14,7 +14,7 @@ export const instant = false;
 export const metadata: Metadata = {
   title: "Track Your Order | Baileys Furniture",
   description:
-    "Check live delivery progress and Cash on Delivery details for your Baileys Furniture order.",
+    "Check live delivery progress and order confirmation details for your Baileys Furniture order.",
 };
 
 type TrackOrderPageProps = {

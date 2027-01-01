@@ -64,20 +64,20 @@ export function HomeAssuranceSection() {
             </div>
           </div>
 
-          {/* Pillar 2: Cash on Delivery & Card */}
+          {/* Pillar 2: Card & Digital Wallets */}
           <div className="flex flex-col justify-between rounded-2xl border border-[#C8A45D]/25 bg-[#21332B] p-6 shadow-sm transition-colors hover:border-[#C8A45D]/50">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-wider text-[#D4AF63]">
-                02 · Flexible Checkout
+                02 · Protected Checkout
               </p>
               <h3 className="mt-2 font-serif text-xl font-semibold text-white">
-                Cash on Delivery &amp; Card
+                Card &amp; Digital Wallets
               </h3>
               <p className="mt-2.5 text-xs leading-relaxed text-[#DCD6CA]">
-                Pay securely online with Visa or Mastercard via{" "}
+                Pay securely online with Visa, Mastercard, Apple Pay, or Google
+                Pay via{" "}
                 <strong className="font-semibold text-white">Stripe</strong>{" "}
-                (3D Secure), or pay in cash on arrival across eligible ranges
-                and postcodes.
+                with full 3D Secure protection.
               </p>
             </div>
             <div className="mt-5 border-t border-[#C8A45D]/20 pt-3.5">

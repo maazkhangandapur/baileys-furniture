@@ -37,7 +37,6 @@ import type { ProductAvailability } from "@/types/database";
 
 type RowDraft = {
   availability: ProductAvailability;
-  cod_eligible: boolean;
 };
 
 type RowFeedback = {
@@ -52,7 +51,6 @@ function buildRowDraftsMap(
   for (const p of items) {
     map[p.id] = {
       availability: p.availability,
-      cod_eligible: p.cod_eligible,
     };
   }
   return map;
@@ -289,7 +287,6 @@ export function CatalogueDashboard({
     return (
       drafts[product.id] ?? {
         availability: product.availability,
-        cod_eligible: product.cod_eligible,
       }
     );
   }
@@ -300,7 +297,6 @@ export function CatalogueDashboard({
       [productId]: {
         ...(prev[productId] ?? {
           availability: "available",
-          cod_eligible: true,
         }),
         ...updates,
       },
@@ -316,13 +312,10 @@ export function CatalogueDashboard({
 
   function isRowDirty(product: AdminProductSummary): boolean {
     const draft = getDraft(product);
-    return (
-      draft.availability !== product.availability ||
-      draft.cod_eligible !== product.cod_eligible
-    );
+    return draft.availability !== product.availability;
   }
 
-  // Quick Table Row Save (Stock Status or COD Eligible)
+  // Quick Table Row Save (Stock Status)
   async function handleSaveRow(product: AdminProductSummary) {
     const draft = getDraft(product);
 
@@ -338,7 +331,7 @@ export function CatalogueDashboard({
         const result = await updateProductAction({
           productId: product.id,
           availability: draft.availability,
-          cod_eligible: draft.cod_eligible,
+          cod_eligible: product.cod_eligible,
           from_price_pence: product.from_price_pence,
         });
 
@@ -356,7 +349,6 @@ export function CatalogueDashboard({
             ...prev,
             [result.product.id]: {
               availability: result.product.availability,
-              cod_eligible: result.product.cod_eligible,
             },
           }));
           setFeedbacks((prev) => ({
@@ -512,7 +504,6 @@ export function CatalogueDashboard({
         ...prev,
         [result.product.id]: {
           availability: result.product.availability,
-          cod_eligible: result.product.cod_eligible,
         },
       }));
 
@@ -583,7 +574,6 @@ export function CatalogueDashboard({
         ...prev,
         [result.product.id]: {
           availability: result.product.availability,
-          cod_eligible: result.product.cod_eligible,
         },
       }));
 
@@ -1229,9 +1219,6 @@ export function CatalogueDashboard({
                 <th scope="col" className="px-6 py-4">
                   Stock Status
                 </th>
-                <th scope="col" className="px-6 py-4 text-center">
-                  COD Eligible
-                </th>
                 <th scope="col" className="px-6 py-4 text-right">
                   Actions
                 </th>
@@ -1241,7 +1228,7 @@ export function CatalogueDashboard({
               {filteredProducts.length === 0 ? (
                 <tr>
                   <td
-                    colSpan={5}
+                    colSpan={4}
                     className="px-6 py-12 text-center text-sm text-[#5C5751]"
                   >
                     No products matched your search or filter.
@@ -1410,25 +1397,6 @@ export function CatalogueDashboard({
                         </select>
                       </td>
 
-                      {/* COD Eligible toggle */}
-                      <td className="px-6 py-4 text-center whitespace-nowrap">
-                        <label className="inline-flex cursor-pointer items-center justify-center">
-                          <input
-                            type="checkbox"
-                            checked={draft.cod_eligible}
-                            onChange={(e) =>
-                              handleDraftChange(product.id, {
-                                cod_eligible: e.target.checked,
-                              })
-                            }
-                            className="h-4 w-4 rounded-md border-[#EAE3D6] text-[#8C5E35] focus:ring-[#8C5E35]"
-                          />
-                          <span className="sr-only">
-                            COD Eligible for {product.name}
-                          </span>
-                        </label>
-                      </td>
-
                       {/* Actions: Media Button + Manage Pricing Button + Archive/Restore + Quick Row Save */}
                       <td className="px-6 py-4 text-right whitespace-nowrap">
                         <div className="flex items-center justify-end gap-2">
@@ -1444,7 +1412,7 @@ export function CatalogueDashboard({
                             </span>
                           ) : null}
 
-                          {/* Quick Table Save (for stock, COD, or single price) */}
+                          {/* Quick Table Save (for stock status) */}
                           {isDirty && (
                             <button
                               type="button"
